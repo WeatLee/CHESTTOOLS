@@ -55,6 +55,6 @@ node --test core.test.cjs
 完整測試：node --test core.test.cjs layout.test.cjs search-time.test.cjs relevance.test.cjs。
 
 
-## 官方掛號入口
+## 高醫網路掛號入口
 
-查詢時段、展開詳情、安排方案與醫師其他時段都有「官方掛號」連結，另開 https://www.kmuh.org.tw/Web/WebRegistration/Registration/chooseDept?lang=tw ，使用者須於官方頁選日期與醫師。未確認可靠的醫師／日期深層連結，因此不猜網址參數，不宣稱已帶入指定時段。沒有自動填寫病人資料或送出掛號。
+頁面標題旁提供單一「高醫網路掛號」連結；各門診時段不重複放置掛號按鈕，另開 https://www.kmuh.org.tw/Web/WebRegistration/Registration/chooseDept?lang=tw ，使用者須於官方頁選日期與醫師。未確認可靠的醫師／日期深層連結，因此不猜網址參數，不宣稱已帶入指定時段。沒有自動填寫病人資料或送出掛號。
