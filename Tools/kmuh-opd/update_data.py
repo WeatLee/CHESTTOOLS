@@ -73,9 +73,11 @@ def build(pdf, output):
                     names = list(dict.fromkeys(n for n in candidates if n[0] in surnames and not any(s in n for s in rejected)))
                     # Non-name/duty entries remain in the audit rather than
                     # becoming selectable doctors.
-                    conditional = bool(re.search(r'\d{1,2}\s*/\s*\d{1,2}|隔[週周]|單週|雙週|輪|每月|第.{0,2}[週周]|停診|休診|約診|預約|▲|\uf071', raw+' '+clinic)) or len(names)>1
+                    temporal = bool(re.search(r'\d{1,2}\s*/\s*\d{1,2}|隔[週周]|單[週周]|雙[週周]|輪|每月|第.{0,2}[週周]|停診|休診', raw+' '+clinic))
+                    restricted = bool(re.search(r'轉診|轉介|約診|預約|限掛|限.{0,10}(?:病人|患者)|▲|\uf071', raw+' '+clinic))
+                    conditional = temporal or restricted
                     for name in names:
-                        records.append(dict(name=name,code=code,clinic=clinic,location=location,day=day,period=period,raw=raw,page=pi+1,conditional=conditional))
+                        records.append(dict(name=name,code=code,clinic=clinic,location=location,day=day,period=period,raw=raw,page=pi+1,conditional=conditional,temporal=temporal,restricted=restricted))
                         count += 1
         audit.append(dict(page=pi+1,records=count,notes='\n'.join(page_notes)))
         print(f'page {pi+1}: {count} records', flush=True)

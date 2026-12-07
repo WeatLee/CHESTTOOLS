@@ -7,3 +7,14 @@ test('search physician, department, code and personal note',()=>{const r=[make('
 test('real source keeps weekday alignment and exceptions',()=>{const ctx={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/data.js','utf8'),ctx);const r=ctx.window.KMUH_DATA.records;assert(r.length>500);assert(r.some(x=>x.name==='蔡忠榮'&&x.day===1&&x.period==='上午'&&x.code==='0141'));assert(r.some(x=>x.name==='蔡忠榮'&&x.day===3&&x.period==='夜間'&&x.code==='0141'));assert(r.some(x=>x.name==='辛錫璋'&&x.day===3&&x.conditional));assert(r.every(x=>(!x.code||/^\d[0-9A-Z]{3}$/.test(x.code))&&x.day>=1&&x.day<=6));});
 
 test('specialty rows never inherit an unrelated code',()=>{const ctx={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/data.js','utf8'),ctx);const r=ctx.window.KMUH_DATA.records;assert(r.some(x=>x.code==='011R'));assert(r.some(x=>x.code==='13B0'));assert(r.some(x=>x.code==='0406'&&x.name==='蕭惠彬'));assert(!r.some(x=>x.name==='方怡雅'&&x.code==='1008'));assert(r.every(x=>!x.location.includes('備註')));});
+
+test('same physician across clinics and restricted clinics are included by default',()=>{
+ const r=[{...make('A',1),clinic:'一般診',code:'0101',temporal:false},{...make('A',2,true),clinic:'限轉診特別門診',code:'0102',temporal:false,restricted:true},{...make('B',2,true),clinic:'限約診',code:'0201',temporal:false,restricted:true}];
+ const p=core.plan(r,['A','B']);assert.deepEqual(p.missing,[]);assert.deepEqual(p.common,[2]);assert.equal(p.plans[0].days.length,1);assert(p.plans[0].doctors.find(d=>d.name==='A').slots.some(s=>s.code==='0102'));
+ assert.equal(core.plan([{...make('A',2,true),temporal:true,restricted:true}],['A']).plans.length,0);
+});
+test('real data distinguishes timing from referral/appointment restrictions',()=>{
+ const ctx={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/data.js','utf8'),ctx);const r=ctx.window.KMUH_DATA.records;
+ const restricted=r.find(s=>s.restricted&&!s.temporal);assert(restricted);assert(core.plan(r,[restricted.name]).plans.some(p=>p.doctors.some(d=>d.slots.some(s=>s.code===restricted.code&&s.day===restricted.day))));
+ const timing=r.find(s=>s.temporal);assert(timing);assert.equal(core.plan([timing],[timing.name]).plans.length,0);assert.equal(core.plan([timing],[timing.name],{conditional:true}).plans.length,1);
+});

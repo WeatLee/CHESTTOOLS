@@ -99,7 +99,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俞君",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳芃文",
@@ -110,7 +112,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳芃文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許乃薇",
@@ -121,7 +125,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許乃薇",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃峻洋",
@@ -132,7 +138,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃峻洋",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王家豪",
@@ -143,7 +151,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王家豪",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許柏勝",
@@ -154,7 +164,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許柏勝",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林明頡",
@@ -165,7 +177,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林明頡",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "辛錫璋",
@@ -176,7 +190,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "辛錫璋\n11/11.11/25\n12/9.12/23\n林奕廷\n11/4.11/18\n12/2.12/16",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林奕廷",
@@ -187,7 +203,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "辛錫璋\n11/11.11/25\n12/9.12/23\n林奕廷\n11/4.11/18\n12/2.12/16",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳芃文",
@@ -198,7 +216,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳芃文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王家豪",
@@ -209,7 +229,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王家豪",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王家豪",
@@ -220,7 +242,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王家豪",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉育愷",
@@ -231,7 +255,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉育愷",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "白哲聲",
@@ -242,7 +268,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "白哲聲\n11/12.11/26\n12/10.12/24",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "温家誠",
@@ -253,7 +281,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "温家誠",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧子文",
@@ -264,7 +294,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧子文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉育愷",
@@ -275,7 +307,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉育愷",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "趙心毓",
@@ -286,7 +320,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "趙心毓",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "趙心毓",
@@ -297,7 +333,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "趙心毓\n(18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "趙心毓",
@@ -308,7 +346,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "趙心毓",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許柏勝",
@@ -319,7 +359,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許柏勝",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俞君",
@@ -330,7 +372,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俞君",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王家豪",
@@ -341,7 +385,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王家豪",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李美月",
@@ -352,7 +398,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李美月",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許乃薇",
@@ -363,7 +411,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許乃薇",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "温家誠",
@@ -374,7 +424,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "温家誠",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳芃文",
@@ -385,7 +437,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳芃文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許乃薇",
@@ -396,7 +450,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許乃薇",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許乃薇",
@@ -407,7 +463,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "許乃薇\n(18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -418,7 +476,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/10.11.24\n方姿蓉\n12/8.12/22\n(18:00開始看診)",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "蔡忠榮",
@@ -429,7 +489,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡忠榮",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鍾飲文",
@@ -440,7 +502,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鍾飲文\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳寬澧",
@@ -451,7 +515,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳寬澧",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊政皓",
@@ -462,7 +528,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊政皓",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪仁宇",
@@ -473,7 +541,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "洪仁宇",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝秉儒",
@@ -484,7 +554,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝秉儒／黃雨婕\n(醫師輪診)",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃雨婕",
@@ -495,7 +567,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝秉儒／黃雨婕\n(醫師輪診)",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "馬瑞陽",
@@ -506,7 +580,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "馬瑞陽",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪會洋",
@@ -517,7 +593,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "洪會洋",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪會洋",
@@ -528,7 +606,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "洪會洋",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡英明",
@@ -539,7 +619,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡英明",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭孟軒",
@@ -550,7 +632,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭孟軒\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡忠榮",
@@ -561,7 +645,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蔡忠榮",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃虹綾",
@@ -572,7 +658,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃虹綾\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許超群",
@@ -583,7 +671,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許超群",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪仁宇",
@@ -594,7 +684,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "洪仁宇",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許超群",
@@ -605,7 +697,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許超群",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡英明",
@@ -616,7 +710,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡英明",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許超群",
@@ -627,7 +723,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許超群",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張維安",
@@ -638,7 +736,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張維安",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王程遠",
@@ -649,7 +749,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王程遠",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳家閔",
@@ -660,7 +762,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳家閔\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡明儒",
@@ -671,7 +775,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡明儒\n#",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許超群",
@@ -682,7 +788,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "許超群",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭至宏",
@@ -693,7 +801,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭至宏",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭孟軒",
@@ -704,7 +814,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭孟軒\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡明儒",
@@ -715,7 +827,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡明儒\n#",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭家佑",
@@ -726,7 +840,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭家佑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳寬澧",
@@ -737,7 +853,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳寬澧",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李玫萱",
@@ -748,7 +866,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李玫萱\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊志仁",
@@ -759,7 +879,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊志仁",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪會洋",
@@ -770,7 +892,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "洪會洋\n(隔週)\n(教學門診)",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "李岱晃",
@@ -781,7 +905,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李岱晃",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝秉儒",
@@ -792,7 +918,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝秉儒",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃虹綾",
@@ -803,7 +931,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃虹綾",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊志仁",
@@ -814,7 +944,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊志仁",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李岱晃",
@@ -825,7 +957,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李岱晃",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃雨婕",
@@ -836,7 +970,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃雨婕",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏伯儒",
@@ -847,7 +983,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "魏伯儒",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張旭良",
@@ -858,7 +996,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張旭良",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃鍾文",
@@ -869,7 +1009,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃鍾文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃虹綾",
@@ -880,7 +1022,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃虹綾",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李岱晃",
@@ -891,7 +1035,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李岱晃",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭美娟",
@@ -902,7 +1048,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭美娟\nu",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃尚志",
@@ -913,7 +1061,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃尚志\nu",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳鴻鈞",
@@ -924,7 +1074,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳鴻鈞",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭宜瑾",
@@ -935,7 +1087,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭宜瑾",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪啟智",
@@ -946,7 +1100,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "洪啟智",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪啟智",
@@ -957,7 +1113,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "洪啟智／黃道揚\nz\n(腎臟遺傳性疾病特別門診)",
       "page": 4,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃道揚",
@@ -968,7 +1126,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "洪啟智／黃道揚\nz\n(腎臟遺傳性疾病特別門診)",
       "page": 4,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃尚志",
@@ -979,7 +1139,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃尚志\nu",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳秉勳",
@@ -990,7 +1152,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳秉勳",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱怡文",
@@ -1001,7 +1165,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱怡文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡宜純",
@@ -1012,7 +1178,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡宜純\nu",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭宜瑾",
@@ -1023,7 +1191,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "郭宜瑾\n11/11\n12/9.12/23\n11/4.11/18\n沈峯慶\n12/2.12/16.12/30",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "沈峯慶",
@@ -1034,7 +1204,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "郭宜瑾\n11/11\n12/9.12/23\n11/4.11/18\n沈峯慶\n12/2.12/16.12/30",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "李佳蓉",
@@ -1045,7 +1217,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李佳蓉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林麗玫",
@@ -1056,7 +1230,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林麗玫",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李佳蓉",
@@ -1067,7 +1243,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李佳蓉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭美娟",
@@ -1078,7 +1256,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭美娟\nu",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈峯慶",
@@ -1089,7 +1269,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "沈峯慶",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林祐賢",
@@ -1100,7 +1282,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林祐賢",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顧進裕",
@@ -1111,7 +1295,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顧進裕",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林麗玫",
@@ -1122,7 +1308,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林麗玫",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭弘典",
@@ -1133,7 +1321,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭弘典",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張哲銘",
@@ -1144,7 +1334,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張哲銘",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪啟智",
@@ -1155,7 +1347,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "洪啟智",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭弘典",
@@ -1166,7 +1360,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭弘典\n▲\n(腎臟移植特診)",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "洪啟智",
@@ -1177,7 +1373,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "洪啟智",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鈕聖文",
@@ -1188,7 +1386,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鈕聖文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳秉勳",
@@ -1199,7 +1399,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳秉勳",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱怡文",
@@ -1210,7 +1412,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱怡文",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭宜瑾",
@@ -1221,7 +1425,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭宜瑾",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林祐賢",
@@ -1232,7 +1438,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林祐賢",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡哲嘉",
@@ -1243,7 +1451,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡哲嘉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡季君",
@@ -1254,7 +1464,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君\n(採先報到先看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧柏樑",
@@ -1265,7 +1477,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡季君",
@@ -1276,7 +1490,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君\n(採先報到先看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁智瑋",
@@ -1287,7 +1503,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "梁智瑋",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳彥旭",
@@ -1298,7 +1516,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥旭\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林俊祐",
@@ -1309,7 +1529,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林俊祐\n11/7.11/21.\n12/5.12/19\n魏辰宇\n11/14.11/28\n12/12.12/26\n(感染症特別門診)",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "魏辰宇",
@@ -1320,7 +1542,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林俊祐\n11/7.11/21.\n12/5.12/19\n魏辰宇\n11/14.11/28\n12/12.12/26\n(感染症特別門診)",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃崇豪",
@@ -1331,7 +1555,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林尚儀",
@@ -1342,7 +1568,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林尚儀",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳彥旭",
@@ -1353,7 +1581,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳彥旭",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃崇豪",
@@ -1364,7 +1594,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林俊祐",
@@ -1375,7 +1607,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林俊祐",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁智瑋",
@@ -1386,7 +1620,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "梁智瑋",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李雋元",
@@ -1397,7 +1633,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李雋元\n11/11.11/25\n12/9.12/23",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "李雋元",
@@ -1408,7 +1646,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李雋元\n(感染症特別門診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "呂其融",
@@ -1419,7 +1659,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "呂其融",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳昭儒",
@@ -1430,7 +1672,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳昭儒",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳惇杰",
@@ -1441,7 +1685,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳惇杰\n※\n(此診8:00開始看診)\n(採先報到先看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林尚儀",
@@ -1452,7 +1698,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林尚儀\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧柏樑",
@@ -1463,7 +1711,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑\n※",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李雋元",
@@ -1474,7 +1724,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李雋元",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳惇杰",
@@ -1485,7 +1737,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳惇杰",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "呂其融",
@@ -1496,7 +1750,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "呂其融",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏辰宇",
@@ -1507,7 +1763,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "魏辰宇",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林俊祐",
@@ -1518,7 +1776,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林俊祐",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳惇杰",
@@ -1529,7 +1789,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/9.11/23\n陳惇杰\n12/7.12/21",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "魏辰宇",
@@ -1540,7 +1802,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/3.11/17\n魏辰宇\n12/1.12/15.12/29",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃天祈",
@@ -1551,7 +1815,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃天祈",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "卓士傑",
@@ -1562,7 +1828,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "♥\n卓士傑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏學偉",
@@ -1573,7 +1841,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏學偉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃天祈",
@@ -1584,7 +1854,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃天祈",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴文德",
@@ -1595,7 +1867,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "♥\n賴文德",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李智雄",
@@ -1606,7 +1880,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李智雄",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張建偉",
@@ -1617,7 +1893,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張建偉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "尤士豪",
@@ -1628,7 +1906,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "尤士豪",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李智雄",
@@ -1639,7 +1919,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李智雄",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宗翰",
@@ -1650,7 +1932,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林宗翰",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張建偉",
@@ -1661,7 +1945,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張建偉\n(\n此診\n18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宗翰",
@@ -1672,7 +1958,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林宗翰\n(\n此診\n18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏瀚",
@@ -1683,7 +1971,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李柏瀚\n(\n此診\n18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "朱俊源",
@@ -1694,7 +1984,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "朱俊源\n¯v",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許勝雄",
@@ -1705,7 +1997,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許勝雄",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林新進",
@@ -1716,7 +2010,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林新進",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張建偉",
@@ -1727,7 +2023,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張建偉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃天祈",
@@ -1738,7 +2036,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃天祈",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林新進",
@@ -1749,7 +2049,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林新進",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林子傑",
@@ -1760,7 +2062,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林子傑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高培恒",
@@ -1771,7 +2075,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "高培恒\n(\n此診\n18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳韋璁",
@@ -1782,7 +2088,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳韋璁\n(\n此診\n18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林新進",
@@ -1793,7 +2101,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林新進\n(\n此診\n18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧怡旭",
@@ -1804,7 +2114,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "盧怡旭\n(\n此診\n18:00開始看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宗憲",
@@ -1815,7 +2127,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宗憲\nu",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱正安",
@@ -1826,7 +2140,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱正安\n(此診8:00開始看診)\n(採先報到先看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉哲言",
@@ -1837,7 +2153,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉哲言",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李香君",
@@ -1848,7 +2166,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李香君\n(採先報到先看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宗憲",
@@ -1859,7 +2179,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宗憲\nu",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡維中",
@@ -1870,7 +2192,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡維中",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林子傑",
@@ -1881,7 +2205,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林子傑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱正安",
@@ -1892,7 +2218,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱正安\n(此診13:00開始看診)\n(採先報到先看診)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "卓士傑",
@@ -1903,7 +2231,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "卓士傑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "朱俊源",
@@ -1914,7 +2244,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "朱俊源\n¯v",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張恩嘉",
@@ -1925,7 +2257,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張恩嘉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧怡旭",
@@ -1936,7 +2270,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧怡旭",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡維中",
@@ -1947,7 +2283,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡維中",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡曜宇",
@@ -1958,7 +2296,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡曜宇",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳韋璁",
@@ -1969,7 +2309,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳韋璁",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡維中",
@@ -1980,7 +2322,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡維中",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張恩嘉",
@@ -1991,7 +2335,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張恩嘉",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林子傑",
@@ -2002,7 +2348,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林子傑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林子傑",
@@ -2013,7 +2361,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林子傑",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高宇賢",
@@ -2024,7 +2374,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高宇賢",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張永裕",
@@ -2035,7 +2387,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張永裕\n(胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王程遠",
@@ -2046,7 +2400,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王程遠\n(胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林育志",
@@ -2057,7 +2413,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林育志\n \n(過敏免疫風溼專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何文譽",
@@ -2068,7 +2426,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "何文譽\n(腎臟專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡宜純",
@@ -2079,7 +2439,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡宜純\nu\n(腎臟專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鐘堉婕",
@@ -2090,7 +2452,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鐘堉婕\n(胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何文譽",
@@ -2101,7 +2465,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何文譽\n(腎臟專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張永裕",
@@ -2112,7 +2478,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張永裕\n(胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡毓真",
@@ -2123,7 +2491,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡毓真\n \n(教學門診/胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡毓真",
@@ -2134,7 +2504,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡毓真\n(胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何文譽",
@@ -2145,7 +2517,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何文譽\n(教學門診/腎臟專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張永裕",
@@ -2156,7 +2530,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張永裕\n \n(教學門診/胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王程遠",
@@ -2167,7 +2543,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王程遠\n(教學門診/胸腔專科醫師)",
       "page": 4,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡維中",
@@ -2178,7 +2556,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "(心臟血管內科)\n蔡維中\n11/02\n林子傑\n11/16\n高宇賢\n11/30\n張恩嘉\n12/14\n蔡曜宇\n12/28",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林子傑",
@@ -2189,7 +2569,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "(心臟血管內科)\n蔡維中\n11/02\n林子傑\n11/16\n高宇賢\n11/30\n張恩嘉\n12/14\n蔡曜宇\n12/28",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "高宇賢",
@@ -2200,7 +2582,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "(心臟血管內科)\n蔡維中\n11/02\n林子傑\n11/16\n高宇賢\n11/30\n張恩嘉\n12/14\n蔡曜宇\n12/28",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "張恩嘉",
@@ -2211,7 +2595,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "(心臟血管內科)\n蔡維中\n11/02\n林子傑\n11/16\n高宇賢\n11/30\n張恩嘉\n12/14\n蔡曜宇\n12/28",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "蔡曜宇",
@@ -2222,7 +2608,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "(心臟血管內科)\n蔡維中\n11/02\n林子傑\n11/16\n高宇賢\n11/30\n張恩嘉\n12/14\n蔡曜宇\n12/28",
       "page": 4,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "王耀廣",
@@ -2233,7 +2621,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王耀廣",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳立宗",
@@ -2244,7 +2634,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳立宗\n▲",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "盧俊翰",
@@ -2255,7 +2647,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧俊翰",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭昭宏",
@@ -2266,7 +2660,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭昭宏",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳政毅",
@@ -2277,7 +2673,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳政毅\n(含內視鏡減重)\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王俊偉",
@@ -2288,7 +2686,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王俊偉",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王耀廣",
@@ -2299,7 +2699,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王耀廣",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王文明",
@@ -2310,7 +2712,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王文明",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳登強",
@@ -2321,7 +2725,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳登強",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王俊偉",
@@ -2332,7 +2738,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王俊偉\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳政毅",
@@ -2343,7 +2751,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳政毅\n(含內視鏡減重)(採先報到先看診)\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳登強",
@@ -2354,7 +2764,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳登強\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳登強",
@@ -2365,7 +2777,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳登強",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "詹昌明",
@@ -2376,7 +2790,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "詹昌明\n(教學門診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧建宇",
@@ -2387,7 +2803,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧建宇",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王崧維",
@@ -2398,7 +2816,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王崧維",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧建宇",
@@ -2409,7 +2829,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧建宇",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余方榮",
@@ -2420,7 +2842,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/14.11/28\n余方榮\n12/12.12/26",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃奕翔",
@@ -2431,7 +2855,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃奕翔",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳政毅",
@@ -2442,7 +2868,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳政毅\n(含內視鏡減重)\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳宜珍",
@@ -2453,7 +2881,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳宜珍",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余方榮",
@@ -2464,7 +2894,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "余方榮",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳登強",
@@ -2475,7 +2907,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳登強\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許文鴻",
@@ -2486,7 +2920,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許文鴻",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "施翔耀",
@@ -2497,7 +2933,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "施翔耀",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "胡晃鳴",
@@ -2508,7 +2946,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡晃鳴",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王俊偉",
@@ -2519,7 +2959,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王俊偉",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許文鴻",
@@ -2530,7 +2972,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許文鴻",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃奕翔",
@@ -2541,7 +2985,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃奕翔",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余方榮",
@@ -2552,7 +2998,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "余方榮",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "施翔耀",
@@ -2563,7 +3011,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "施翔耀",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張榮叄",
@@ -2574,7 +3024,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張榮叄\n(教學門診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧俊翰",
@@ -2585,7 +3037,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧俊翰",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王崧維",
@@ -2596,7 +3050,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王崧維\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈群勝",
@@ -2607,7 +3063,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "沈群勝\n \n★\n(看診地點:高杏門診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳政毅",
@@ -2618,7 +3076,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳政毅\n \n★\n(看診地點:高杏門診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃志富",
@@ -2629,7 +3089,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃志富",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁博程",
@@ -2640,7 +3102,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "梁博程\n \n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃志富",
@@ -2651,7 +3115,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃志富\n \n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張庭遠",
@@ -2662,7 +3128,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張庭遠",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃釧峰",
@@ -2673,7 +3141,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃釧峰",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許恩齊",
@@ -2684,7 +3154,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許恩齊",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝明彥",
@@ -2695,7 +3167,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝明彥",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃釧峰",
@@ -2706,7 +3180,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃釧峰",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余明隆",
@@ -2717,7 +3193,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "余明隆\n \n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉明倫",
@@ -2728,7 +3206,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "葉明倫",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉明倫",
@@ -2739,7 +3219,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉明倫\n \n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊萬龍",
@@ -2750,7 +3232,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊萬龍",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林子堯",
@@ -2761,7 +3245,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林子堯",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉明倫",
@@ -2772,7 +3258,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉明倫",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴嘉言",
@@ -2783,7 +3271,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴嘉言\n \n★\n(含職病約科2101)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林子堯",
@@ -2794,7 +3284,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林子堯",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃釧峰",
@@ -2805,7 +3297,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃釧峰\n \n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳信成",
@@ -2816,7 +3310,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳信成\n(每月第2週休診)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "楊正福",
@@ -2827,7 +3323,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊正福",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝明彥",
@@ -2838,7 +3336,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "謝明彥\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴嘉言",
@@ -2849,7 +3349,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "戴嘉言\n(每月第1、3週看診)\n(18:00開始看診)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林文一",
@@ -2860,7 +3362,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林文一",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張庭遠",
@@ -2871,7 +3375,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張庭遠",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭世恩",
@@ -2882,7 +3388,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭世恩\n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏鈺儒",
@@ -2893,7 +3401,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "魏鈺儒",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王良彥",
@@ -2904,7 +3414,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王良彥",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏鈺儒",
@@ -2915,7 +3427,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "魏鈺儒",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "侯乃仁",
@@ -2926,7 +3440,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "侯乃仁",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王志文",
@@ -2937,7 +3453,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王志文",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王志文",
@@ -2948,7 +3466,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王志文\n \n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁博程",
@@ -2959,7 +3479,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "梁博程\n \n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏鈺儒",
@@ -2970,7 +3492,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "魏鈺儒",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許恩齊",
@@ -2981,7 +3505,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "許恩齊\n★",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭世恩",
@@ -2992,7 +3518,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "郭世恩",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐燦騰",
@@ -3003,7 +3531,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "歐燦騰\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳正欽",
@@ -3014,7 +3544,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳正欽\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉宏文",
@@ -3025,7 +3557,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉宏文",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾家駿",
@@ -3036,7 +3570,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾家駿",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐燦騰",
@@ -3047,7 +3583,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "歐燦騰\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾家駿",
@@ -3058,7 +3596,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾家駿",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏正賢",
@@ -3069,7 +3609,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顏正賢",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡季君",
@@ -3080,7 +3622,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡季君\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林育志",
@@ -3091,7 +3635,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林育志",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐燦騰",
@@ -3102,7 +3648,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐燦騰\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳正欽",
@@ -3113,7 +3661,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳正欽\n(採先報到先看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾家駿",
@@ -3124,7 +3674,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾家駿",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏昌毅",
@@ -3135,7 +3687,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "顏昌毅\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳正欽",
@@ -3146,7 +3700,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳正欽\n(採先報到先看診)\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏正賢",
@@ -3157,7 +3713,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "顏正賢\n(18:00開始看診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏昌毅",
@@ -3168,7 +3726,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏昌毅",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王品逸",
@@ -3179,7 +3739,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王品逸",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏正賢",
@@ -3190,7 +3752,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏正賢",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "宋婉瑜",
@@ -3201,7 +3765,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "宋婉瑜",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳忠仁",
@@ -3212,7 +3778,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳忠仁",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡文展",
@@ -3223,7 +3791,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡文展",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "宋婉瑜",
@@ -3234,7 +3804,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "宋婉瑜",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏昌毅",
@@ -3245,7 +3817,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顏昌毅",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳忠仁",
@@ -3256,7 +3830,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳忠仁\n(教學門診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "卓士峯",
@@ -3267,7 +3843,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "卓士峯",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉益昌",
@@ -3278,7 +3856,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉益昌",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠樺",
@@ -3289,7 +3869,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭惠樺",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "杜政勳",
@@ -3300,7 +3882,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜政勳",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠樺",
@@ -3311,7 +3895,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭惠樺",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林于傑",
@@ -3322,7 +3908,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林于傑\n11/14\n12/12\n(每月第二週)\n11/28\n陳康盈\n12/26\n(每月第四週)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳康盈",
@@ -3333,7 +3921,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林于傑\n11/14\n12/12\n(每月第二週)\n11/28\n陳康盈\n12/26\n(每月第四週)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳康盈",
@@ -3344,7 +3934,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳康盈",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王閔宏",
@@ -3355,7 +3947,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王閔宏",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝子禹",
@@ -3366,7 +3960,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝子禹",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "杜政勳",
@@ -3377,7 +3973,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "杜政勳\n▲",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "葉宗讓",
@@ -3388,7 +3986,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "葉宗讓",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠樺",
@@ -3399,7 +3999,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蕭惠樺\n(單週)\n(看診地點：肝膽胰內科一診)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -3410,7 +4012,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "方姿蓉\nu",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊昌",
@@ -3421,7 +4025,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊昌\n(含肌少症、跌倒評估及骨質疏鬆)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝正芳",
@@ -3432,7 +4038,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝正芳\n(含神經內科、肌少症、跌倒評估及骨質疏鬆)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "胡洪錦",
@@ -3443,7 +4051,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "胡洪錦\n#\n(含神經內科、肌少症、跌倒評估及骨質疏鬆)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊昌",
@@ -3454,7 +4064,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳俊昌\n(含肌少症、跌倒評估及骨質疏鬆)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -3465,7 +4077,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "方姿蓉\n(含肌少症、跌倒評估及骨質疏鬆)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝正芳",
@@ -3476,7 +4090,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝正芳\n(含神經內科、肌少症、跌倒評估及骨質疏鬆)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -3487,7 +4103,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "方姿蓉\n \n(含肌少症、跌倒評估及骨質疏鬆)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳炳仁",
@@ -3498,7 +4116,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳炳仁\n(含失智、肌少骨鬆症及安寧療護)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊昌",
@@ -3509,7 +4129,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳俊昌\n(教學門診)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡季君",
@@ -3520,7 +4142,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧柏樑",
@@ -3531,7 +4155,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡季君",
@@ -3542,7 +4168,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林尚儀",
@@ -3553,7 +4181,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林尚儀",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳彥旭",
@@ -3564,7 +4194,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥旭",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃崇豪",
@@ -3575,7 +4207,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林尚儀",
@@ -3586,7 +4220,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林尚儀",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳彥旭",
@@ -3597,7 +4233,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳彥旭",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃崇豪",
@@ -3608,7 +4246,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭美娟",
@@ -3619,7 +4259,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭美娟\n(腎臟內科)\n林宗憲\n(心臟內科)\n戴書郁\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宗憲",
@@ -3630,7 +4272,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭美娟\n(腎臟內科)\n林宗憲\n(心臟內科)\n戴書郁\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -3641,7 +4285,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭美娟\n(腎臟內科)\n林宗憲\n(心臟內科)\n戴書郁\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃洽鑽",
@@ -3652,7 +4298,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽\n(家醫科)\n黃尚志\n(腎臟內科)\n方姿蓉\n(老年醫學科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃尚志",
@@ -3663,7 +4311,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽\n(家醫科)\n黃尚志\n(腎臟內科)\n方姿蓉\n(老年醫學科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -3674,7 +4324,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽\n(家醫科)\n黃尚志\n(腎臟內科)\n方姿蓉\n(老年醫學科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -3685,7 +4337,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n(家醫科)\n黃冠兒\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -3696,7 +4350,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n(家醫科)\n黃冠兒\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -3707,7 +4363,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n(家醫科)\n郭美娟\n(腎臟內科)\n蔡惠如\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭美娟",
@@ -3718,7 +4376,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n(家醫科)\n郭美娟\n(腎臟內科)\n蔡惠如\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -3729,7 +4389,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n(家醫科)\n郭美娟\n(腎臟內科)\n蔡惠如\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡宜純",
@@ -3740,7 +4402,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡宜純\n(一般醫學內科)\n林宗憲\n(心臟內科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宗憲",
@@ -3751,7 +4415,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡宜純\n(一般醫學內科)\n林宗憲\n(心臟內科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃尚志",
@@ -3762,7 +4428,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃尚志\n(腎臟內科)\n任君昊\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "任君昊",
@@ -3773,7 +4441,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃尚志\n(腎臟內科)\n任君昊\n(家醫科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -3784,7 +4454,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡惠如\n(家醫科)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -3795,7 +4467,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "沈政廷\n(家醫科)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿樺",
@@ -3806,7 +4480,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿樺\n(家醫科)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿樺",
@@ -3817,7 +4493,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳姿樺\n(家醫科)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -3828,7 +4506,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蔡惠如\n(家醫科)\n李純瑩",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -3839,7 +4519,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蔡惠如\n(家醫科)\n李純瑩",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -3850,7 +4532,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "沈政廷\n(家醫科)",
       "page": 5,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡季君",
@@ -3861,7 +4545,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君、呂其融\n( 感染內科)\n林宗憲\n(心臟內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "呂其融",
@@ -3872,7 +4558,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君、呂其融\n( 感染內科)\n林宗憲\n(心臟內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林宗憲",
@@ -3883,7 +4571,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君、呂其融\n( 感染內科)\n林宗憲\n(心臟內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "盧柏樑",
@@ -3894,7 +4584,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑、陳昭儒\n( 感染內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳昭儒",
@@ -3905,7 +4597,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑、陳昭儒\n( 感染內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王鵬為",
@@ -3916,7 +4610,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑、陳昭儒\n( 感染內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蔡季君",
@@ -3927,7 +4623,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君、陳惇杰\n( 感染內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳惇杰",
@@ -3938,7 +4636,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡季君、陳惇杰\n( 感染內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林尚儀",
@@ -3949,7 +4649,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林尚儀、梁智瑋\n(感染內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "梁智瑋",
@@ -3960,7 +4662,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林尚儀、梁智瑋\n(感染內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "盧柏樑",
@@ -3971,7 +4675,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑\n(感染內科)\n林宗憲\n(心臟內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林宗憲",
@@ -3982,7 +4688,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧柏樑\n(感染內科)\n林宗憲\n(心臟內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃崇豪",
@@ -3993,7 +4701,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪、李雋元\n( 感染內科)\n盧子文\n(內分泌內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李雋元",
@@ -4004,7 +4714,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪、李雋元\n( 感染內科)\n盧子文\n(內分泌內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "盧子文",
@@ -4015,7 +4727,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪、李雋元\n( 感染內科)\n盧子文\n(內分泌內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林尚儀",
@@ -4026,7 +4740,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林尚儀、陳惇杰\n \n(感染內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳惇杰",
@@ -4037,7 +4753,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林尚儀、陳惇杰\n \n(感染內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王鵬為",
@@ -4048,7 +4766,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林尚儀、陳惇杰\n \n(感染內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "呂其融",
@@ -4059,7 +4779,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "呂其融\n(感染內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "高宇賢",
@@ -4070,7 +4792,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高宇賢\n(心臟內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王鵬為",
@@ -4081,7 +4805,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高宇賢\n(心臟內科)\n王鵬為\n(精神科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃崇豪",
@@ -4092,7 +4818,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪\n、\n林俊祐\n(感染內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林俊祐",
@@ -4103,7 +4831,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃崇豪\n、\n林俊祐\n(感染內科)",
       "page": 5,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李敏生",
@@ -4114,7 +4844,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李敏生\n※\n(看診地點：小兒科)\n莊政皓\n※\n(看診地點：胸腔內科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊政皓",
@@ -4125,7 +4857,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李敏生\n※\n(看診地點：小兒科)\n莊政皓\n※\n(看診地點：胸腔內科)",
       "page": 5,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李書欣",
@@ -4136,7 +4870,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李書欣\n(先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林幸道",
@@ -4147,7 +4883,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林幸道",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴雅薇",
@@ -4158,7 +4896,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴雅薇",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李書欣",
@@ -4169,7 +4909,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李書欣\n(先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭耀仁",
@@ -4180,7 +4922,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭耀仁\n(先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈彥廷",
@@ -4191,7 +4935,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "沈彥廷\n11/14.11/28\n12/12.12/26\n(生髮/植髮特別門診)\n11/7.11/21\n總醫師\n12/5.12/19\n(傷口處置特別診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "賴春生",
@@ -4202,7 +4948,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴春生\n(限掛30人)",
       "page": 6,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃書鴻",
@@ -4213,7 +4961,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃書鴻\n \n(限掛20人) (先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃書鴻",
@@ -4224,7 +4974,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃書鴻\n \n(限掛30人) (先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李書欣",
@@ -4235,7 +4987,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李書欣\n \n(含雷射美容治療約診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭耀仁",
@@ -4246,7 +5000,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭耀仁\n(限約診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蔡明哲",
@@ -4257,7 +5013,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡明哲",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭耀仁",
@@ -4268,7 +5026,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭耀仁\n(先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭世奇",
@@ -4279,7 +5039,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭世奇",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳益嘉",
@@ -4290,7 +5052,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳益嘉",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡明哲",
@@ -4301,7 +5065,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡明哲",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李孝貞",
@@ -4312,7 +5078,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李孝貞",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳益嘉",
@@ -4323,7 +5091,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳益嘉",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝孟謙",
@@ -4334,7 +5104,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝孟謙",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳威宇",
@@ -4345,7 +5117,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳威宇",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭世奇",
@@ -4356,7 +5130,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭世奇",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "簡亦炬",
@@ -4367,7 +5143,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "簡亦炬",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝孟謙",
@@ -4378,7 +5156,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝孟謙",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳建霖",
@@ -4389,7 +5169,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳建霖",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李孝貞",
@@ -4400,7 +5182,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李孝貞",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳威宇",
@@ -4411,7 +5195,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳威宇",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張兆瑋",
@@ -4422,7 +5208,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張兆瑋",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李書欣",
@@ -4433,7 +5221,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李書欣\n(整形外科0270)\n蔡明哲\n(整形外科0272)",
       "page": 6,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡明哲",
@@ -4444,7 +5234,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李書欣\n(整形外科0270)\n蔡明哲\n(整形外科0272)",
       "page": 6,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李書欣",
@@ -4455,7 +5247,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李書欣\n(整形外科0270)\n李孝貞\n(整形外科0276)",
       "page": 6,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李孝貞",
@@ -4466,7 +5260,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李書欣\n(整形外科0270)\n李孝貞\n(整形外科0276)",
       "page": 6,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡明哲",
@@ -4477,7 +5273,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡明哲\n(整形外科0272)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李孝貞",
@@ -4488,7 +5286,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李孝貞\n(整形外科0272)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃書鴻",
@@ -4499,7 +5299,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃書鴻\n(整形外科0270)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃書鴻",
@@ -4510,7 +5312,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃書鴻\n(整形外科0270)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張兆瑋",
@@ -4521,7 +5325,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張兆瑋\n(整形外科0276)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林幸道",
@@ -4532,7 +5338,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林幸道",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭耀仁",
@@ -4543,7 +5351,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭耀仁",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蕭世奇",
@@ -4554,7 +5364,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭世奇",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蔡明哲",
@@ -4565,7 +5377,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡明哲",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李孝貞",
@@ -4576,7 +5390,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李孝貞",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳益嘉",
@@ -4587,7 +5403,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳益嘉",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "簡亦炬",
@@ -4598,7 +5416,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "簡亦炬",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳威宇",
@@ -4609,7 +5429,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳威宇",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭耀仁",
@@ -4620,7 +5442,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭耀仁",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蔡明哲",
@@ -4631,7 +5455,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/2.11/16.11/30\n蔡明哲\n12/14.12/28\n11/9.11/23\n吳益嘉\n12/7.12/21",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "吳益嘉",
@@ -4642,7 +5468,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/2.11/16.11/30\n蔡明哲\n12/14.12/28\n11/9.11/23\n吳益嘉\n12/7.12/21",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃書鴻",
@@ -4653,7 +5481,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃書鴻\n(18:00開始看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李孝貞",
@@ -4664,7 +5494,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李孝貞\n11/5.11/19.\n12/3.12/17.12/31\n11/12.11/26\n陳威宇\n12/10.12/24",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳威宇",
@@ -4675,7 +5507,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李孝貞\n11/5.11/19.\n12/3.12/17.12/31\n11/12.11/26\n陳威宇\n12/10.12/24",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "蕭世奇",
@@ -4686,7 +5520,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/6.11/20\n蕭世奇\n12/4.12/18 \n11/13.11/27\n陳建霖\n12/11",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳建霖",
@@ -4697,7 +5533,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/6.11/20\n蕭世奇\n12/4.12/18 \n11/13.11/27\n陳建霖\n12/11",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "賴雅薇",
@@ -4708,7 +5546,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "賴雅薇\n(18:00開始看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳伯榕",
@@ -4719,7 +5559,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳伯榕\n(大腸直腸外科)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳彥成",
@@ -4730,7 +5572,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥成\n (大腸直腸外科)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高睿汝",
@@ -4741,7 +5585,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高睿汝\n(甲狀腺及疝氣)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊捷翰",
@@ -4752,7 +5598,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊捷翰\n■\n(乳房外科)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇偉智",
@@ -4763,7 +5611,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇偉智\n(大腸直腸外科)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊麒翰",
@@ -4774,7 +5624,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊麒翰\n(大腸直腸外科)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映融",
@@ -4785,7 +5637,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳映融\n(大腸直腸外科)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇家弘",
@@ -4796,7 +5650,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇家弘\n(甲狀腺及疝氣)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁心柔",
@@ -4807,7 +5663,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "梁心柔\n \n(肝膽胰.甲狀腺.疝氣)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張琮琨",
@@ -4818,7 +5676,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張琮琨\n(大腸直腸外科)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周世華",
@@ -4829,7 +5689,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "★\n周世華\n©",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李憲斌",
@@ -4840,7 +5702,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李憲斌",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉又瑋",
@@ -4851,7 +5715,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉又瑋",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李彥龍",
@@ -4862,7 +5728,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李彥龍",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李瑞英",
@@ -4873,7 +5741,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李瑞英",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "姜宏興",
@@ -4884,7 +5754,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "姜宏興",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周世華",
@@ -4895,7 +5767,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "★\n周世華\n©",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李憲斌",
@@ -4906,7 +5780,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李憲斌",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉又瑋",
@@ -4917,7 +5793,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉又瑋\n(13:30\n開始看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張博智",
@@ -4928,7 +5806,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張博智\n○",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳楷樺",
@@ -4939,7 +5819,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳楷樺",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張庭瑋",
@@ -4950,7 +5832,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張庭瑋",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳楷樺",
@@ -4961,7 +5845,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳楷樺\n(看診地點：外傷及重症外科門診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張庭瑋",
@@ -4972,7 +5858,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張庭瑋",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張庭瑋",
@@ -4983,7 +5871,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張庭瑋",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張博智",
@@ -4994,7 +5884,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張博智",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林釗佑",
@@ -5005,7 +5897,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林釗佑",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張鈺堂",
@@ -5016,7 +5910,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張鈺堂",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張鈺堂",
@@ -5027,7 +5923,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張鈺堂\n\n(短腸症及小腸移植)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林釗佑",
@@ -5038,7 +5936,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林釗佑",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡鋒繼",
@@ -5049,7 +5949,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/4.11/18\n蔡鋒繼\n12/2.12/16.12/30\n11/11.11/25\n林彥克\n12/9.12/23\n(採先報到先看診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林彥克",
@@ -5060,7 +5962,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/4.11/18\n蔡鋒繼\n12/2.12/16.12/30\n11/11.11/25\n林彥克\n12/9.12/23\n(採先報到先看診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳昭文",
@@ -5071,7 +5975,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳昭文\n(教學門診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳昭文",
@@ -5082,7 +5988,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/6.11/27\n陳昭文\n12/18\n郭良基\n11/13.12/4\n(採先報到先看診)\n高睿汝\n11/20.12/11",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "郭良基",
@@ -5093,7 +6001,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/6.11/27\n陳昭文\n12/18\n郭良基\n11/13.12/4\n(採先報到先看診)\n高睿汝\n11/20.12/11",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "高睿汝",
@@ -5104,7 +6014,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/6.11/27\n陳昭文\n12/18\n郭良基\n11/13.12/4\n(採先報到先看診)\n高睿汝\n11/20.12/11",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "唐貞綾",
@@ -5115,7 +6027,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "唐貞綾\n11/16\n12/7.12/28\n許祐銘\n11/2.11/30\n12/14.12/21\n葉永松\n11/9.11/23",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "許祐銘",
@@ -5126,7 +6040,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "唐貞綾\n11/16\n12/7.12/28\n許祐銘\n11/2.11/30\n12/14.12/21\n葉永松\n11/9.11/23",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "葉永松",
@@ -5137,7 +6053,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "唐貞綾\n11/16\n12/7.12/28\n許祐銘\n11/2.11/30\n12/14.12/21\n葉永松\n11/9.11/23",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳楷樺",
@@ -5148,7 +6066,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/2.11/16.\n陳楷樺\n▲\n12/7.12/21\n(看診地點：胸腔外科二診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "張庭瑋",
@@ -5159,7 +6079,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/19\n張庭瑋\n▲\n12/17\n11/26.\n張博智\n▲\n12/24",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "張博智",
@@ -5170,7 +6092,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/19\n張庭瑋\n▲\n12/17\n11/26.\n張博智\n▲\n12/24",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "李瑞英",
@@ -5181,7 +6105,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/13.11/27\n李瑞英\n▲\n12/11\n(看診地點:胸腔外科一診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "李京錞",
@@ -5192,7 +6118,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李京錞",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡祥麟",
@@ -5203,7 +6131,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡祥麟",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇偉智",
@@ -5214,7 +6144,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇偉智",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李奕杰",
@@ -5225,7 +6157,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李奕杰",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃敬文",
@@ -5236,7 +6170,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃敬文\nV\n●",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "程芳聖",
@@ -5247,7 +6183,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "程芳聖\n11/14.12/19\n陳映融\n11/21.12/12\n楊麒翰\n11/28.12/5",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳映融",
@@ -5258,7 +6196,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "程芳聖\n11/14.12/19\n陳映融\n11/21.12/12\n楊麒翰\n11/28.12/5",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "楊麒翰",
@@ -5269,7 +6209,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "程芳聖\n11/14.12/19\n陳映融\n11/21.12/12\n楊麒翰\n11/28.12/5",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃敬文",
@@ -5280,7 +6222,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃敬文\nV\n●",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王照元",
@@ -5291,7 +6235,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王照元\n●\n(採先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳伯榕",
@@ -5302,7 +6248,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳伯榕",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡祥麟",
@@ -5313,7 +6261,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡祥麟",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王照元",
@@ -5324,7 +6274,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王照元\n●\n(採先報到先看診)(晚上7:30前報到)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張琮琨",
@@ -5335,7 +6287,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張琮琨",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王照元",
@@ -5346,7 +6300,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王照元\n●\n(採先報到先看診)(晚上8點前報到)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "程芳聖",
@@ -5357,7 +6313,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "程芳聖",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄞子傑",
@@ -5368,7 +6326,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄞子傑",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "程芳聖",
@@ -5379,7 +6339,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "程芳聖",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映融",
@@ -5390,7 +6352,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳映融",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊麒翰",
@@ -5401,7 +6365,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊麒翰",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃建偉",
@@ -5412,7 +6378,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃建偉\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李金德",
@@ -5423,7 +6391,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李金德\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊樹宏",
@@ -5434,7 +6404,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊樹宏\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊世昌",
@@ -5445,7 +6417,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊世昌\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳柏宣",
@@ -5456,7 +6430,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳柏宣\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶維",
@@ -5467,7 +6443,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇昶維\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張文燦",
@@ -5478,7 +6456,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張文燦\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊世昌",
@@ -5489,7 +6469,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊世昌\n※\n(限約診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊世昌",
@@ -5500,7 +6482,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "莊世昌※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁心柔",
@@ -5511,7 +6495,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "梁心柔\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊樹宏",
@@ -5522,7 +6508,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊樹宏\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王森稔",
@@ -5533,7 +6521,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王森稔\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "游民偉",
@@ -5544,7 +6534,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "游民偉\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇文隆",
@@ -5555,7 +6547,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇文隆\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "游民偉",
@@ -5566,7 +6560,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "游民偉\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊樹宏",
@@ -5577,7 +6573,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊樹宏\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳家銓",
@@ -5588,7 +6586,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳家銓\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶維",
@@ -5599,7 +6599,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇昶維\n※",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張文燦",
@@ -5610,7 +6612,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張文燦\n\n(採先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊世昌",
@@ -5621,7 +6625,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊世昌\n\n(採先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李明哲",
@@ -5632,7 +6638,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/14.11/28\n李明哲\n\n12/12.12/26 \n(早上9:00開始看診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "張文燦",
@@ -5643,7 +6651,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張文燦\n\n(限約診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "張文燦",
@@ -5654,7 +6664,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張文燦\n\n (採先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊世昌",
@@ -5665,7 +6677,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "莊世昌",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "巫承哲",
@@ -5676,7 +6690,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "巫承哲",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李忠良",
@@ -5687,7 +6703,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李忠良",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李忠良",
@@ -5698,7 +6716,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李忠良",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李忠良",
@@ -5709,7 +6729,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李忠良",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "侯明鋒",
@@ -5720,7 +6742,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "侯明鋒\n(採先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余哲丞",
@@ -5731,7 +6755,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "余哲丞",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高捷妮",
@@ -5742,7 +6768,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高捷妮",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊濱輔",
@@ -5753,7 +6781,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊濱輔\n(PM2:00開始看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭家瑜",
@@ -5764,7 +6794,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "郭家瑜\n(18:00開始看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高橋秀長",
@@ -5775,7 +6807,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "高橋秀長\n(18:00開始看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊濱輔",
@@ -5786,7 +6820,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "楊濱輔\n(18:00開始看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊捷翰",
@@ -5797,7 +6833,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "莊捷翰",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "羅景州",
@@ -5808,7 +6846,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "羅景州",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊捷翰",
@@ -5819,7 +6859,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊捷翰",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高橋秀長",
@@ -5830,7 +6872,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高橋秀長\n(遺傳性乳癌諮詢)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高理鈞",
@@ -5841,7 +6885,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高理鈞",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余哲丞",
@@ -5852,7 +6898,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "余哲丞",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高理鈞",
@@ -5863,7 +6911,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高理鈞",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳益嘉",
@@ -5874,7 +6924,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳益嘉",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭家瑜",
@@ -5885,7 +6937,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭家瑜",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高橋秀長",
@@ -5896,7 +6950,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高橋秀長",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳芳銘",
@@ -5907,7 +6963,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳芳銘",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳芳銘",
@@ -5918,7 +6976,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳芳銘",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高捷妮",
@@ -5929,7 +6989,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高捷妮",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳政嫻",
@@ -5940,7 +7002,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳政嫻",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "施昇良",
@@ -5951,7 +7015,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "施昇良\n(採先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳芳銘",
@@ -5962,7 +7028,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳芳銘\n(限約診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳芳銘",
@@ -5973,7 +7041,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳芳銘\n(限約診)",
       "page": 6,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宏勳",
@@ -5984,7 +7054,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳宏勳",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "施昇良",
@@ -5995,7 +7067,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "施昇良\n(採先報到先看診)",
       "page": 6,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張詠斌",
@@ -6006,7 +7080,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張詠斌\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林志隆",
@@ -6017,7 +7093,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林志隆\nÙ\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "關皚麗",
@@ -6028,7 +7106,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "關皚麗\n®\n©\n(8:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃裕凱",
@@ -6039,7 +7119,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃裕凱\n²®\n©\n(8:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃裕凱",
@@ -6050,7 +7132,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃裕凱\n²®\n©\n(8:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭耿良",
@@ -6061,7 +7145,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭耿良\n®\n©\n",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "羅永欽",
@@ -6072,7 +7158,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "羅永欽\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉安祥",
@@ -6083,7 +7171,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉安祥\n²\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳界欣",
@@ -6094,7 +7184,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳界欣\n#\n®³\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉安祥",
@@ -6105,7 +7197,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉安祥\n²\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張智輝",
@@ -6116,7 +7210,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張智輝\nò\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "關皚麗",
@@ -6127,7 +7223,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "關皚麗\n®\n©\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭耿良",
@@ -6138,7 +7236,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "郭耿良\n®\n©\n\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "羅永欽",
@@ -6149,7 +7249,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "羅永欽\n©\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉安祥",
@@ -6160,7 +7262,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "劉安祥\n²\n©\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張詠斌",
@@ -6171,7 +7275,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張詠斌\n©\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡泰欣",
@@ -6182,7 +7288,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡泰欣\n#\n®\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張書瀚",
@@ -6193,7 +7301,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張書瀚\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林奕呈",
@@ -6204,7 +7314,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林奕呈\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳界欣",
@@ -6215,7 +7327,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳界欣\n#\n®³\n©\n(8:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇裕峯",
@@ -6226,7 +7340,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇裕峯\n#\nò\n©\n",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴肇廷",
@@ -6237,7 +7353,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "戴肇廷\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇裕峯",
@@ -6248,7 +7366,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇裕峯\n\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄒榮達",
@@ -6259,7 +7379,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄒榮達\n11/11.11/25\n©\n12/9.12/23\n11/4.11/18\n戴肇廷\n12/2.12/16.12/30",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "戴肇廷",
@@ -6270,7 +7392,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄒榮達\n11/11.11/25\n©\n12/9.12/23\n11/4.11/18\n戴肇廷\n12/2.12/16.12/30",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "張詠斌",
@@ -6281,7 +7405,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張詠斌\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林志隆",
@@ -6292,7 +7418,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林志隆\nÙ\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張肇銘",
@@ -6303,7 +7431,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張肇銘\n©\n(18:00開始看診，20:15前報到)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張智輝",
@@ -6314,7 +7444,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張智輝\nò\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "于大智",
@@ -6325,7 +7457,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "于大智\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡政宇",
@@ -6336,7 +7470,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡政宇\nÙ\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張肇銘",
@@ -6347,7 +7483,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張肇銘\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張肇銘",
@@ -6358,7 +7496,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張肇銘\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林奕呈",
@@ -6369,7 +7509,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林奕呈\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "于大智",
@@ -6380,7 +7522,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "于大智\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴肇廷",
@@ -6391,7 +7535,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "戴肇廷\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡泰欣",
@@ -6402,7 +7548,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡泰欣\n#\n®\n( 科診代碼：0212)\n張智輝\nò\n©\n( 科診代碼：0213)",
       "page": 7,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張智輝",
@@ -6413,7 +7561,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡泰欣\n#\n®\n( 科診代碼：0212)\n張智輝\nò\n©\n( 科診代碼：0213)",
       "page": 7,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林志隆",
@@ -6424,7 +7574,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林志隆\n#\n®\n( 科診代碼：0210)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林奕呈",
@@ -6435,7 +7587,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林奕呈\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃裕凱",
@@ -6446,7 +7600,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃裕凱\n²®òÙ\n©\n(8:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃裕凱",
@@ -6457,7 +7613,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃裕凱\n²®\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭耿良",
@@ -6468,7 +7626,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭耿良\n²®\n©",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉安祥",
@@ -6479,7 +7639,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉安祥\n²\n©\n( 科診代碼：0210)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林志隆",
@@ -6490,7 +7652,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林志隆\n#\n®\n( 科診代碼：0212)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝炯昭",
@@ -6501,7 +7665,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝炯昭",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃建偉",
@@ -6512,7 +7678,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃建偉",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾政哲",
@@ -6523,7 +7691,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾政哲",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳英富",
@@ -6534,7 +7704,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳英富\n(採先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃建偉",
@@ -6545,7 +7717,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃建偉",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝炯昭",
@@ -6556,7 +7730,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝炯昭\n(限約診)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "謝炯昭",
@@ -6567,7 +7743,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝炯昭",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱肇基",
@@ -6578,7 +7756,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱肇基",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾政哲",
@@ -6589,7 +7769,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾政哲",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱肇基",
@@ -6600,7 +7782,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "邱肇基\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "潘俊彥",
@@ -6611,7 +7795,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "潘俊彥",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "潘俊彥",
@@ -6622,7 +7808,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "潘俊彥",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳柏俞",
@@ -6633,7 +7821,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳柏俞",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "羅時逸",
@@ -6644,7 +7834,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "羅時逸",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳柏俞",
@@ -6655,7 +7847,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳柏俞",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "趙玴祥",
@@ -6666,7 +7860,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "趙玴祥",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "羅時逸",
@@ -6677,7 +7873,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "羅時逸",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳嘉炘",
@@ -6688,7 +7886,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳嘉炘\n(復健科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蕭世奇",
@@ -6699,7 +7899,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭世奇\n(整形外科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭耀仁",
@@ -6710,7 +7912,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭耀仁\n(整形外科)\n黃茂雄\n(復健科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃茂雄",
@@ -6721,7 +7925,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭耀仁\n(整形外科)\n黃茂雄\n(復健科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃書鴻",
@@ -6732,7 +7938,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃書鴻\n \n(整形外科)\n林明頡\n(內分泌科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林明頡",
@@ -6743,7 +7951,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃書鴻\n \n(整形外科)\n林明頡\n(內分泌科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳威宇",
@@ -6754,7 +7964,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳威宇\n(整形外科)\n陳怡禎\n(復健科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡禎",
@@ -6765,7 +7977,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳威宇\n(整形外科)\n陳怡禎\n(復健科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳嘉炘",
@@ -6776,7 +7990,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "栢\n許\n超\n(心臟內科)\n陳嘉炘\n(復健科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李瑞英",
@@ -6787,7 +8003,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李瑞英\n(胸腔外科)\n林憲忠\n徐旭亮\n/\n(眼科)\n賴秋蓮\n楊淵韓\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林憲忠",
@@ -6798,7 +8016,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李瑞英\n(胸腔外科)\n林憲忠\n徐旭亮\n/\n(眼科)\n賴秋蓮\n楊淵韓\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "徐旭亮",
@@ -6809,7 +8029,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李瑞英\n(胸腔外科)\n林憲忠\n徐旭亮\n/\n(眼科)\n賴秋蓮\n楊淵韓\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴秋蓮",
@@ -6820,7 +8042,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李瑞英\n(胸腔外科)\n林憲忠\n徐旭亮\n/\n(眼科)\n賴秋蓮\n楊淵韓\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "楊淵韓",
@@ -6831,7 +8055,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李瑞英\n(胸腔外科)\n林憲忠\n徐旭亮\n/\n(眼科)\n賴秋蓮\n楊淵韓\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴春生",
@@ -6842,7 +8068,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴春生\n(整形外科)\n周世華\n(胸腔外科)\n賴昱宏\n李柏延\n/\n(眼科)\n賴秋蓮\n徐崇堯\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周世華",
@@ -6853,7 +8081,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴春生\n(整形外科)\n周世華\n(胸腔外科)\n賴昱宏\n李柏延\n/\n(眼科)\n賴秋蓮\n徐崇堯\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴昱宏",
@@ -6864,7 +8094,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴春生\n(整形外科)\n周世華\n(胸腔外科)\n賴昱宏\n李柏延\n/\n(眼科)\n賴秋蓮\n徐崇堯\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李柏延",
@@ -6875,7 +8107,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴春生\n(整形外科)\n周世華\n(胸腔外科)\n賴昱宏\n李柏延\n/\n(眼科)\n賴秋蓮\n徐崇堯\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴秋蓮",
@@ -6886,7 +8120,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴春生\n(整形外科)\n周世華\n(胸腔外科)\n賴昱宏\n李柏延\n/\n(眼科)\n賴秋蓮\n徐崇堯\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "徐崇堯",
@@ -6897,7 +8133,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴春生\n(整形外科)\n周世華\n(胸腔外科)\n賴昱宏\n李柏延\n/\n(眼科)\n賴秋蓮\n徐崇堯\n/\n(神經內科)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "盧奕丞",
@@ -6908,7 +8146,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧奕丞",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周笑華",
@@ -6919,7 +8159,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周笑華",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余廣亮",
@@ -6930,7 +8172,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "余廣亮\n(教學門診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許弘德",
@@ -6941,7 +8185,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許弘德",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周笑華",
@@ -6952,7 +8198,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周笑華",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉彥青",
@@ -6963,7 +8211,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉彥青",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "程廣義",
@@ -6974,7 +8224,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "程廣義",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周笑華",
@@ -6985,7 +8237,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周笑華\n(教學門診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "朱光興",
@@ -6996,7 +8250,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/12.11/26\n朱光興\n12/10.12/24",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "蘇妙佩",
@@ -7007,7 +8263,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇妙佩",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李宗興",
@@ -7018,7 +8276,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李宗興",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "藍政哲",
@@ -7029,7 +8289,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "藍政哲\n#\n¿",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭詩宗",
@@ -7040,7 +8302,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭詩宗",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭詩宗",
@@ -7051,7 +8315,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭詩宗\n",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "藍政哲",
@@ -7062,7 +8328,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "藍政哲",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "余幸司",
@@ -7073,7 +8341,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "余幸司",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泱伊",
@@ -7084,7 +8354,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳泱伊\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林聖堯",
@@ -7095,7 +8367,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林聖堯",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泱伊",
@@ -7106,7 +8380,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳泱伊\n★\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳盈君",
@@ -7117,7 +8393,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳盈君",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇雍順",
@@ -7128,7 +8406,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/12.11/26\n蘇雍順\n12/10.12/24\n11/5.11/19\n楊亭亭\n12/3.12/17.12/31",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "楊亭亭",
@@ -7139,7 +8419,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/12.11/26\n蘇雍順\n12/10.12/24\n11/5.11/19\n楊亭亭\n12/3.12/17.12/31",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "胡楚松",
@@ -7150,7 +8432,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "胡楚松",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "藍政哲",
@@ -7161,7 +8445,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "藍政哲",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳盈君",
@@ -7172,7 +8458,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳盈君",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泱伊",
@@ -7183,7 +8471,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳泱伊\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林聖堯",
@@ -7194,7 +8484,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林聖堯\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "胡楚松",
@@ -7205,7 +8497,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "胡楚松\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳盈君",
@@ -7216,7 +8510,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳盈君",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "胡楚松",
@@ -7227,7 +8523,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡楚松",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林聖堯",
@@ -7238,7 +8536,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林聖堯",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林起翎",
@@ -7249,7 +8549,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林起翎",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張瑞朝",
@@ -7260,7 +8562,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張瑞朝",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱莉雯",
@@ -7271,7 +8575,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱莉雯",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱莉雯",
@@ -7282,7 +8588,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱莉雯",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱莉雯",
@@ -7293,7 +8601,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱莉雯",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王暉景",
@@ -7304,7 +8614,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "◎\n王暉景\n¿\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林起翎",
@@ -7315,7 +8627,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林起翎",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張瑞朝",
@@ -7326,7 +8640,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張瑞朝",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王暉景",
@@ -7337,7 +8653,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王暉景\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱莉雯",
@@ -7348,7 +8666,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "邱莉雯\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王暉景",
@@ -7359,7 +8679,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "◎\n王暉景\n¿\n(先報到先看診)\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱思豪",
@@ -7370,7 +8692,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "邱思豪",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳青穎",
@@ -7381,7 +8705,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳青穎●\n(先報到先看診)\n(18:00開始看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泱伊",
@@ -7392,7 +8718,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳泱伊\n¿\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林起翎",
@@ -7403,7 +8731,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林起翎",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳青穎",
@@ -7414,7 +8744,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳青穎\n●\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王暉景",
@@ -7425,7 +8757,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王暉景\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱莉雯",
@@ -7436,7 +8770,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱莉雯\n¿",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱思豪",
@@ -7447,7 +8783,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱思豪",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳青穎",
@@ -7458,7 +8796,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳青穎 \n●\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林聖堯",
@@ -7469,7 +8809,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林聖堯",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林起翎",
@@ -7480,7 +8822,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林起翎",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳青穎",
@@ -7491,7 +8835,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳青穎\n●\n(先報到先看診)",
       "page": 7,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許新輝",
@@ -7502,7 +8848,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/13.11/27\n許新輝\n12/4.12/18\n11/6.11/20\n許喻涵\n12/11",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "許喻涵",
@@ -7513,7 +8861,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/13.11/27\n許新輝\n12/4.12/18\n11/6.11/20\n許喻涵\n12/11",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "吳青穎",
@@ -7524,7 +8874,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳青穎\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "邱莉雯",
@@ -7535,7 +8887,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱莉雯\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "藍政哲",
@@ -7546,7 +8900,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "藍政哲\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳泱伊",
@@ -7557,7 +8913,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳泱伊\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王暉景",
@@ -7568,7 +8926,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王暉景\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳盈君",
@@ -7579,7 +8939,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/28\n陳盈君\n▲\n12/5.12/19",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳盈君",
@@ -7590,7 +8952,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳盈君\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林起翎",
@@ -7601,7 +8965,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/10.11/24\n▲\n林起翎\n12/8.12/22\n▲\n11/3.11/17\n胡楚松\n12/1.12/15.12/29",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "胡楚松",
@@ -7612,7 +8978,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/10.11/24\n▲\n林起翎\n12/8.12/22\n▲\n11/3.11/17\n胡楚松\n12/1.12/15.12/29",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "藍政哲",
@@ -7623,7 +8991,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍政哲\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "邱思豪",
@@ -7634,7 +9004,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱思豪\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳盈君",
@@ -7645,7 +9017,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳盈君\n▲",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳泱伊",
@@ -7656,7 +9030,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳泱伊\n▲\n(18:00開始看診)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳青穎",
@@ -7667,7 +9043,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳青穎\n▲\n(18:00開始看診)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳盈君",
@@ -7678,7 +9056,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳盈君\n▲\n(18:00開始看診)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳青穎",
@@ -7689,7 +9069,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳青穎\n▲\n(18:00開始看診)",
       "page": 7,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳鏡瑚",
@@ -7700,7 +9082,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳鏡瑚",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳渝潔",
@@ -7711,7 +9095,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳渝潔",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瑋芸",
@@ -7722,7 +9108,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許瑋芸",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳鏡瑚",
@@ -7733,7 +9121,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳鏡瑚",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭昱伶",
@@ -7744,7 +9134,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭昱伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿廷",
@@ -7755,7 +9147,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/21\n陳姿廷\n12/5.12/19\n盧紫曦\n11/4.11/28\n12/12.12/26",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -7766,7 +9160,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/21\n陳姿廷\n12/5.12/19\n盧紫曦\n11/4.11/28\n12/12.12/26",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "郭昱伶",
@@ -7777,7 +9173,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭昱伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳渝潔",
@@ -7788,7 +9186,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳渝潔\n(限約診)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳渝潔",
@@ -7799,7 +9199,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳渝潔",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -7810,7 +9212,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -7821,7 +9225,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "盧紫曦\n(18:00開始看診)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳渝潔",
@@ -7832,7 +9238,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳渝潔\n(限約診)\n(依約診時間報到)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊蕙瑜",
@@ -7843,7 +9251,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "莊蕙瑜\n(限約診)\n(依約診時間報到)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "袁行修",
@@ -7854,7 +9264,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "袁行修",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱廣通",
@@ -7865,7 +9277,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱廣通",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -7876,7 +9290,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -7887,7 +9303,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "袁行修",
@@ -7898,7 +9316,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "袁行修",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭丞傑",
@@ -7909,7 +9329,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭丞傑",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王昇元",
@@ -7920,7 +9342,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王昇元",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -7931,7 +9355,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李詠詩",
@@ -7942,7 +9368,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李詠詩",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -7953,7 +9381,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李詠詩",
@@ -7964,7 +9394,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李詠詩\n(18:00開始看診)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -7975,7 +9407,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林冠伶\n(18:00開始看診)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -7986,7 +9420,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈靜茹",
@@ -7997,7 +9433,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "沈靜茹",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許証揚",
@@ -8008,7 +9446,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許証揚",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊曜瑜",
@@ -8019,7 +9459,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊曜瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8030,7 +9472,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -8041,7 +9485,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳鴻昇",
@@ -8052,7 +9498,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳鴻昇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "詹德富",
@@ -8063,7 +9511,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "詹德富",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -8074,7 +9524,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "莊蕙瑜\n(限約診)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "詹德富",
@@ -8085,7 +9537,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "詹德富",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8096,7 +9550,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭丞傑",
@@ -8107,7 +9563,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭丞傑\n▲",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳姿廷",
@@ -8118,7 +9576,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳姿廷",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡英美",
@@ -8129,7 +9589,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡英美",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿廷",
@@ -8140,7 +9602,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿廷",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方嘉宏",
@@ -8151,7 +9615,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "方嘉宏",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳怡潔",
@@ -8162,7 +9628,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳怡潔",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方嘉宏",
@@ -8173,7 +9641,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "方嘉宏\n(18:00開始看診)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱廣通",
@@ -8184,7 +9654,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "邱廣通\n(18:00開始看診)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李詠詩",
@@ -8195,7 +9667,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李詠詩\n(看診地點:尿動檢查室)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "詹德富",
@@ -8206,7 +9680,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "詹德富",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈靜茹",
@@ -8217,7 +9693,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "沈靜茹",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭昱伶",
@@ -8228,7 +9706,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭昱伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭昱伶",
@@ -8239,7 +9719,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭昱伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳鴻昇",
@@ -8250,7 +9732,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳鴻昇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "詹德富",
@@ -8261,7 +9745,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "詹德富",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡英美",
@@ -8272,7 +9758,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡英美",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿廷",
@@ -8283,7 +9771,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿廷",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -8294,7 +9784,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳鴻昇",
@@ -8305,7 +9797,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳鴻昇\n方嘉宏",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方嘉宏",
@@ -8316,7 +9810,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳鴻昇\n方嘉宏",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -8327,7 +9823,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方嘉宏",
@@ -8338,7 +9836,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "方嘉宏",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8349,7 +9849,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳渝潔",
@@ -8360,7 +9862,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳渝潔",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8371,7 +9875,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "/\n龍震宇\n鄭丞傑",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭丞傑",
@@ -8382,7 +9888,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "/\n龍震宇\n鄭丞傑",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8393,7 +9901,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊曜瑜",
@@ -8404,7 +9914,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊曜瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王昇元",
@@ -8415,7 +9927,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王昇元",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8426,7 +9940,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "詹德富",
@@ -8437,7 +9953,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "詹德富/陳渝潔",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳渝潔",
@@ -8448,7 +9966,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "詹德富/陳渝潔",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳鏡瑚",
@@ -8459,7 +9979,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳鏡瑚",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳渝潔",
@@ -8470,7 +9992,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳渝潔",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭丞傑",
@@ -8481,7 +10005,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭丞傑",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳鏡瑚",
@@ -8492,7 +10018,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳鏡瑚",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭丞傑",
@@ -8503,7 +10031,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭丞傑",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳渝潔",
@@ -8514,7 +10044,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳渝潔",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李詠詩",
@@ -8525,7 +10057,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李詠詩",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8536,7 +10070,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8547,7 +10083,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8558,7 +10096,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "龍震宇/鄭丞傑",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭丞傑",
@@ -8569,7 +10109,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "龍震宇/鄭丞傑",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊曜瑜",
@@ -8580,7 +10122,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊曜瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭丞傑",
@@ -8591,7 +10135,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭丞傑/龍震宇",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8602,7 +10148,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭丞傑/龍震宇",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -8613,7 +10161,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8624,7 +10174,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "詹德富",
@@ -8635,7 +10187,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "詹德富",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -8646,7 +10200,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜/盧紫曦",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8657,7 +10213,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜/盧紫曦",
       "page": 8,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8668,7 +10226,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8679,7 +10239,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8690,7 +10252,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8701,7 +10265,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8712,7 +10278,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊曜瑜",
@@ -8723,7 +10291,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊曜瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8734,7 +10304,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8745,7 +10317,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇\n(陰道雷射約診)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "龍震宇",
@@ -8756,7 +10330,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇\n(陰道雷射約診)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林冠伶",
@@ -8767,7 +10343,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林冠伶\n(陰道雷射約診)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "盧紫曦",
@@ -8778,7 +10356,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8789,7 +10369,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8800,7 +10382,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8811,7 +10395,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8822,7 +10408,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林冠伶",
@@ -8833,7 +10421,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林冠伶",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊曜瑜",
@@ -8844,7 +10434,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊曜瑜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8855,7 +10447,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "龍震宇",
@@ -8866,7 +10460,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龍震宇",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧紫曦",
@@ -8877,7 +10473,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧紫曦",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠彬",
@@ -8888,7 +10486,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭惠彬\n( 遺傳疾病諮詢)\n( 採先報到先看診)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳昭儒",
@@ -8899,7 +10499,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳昭儒\n▲\n( 親子鑑定諮詢)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳百薰",
@@ -8910,7 +10512,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳百薰\n( 蠶豆症及代謝性\n)\n疾患諮詢",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宗憲",
@@ -8921,7 +10525,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宗憲\n(雙週)\n▲\n( 家族性中風及心臟\n病之遺傳諮詢)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "詹德富",
@@ -8932,7 +10538,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "詹德富\n▲\n( 婚前遺傳及畸形兒\n)\n產前診斷諮詢",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴昱宏",
@@ -8943,7 +10551,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴昱宏\n▲\n( 眼科遺傳疾病)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭昱伶",
@@ -8954,7 +10564,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "郭昱伶\n▲\n( 產前遺傳諮詢及\n)\n染色體異常諮詢",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蕭惠彬",
@@ -8965,7 +10577,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭惠彬\n▲\n( 遺傳疾病及唐氏症整合門診)\n( 採先報到先看診)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "廖優美",
@@ -8976,7 +10590,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "廖優美",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖優美",
@@ -8987,7 +10603,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "廖優美",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許琬宜",
@@ -8998,7 +10616,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許琬宜",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林佩瑾",
@@ -9009,7 +10629,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林佩瑾",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏毅",
@@ -9020,7 +10642,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李柏毅",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許琬宜",
@@ -9031,7 +10655,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/28\n許琬宜\n12/12.12/26\n11/14.11/21\n林佩瑾\n12/5.12/19",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林佩瑾",
@@ -9042,7 +10668,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/28\n許琬宜\n12/12.12/26\n11/14.11/21\n林佩瑾\n12/5.12/19",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "李柏毅",
@@ -9053,7 +10681,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李柏毅",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許琬宜",
@@ -9064,7 +10694,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許琬宜\n \n(看診地點：小兒血液腫瘤科)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱世欣",
@@ -9075,7 +10707,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱世欣\n \n(看診地點：小兒血液腫瘤科)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱世欣",
@@ -9086,7 +10720,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱世欣\n \n(看診地點：小兒血液腫瘤科)",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖優美",
@@ -9097,7 +10733,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖優美",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏毅",
@@ -9108,7 +10746,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李柏毅\n▲\n(看診地點：小兒血液腫瘤科)",
       "page": 8,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "邱世欣",
@@ -9119,7 +10759,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱世欣\n★",
       "page": 8,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳怡真",
@@ -9130,7 +10772,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡真",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳俊仁",
@@ -9141,7 +10785,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳俊仁",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴任恭",
@@ -9152,7 +10798,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴任恭",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐仲豪",
@@ -9163,7 +10811,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐仲豪\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉怡慶",
@@ -9174,7 +10824,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉怡慶\n(兒童心臟疾病)\n.\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳彥賢",
@@ -9185,7 +10837,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳彥賢",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王藝錚",
@@ -9196,7 +10850,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王藝錚",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐仲豪",
@@ -9207,7 +10863,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "徐仲豪\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴任恭",
@@ -9218,7 +10876,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "戴任恭",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴任恭",
@@ -9229,7 +10889,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "戴任恭",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉怡慶",
@@ -9240,7 +10902,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "劉怡慶\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖優美",
@@ -9251,7 +10915,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "廖優美\n▲",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "廖優美",
@@ -9262,7 +10928,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "廖優美",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林佩瑾",
@@ -9273,7 +10941,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林佩瑾",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許琬宜",
@@ -9284,7 +10954,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許琬宜",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林佩瑾",
@@ -9295,7 +10967,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林佩瑾",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖優美",
@@ -9306,7 +10980,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "廖優美\n★\n(兒癌痊癒者追蹤及健康促進特別門診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林佩瑾",
@@ -9317,7 +10993,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林佩瑾",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許琬宜",
@@ -9328,7 +11006,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許琬宜",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱世欣",
@@ -9339,7 +11019,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱世欣",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱世欣",
@@ -9350,7 +11032,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱世欣",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖優美",
@@ -9361,7 +11045,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖優美",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏毅",
@@ -9372,7 +11058,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李柏毅",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊書婷",
@@ -9383,7 +11071,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊書婷\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳秀玲",
@@ -9394,7 +11084,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳秀玲\n",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鐘浩瑋",
@@ -9405,7 +11097,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鐘浩瑋",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳秀玲",
@@ -9416,7 +11110,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳秀玲",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇品淳",
@@ -9427,7 +11123,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇品淳",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳秀玲",
@@ -9438,7 +11136,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳秀玲\n(新生兒追蹤特別門診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇品淳",
@@ -9449,7 +11149,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇品淳\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊書婷",
@@ -9460,7 +11162,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊書婷 \nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡偉哲",
@@ -9471,7 +11175,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡偉哲",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾馨誼",
@@ -9482,7 +11188,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾馨誼\n11/5.11/19\n12/3.12/17",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "鐘浩瑋",
@@ -9493,7 +11201,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鐘浩瑋",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林龍昌",
@@ -9504,7 +11214,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林龍昌",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁文貞",
@@ -9515,7 +11227,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "梁文貞",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林龍昌",
@@ -9526,7 +11240,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林龍昌",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王晨華",
@@ -9537,7 +11253,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王晨華",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭宛綾",
@@ -9548,7 +11266,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭宛綾\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王晨華",
@@ -9559,7 +11279,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王晨華\n(雙週)",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "鐘育志",
@@ -9570,7 +11292,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鐘育志",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林龍昌",
@@ -9581,7 +11305,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林龍昌",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王晨華",
@@ -9592,7 +11318,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王晨華",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁文貞",
@@ -9603,7 +11331,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "梁文貞",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊瑞成",
@@ -9614,7 +11344,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊瑞成\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁文貞",
@@ -9625,7 +11357,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "梁文貞",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭宛綾",
@@ -9636,7 +11370,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蕭宛綾\nJ\n(單週)",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "鐘育志",
@@ -9647,7 +11383,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/20\n鐘育志 \n12/11",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "蕭惠彬",
@@ -9658,7 +11396,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭惠彬\n (採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳百薰",
@@ -9669,7 +11409,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳百薰",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王碩郁",
@@ -9680,7 +11422,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王碩郁\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王碩郁",
@@ -9691,7 +11435,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王碩郁\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠彬",
@@ -9702,7 +11448,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭惠彬\n (採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王登豪",
@@ -9713,7 +11461,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王登豪",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠彬",
@@ -9724,7 +11474,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蕭惠彬\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王碩郁",
@@ -9735,7 +11487,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王碩郁\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "朱育德",
@@ -9746,7 +11500,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "朱育德",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張凱婷",
@@ -9757,7 +11513,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張凱婷",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李仲翔",
@@ -9768,7 +11526,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李仲翔",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪志興",
@@ -9779,7 +11539,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "洪志興",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李敏生",
@@ -9790,7 +11552,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李敏生\n※\nJ\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李杰明",
@@ -9801,7 +11565,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李杰明\n※\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李敏生",
@@ -9812,7 +11578,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李敏生\n※\nJ\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李敏生",
@@ -9823,7 +11591,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李敏生\n※\nJ\n(採先報到先看診)\n(18:00開始看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林奕文",
@@ -9834,7 +11604,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林奕文",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林奕文",
@@ -9845,7 +11617,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林奕文",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "施相宏",
@@ -9856,7 +11630,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "施相宏",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "施相宏",
@@ -9867,7 +11643,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "施相宏\n(18:00開始看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王一帆",
@@ -9878,7 +11656,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王一帆\n(隔週)",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "張婷媛",
@@ -9889,7 +11669,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張婷媛",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張婷媛",
@@ -9900,7 +11682,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張婷媛",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張婷媛",
@@ -9911,7 +11695,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張婷媛",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁文貞",
@@ -9922,7 +11708,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "梁文貞\n \n( 初診請於10 點前報到)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林龍昌",
@@ -9933,7 +11721,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林龍昌",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王晨華",
@@ -9944,7 +11734,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王晨華",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭宛綾",
@@ -9955,7 +11747,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭宛綾\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林貝芸",
@@ -9966,7 +11760,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林貝芸\n \n( 初診限掛6 歲以下兒童)",
       "page": 9,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉黛玲",
@@ -9977,7 +11773,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉黛玲",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊瑞成",
@@ -9988,7 +11786,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊瑞成\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴任恭",
@@ -9999,7 +11799,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴任恭",
       "page": 9,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃書健",
@@ -10010,7 +11812,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃書健\n11/7.12/5\n徐仲豪",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "徐仲豪",
@@ -10021,7 +11825,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃書健\n11/7.12/5\n徐仲豪",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "王碩郁",
@@ -10032,7 +11838,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王碩郁\n(採先報到先看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鐘育志",
@@ -10043,7 +11851,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "/\n鐘育志\n梁文貞\n(限約診)\n(看診地點：E棟5樓神經肌肉疾病防治中心)",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "梁文貞",
@@ -10054,7 +11864,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "/\n鐘育志\n梁文貞\n(限約診)\n(看診地點：E棟5樓神經肌肉疾病防治中心)",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鐘育志",
@@ -10065,7 +11877,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鐘育志\n(限約診)",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鐘育志",
@@ -10076,7 +11890,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鐘育志\n(限約診)\n/\n梁文貞",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "梁文貞",
@@ -10087,7 +11903,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鐘育志\n(限約診)\n/\n梁文貞",
       "page": 9,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃伯穎",
@@ -10098,7 +11916,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃伯穎\n●",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "梁文貞",
@@ -10109,7 +11929,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "梁文貞\n(看診地點：初診室)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宜靜",
@@ -10120,7 +11942,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宜靜",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡偉哲",
@@ -10131,7 +11955,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡偉哲",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宜靜",
@@ -10142,7 +11968,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宜靜",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊書婷",
@@ -10153,7 +11981,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊書婷\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "呂志忠",
@@ -10164,7 +11994,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "呂志忠\n△\n(15:00前完成報到)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇品淳",
@@ -10175,7 +12007,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇品淳\nJ",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃羽薇",
@@ -10186,7 +12020,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃羽薇",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳怡萱",
@@ -10197,7 +12033,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳怡萱",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃俊雄",
@@ -10208,7 +12046,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃俊雄",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃書彬",
@@ -10219,7 +12059,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃書彬\n \n(\n8:00\n)\n 此診\n 開始看診",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周以和",
@@ -10230,7 +12072,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周以和",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李香瑩",
@@ -10241,7 +12085,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李香瑩",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張君愷",
@@ -10252,7 +12098,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張君愷",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李香瑩",
@@ -10263,7 +12111,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李香瑩",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃書彬",
@@ -10274,7 +12124,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃書彬",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳妤甄",
@@ -10285,7 +12137,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳妤甄",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳明潭",
@@ -10296,7 +12150,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳明潭",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳文正",
@@ -10307,7 +12163,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳文正",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳妤甄",
@@ -10318,7 +12176,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳妤甄",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林崇裕",
@@ -10329,7 +12189,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林崇裕",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張顥瀚",
@@ -10340,7 +12202,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張顥瀚\n(18:00開始看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳怡萱",
@@ -10351,7 +12215,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳怡萱\n(18:00開始看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張君愷",
@@ -10362,7 +12228,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張君愷\n(18:00開始看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃俊農",
@@ -10373,7 +12241,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃俊農",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃書彬",
@@ -10384,7 +12254,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃書彬\n(8:00\n 開始看診\n)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李經家",
@@ -10395,7 +12267,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李經家",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "溫聖辰",
@@ -10406,7 +12280,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "溫聖辰",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳妤甄",
@@ -10417,7 +12293,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳妤甄",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳奕儒",
@@ -10428,7 +12306,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳奕儒",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉家駒",
@@ -10439,7 +12319,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉家駒",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧嘉文",
@@ -10450,7 +12332,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧嘉文",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "溫聖辰",
@@ -10461,7 +12345,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "溫聖辰",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧嘉文",
@@ -10472,7 +12358,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧嘉文",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李威明",
@@ -10483,7 +12371,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李威明",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉致毅",
@@ -10494,7 +12384,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "劉致毅\n(18:00開始看診)",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張顥瀚",
@@ -10505,7 +12397,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張顥瀚",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "阮雍順",
@@ -10516,7 +12410,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "阮雍順",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李永進",
@@ -10527,7 +12423,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李永進",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "阮雍順",
@@ -10538,7 +12436,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "阮雍順",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯宏龍",
@@ -10549,7 +12449,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "柯宏龍",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳浩瑋",
@@ -10560,7 +12462,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳浩瑋",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳文正",
@@ -10571,7 +12475,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳文正",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林崇裕",
@@ -10582,7 +12488,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林崇裕",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張顥瀚",
@@ -10593,7 +12501,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張顥瀚",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "錢祖明",
@@ -10604,7 +12514,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "錢祖明",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "闕光瞬",
@@ -10615,7 +12527,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "闕光瞬",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳浩瑋",
@@ -10626,7 +12540,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳浩瑋",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉信志",
@@ -10637,7 +12553,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉信志",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "闕光瞬",
@@ -10648,7 +12566,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "闕光瞬",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉信志",
@@ -10659,7 +12579,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉信志",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉致毅",
@@ -10670,7 +12592,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉致毅",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳奕儒",
@@ -10681,7 +12605,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳奕儒",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "闕光瞬",
@@ -10692,7 +12618,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "闕光瞬",
       "page": 9,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "杜品毅",
@@ -10703,7 +12631,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜品毅",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳建志",
@@ -10714,7 +12644,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳建志",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "呂衍謀",
@@ -10725,7 +12657,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "呂衍謀",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張瑞根",
@@ -10736,7 +12670,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張瑞根\n(採先報到先看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "呂衍謀",
@@ -10747,7 +12683,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "呂衍謀",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "呂衍謀",
@@ -10758,7 +12696,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "呂衍謀",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧康樂",
@@ -10769,7 +12709,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧康樂",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姝蓉",
@@ -10780,7 +12722,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姝蓉\n(約診)",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炫廸",
@@ -10791,7 +12735,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃炫廸",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈柏志",
@@ -10802,7 +12748,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "沈柏志\n(18歲以下患者掛號)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳易鉉",
@@ -10813,7 +12761,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳易鉉\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃士豪",
@@ -10824,7 +12774,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃士豪",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何承融",
@@ -10835,7 +12787,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "何承融",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧康樂",
@@ -10846,7 +12800,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧康樂",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何承融",
@@ -10857,7 +12813,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "何承融",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉文智",
@@ -10868,7 +12826,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉文智",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇景源",
@@ -10879,7 +12839,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇景源",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "田英俊",
@@ -10890,7 +12852,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "田英俊\n(軟骨再生特別門診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃士豪",
@@ -10901,7 +12865,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃士豪",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "杜品毅",
@@ -10912,7 +12878,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "杜品毅",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉文智",
@@ -10923,7 +12891,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉文智\n(教學門診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃鵬如",
@@ -10934,7 +12904,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃鵬如\n(採先報到先看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高志銘",
@@ -10945,7 +12917,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高志銘",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周伯禧",
@@ -10956,7 +12930,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周伯禧",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周伯禧",
@@ -10967,7 +12943,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周伯禧",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉秉政",
@@ -10978,7 +12956,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉秉政",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許家豪",
@@ -10989,7 +12969,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許家豪",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "傅尹志",
@@ -11000,7 +12982,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "傅尹志",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周伯禧",
@@ -11011,7 +12995,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周伯禧\n \n(約診-限運動醫學傷害)",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周伯禧",
@@ -11022,7 +13008,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周伯禧\n \n(約診-限運動醫學傷害)",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "許家豪",
@@ -11033,7 +13021,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許家豪",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "卓進益",
@@ -11044,7 +13034,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "卓進益\n(限脊椎特別門診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳勝凱",
@@ -11055,7 +13047,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳勝凱",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧政昌",
@@ -11066,7 +13060,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧政昌",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高志銘",
@@ -11077,7 +13073,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高志銘",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳崇桓",
@@ -11088,7 +13086,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳崇桓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳崇桓",
@@ -11099,7 +13099,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳崇桓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李天慶",
@@ -11110,7 +13112,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李天慶",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何承融",
@@ -11121,7 +13125,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何承融",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林育全",
@@ -11132,7 +13138,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林育全",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧政昌",
@@ -11143,7 +13151,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧政昌",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭裕民",
@@ -11154,7 +13164,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭裕民",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉文智",
@@ -11165,7 +13177,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉文智",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姝蓉",
@@ -11176,7 +13190,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳姝蓉",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李天慶",
@@ -11187,7 +13203,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李天慶",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳建志",
@@ -11198,7 +13216,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳建志",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳易鉉",
@@ -11209,7 +13229,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳易鉉",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈柏志",
@@ -11220,7 +13242,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "沈柏志",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林松彥",
@@ -11231,7 +13255,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林松彥",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉秉政",
@@ -11242,7 +13268,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉秉政",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姝蓉",
@@ -11253,7 +13281,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姝蓉",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃士豪",
@@ -11264,7 +13294,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃士豪",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳建志",
@@ -11275,7 +13307,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳建志",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姝蓉",
@@ -11286,7 +13320,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳姝蓉\n盧康樂\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧康樂",
@@ -11297,7 +13333,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳姝蓉\n盧康樂\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張瑞根",
@@ -11308,7 +13346,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張瑞根\n李天慶\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李天慶",
@@ -11319,7 +13359,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張瑞根\n李天慶\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳崇桓",
@@ -11330,7 +13372,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳崇桓\n劉秉政\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉秉政",
@@ -11341,7 +13385,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳崇桓\n劉秉政\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許家豪",
@@ -11352,7 +13398,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許家豪\n陳崇桓\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳崇桓",
@@ -11363,7 +13411,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許家豪\n陳崇桓\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧康樂",
@@ -11374,7 +13424,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧康樂\n李天慶\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李天慶",
@@ -11385,7 +13437,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧康樂\n李天慶\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林松彥",
@@ -11396,7 +13450,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林松彥\n黃士豪\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃士豪",
@@ -11407,7 +13463,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林松彥\n黃士豪\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉秉政",
@@ -11418,7 +13476,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉秉政",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姝蓉",
@@ -11429,7 +13489,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姝蓉\n許家豪\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許家豪",
@@ -11440,7 +13502,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姝蓉\n許家豪\n/",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡明哲",
@@ -11451,7 +13515,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡明哲\n(整形外科0272)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳威宇",
@@ -11462,7 +13528,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳威宇\n(整形外科0272)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "田英俊",
@@ -11473,7 +13541,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "田英俊\n(看診地點：骨科2診)",
       "page": 10,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜品毅",
@@ -11484,7 +13554,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "杜品毅\n(看診地點：健兒門診)",
       "page": 10,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡洪錦",
@@ -11495,7 +13567,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡洪錦",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡欣容",
@@ -11506,7 +13580,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡欣容",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧相如",
@@ -11517,7 +13593,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧相如",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳孟霓",
@@ -11528,7 +13606,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳孟霓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃柏穎",
@@ -11539,7 +13619,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃柏穎",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "譚俊祥",
@@ -11550,7 +13632,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "譚俊祥",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄺怡安",
@@ -11561,7 +13645,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/3.11/17\n✚\n鄺怡安\n \n12/1.12/15\n(14:00開始看診)\n11/10.11/24.\n楊博淞\n12/8.12/22\n(14:00開始看診)",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "楊博淞",
@@ -11572,7 +13658,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/3.11/17\n✚\n鄺怡安\n \n12/1.12/15\n(14:00開始看診)\n11/10.11/24.\n楊博淞\n12/8.12/22\n(14:00開始看診)",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林煒皓",
@@ -11583,7 +13671,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林煒皓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張贏心",
@@ -11594,7 +13684,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張贏心",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳建甫",
@@ -11605,7 +13697,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳建甫",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉立民",
@@ -11616,7 +13710,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉立民",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴秋蓮",
@@ -11627,7 +13723,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴秋蓮",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "趙雅琴",
@@ -11638,7 +13736,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "趙雅琴",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王心妙",
@@ -11649,7 +13749,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王心妙",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴秋蓮",
@@ -11660,7 +13762,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴秋蓮",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊淵韓",
@@ -11671,7 +13775,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊淵韓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉立民",
@@ -11682,7 +13788,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉立民",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王心妙",
@@ -11693,7 +13801,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王心妙",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周秉松",
@@ -11704,7 +13814,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周秉松",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周美鵑",
@@ -11715,7 +13827,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周美鵑",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林煒皓",
@@ -11726,7 +13840,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林煒皓\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊鴻",
@@ -11737,7 +13853,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳俊鴻\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何柏陵",
@@ -11748,7 +13866,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/4.11/18\n何柏陵\n12/2.12/16.12/30\n(18:00開始看診)",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "洪志憲",
@@ -11759,7 +13879,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "洪志憲\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧相如",
@@ -11770,7 +13892,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧相如",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "簡靖芳",
@@ -11781,7 +13905,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "簡靖芳",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林瑞泰",
@@ -11792,7 +13918,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林瑞泰",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝正芳",
@@ -11803,7 +13931,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝正芳",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王心妙",
@@ -11814,7 +13944,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王心妙",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何柏陵",
@@ -11825,7 +13957,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何柏陵",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃柏穎",
@@ -11836,7 +13970,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃柏穎",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳柏陞",
@@ -11847,7 +13983,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳柏陞",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡君儀",
@@ -11858,7 +13996,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡君儀",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳柏陞",
@@ -11869,7 +14009,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳柏陞\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "胡洪錦",
@@ -11880,7 +14022,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "胡洪錦\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡欣容",
@@ -11891,7 +14035,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蔡欣容\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊鴻",
@@ -11902,7 +14048,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊鴻",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐崇堯",
@@ -11913,7 +14061,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐崇堯",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林煥然",
@@ -11924,7 +14074,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林煥然",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曹維珈",
@@ -11935,7 +14087,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曹維珈",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊淵韓",
@@ -11946,7 +14100,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊淵韓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃玲鈞",
@@ -11957,7 +14113,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃玲鈞",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李穎昇",
@@ -11968,7 +14126,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李穎昇",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉立民",
@@ -11979,7 +14139,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉立民",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林懿慧",
@@ -11990,7 +14152,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林懿慧",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡欣容",
@@ -12001,7 +14165,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡欣容",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林秀芬",
@@ -12012,7 +14178,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林秀芬",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何柏陵",
@@ -12023,7 +14191,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "何柏陵",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林秀芬",
@@ -12034,7 +14204,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林秀芬",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李建勳",
@@ -12045,7 +14217,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李建勳",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林煒皓",
@@ -12056,7 +14230,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林煒皓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "趙雅琴",
@@ -12067,7 +14243,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "趙雅琴",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林秀芬",
@@ -12078,7 +14256,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林秀芬",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李穎昇",
@@ -12089,7 +14269,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李穎昇",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉威志",
@@ -12100,7 +14282,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "葉威志",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李穎昇",
@@ -12111,7 +14295,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李穎昇",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳孟霓",
@@ -12122,7 +14308,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳孟霓\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張贏心",
@@ -12133,7 +14321,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張贏心\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "趙雅琴",
@@ -12144,7 +14334,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "趙雅琴\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張贏心",
@@ -12155,7 +14347,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張贏心\n(18:00開始看診)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊鴻",
@@ -12166,7 +14360,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊鴻",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李建勳",
@@ -12177,7 +14373,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李建勳",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧相如",
@@ -12188,7 +14386,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧相如",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李建勳",
@@ -12199,7 +14399,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李建勳",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊淵韓",
@@ -12210,7 +14412,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊淵韓",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "譚俊祥",
@@ -12221,7 +14425,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "譚俊祥",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉立民",
@@ -12232,7 +14438,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉立民",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王心妙",
@@ -12243,7 +14451,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王心妙",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周秉松",
@@ -12254,7 +14464,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周秉松",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周美鵑",
@@ -12265,7 +14477,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周美鵑",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊鴻",
@@ -12276,7 +14490,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊鴻\n11/3.11/17\n林秀芬\n12/8.12/15\n吳孟霓\n12/22.12/29",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林秀芬",
@@ -12287,7 +14503,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊鴻\n11/3.11/17\n林秀芬\n12/8.12/15\n吳孟霓\n12/22.12/29",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "吳孟霓",
@@ -12298,7 +14516,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊鴻\n11/3.11/17\n林秀芬\n12/8.12/15\n吳孟霓\n12/22.12/29",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "賴秋蓮",
@@ -12309,7 +14529,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴秋蓮\n11/11.11/18\n12/9.12/16",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "趙雅琴",
@@ -12320,7 +14542,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "趙雅琴\n12/3.12/10\n徐崇堯\n12/24",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "徐崇堯",
@@ -12331,7 +14555,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "趙雅琴\n12/3.12/10\n徐崇堯\n12/24",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "譚俊祥",
@@ -12342,7 +14568,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/20.11/27\n譚俊祥\n12/11.12/18\n徐崇堯\n12/4",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "徐崇堯",
@@ -12353,7 +14581,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/20.11/27\n譚俊祥\n12/11.12/18\n徐崇堯\n12/4",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "徐崇堯",
@@ -12364,7 +14594,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "⊕\n徐崇堯\n(神經部1028)\n¶\n楊雅齡\n(中醫部2803)",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊雅齡",
@@ -12375,7 +14607,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "⊕\n徐崇堯\n(神經部1028)\n¶\n楊雅齡\n(中醫部2803)",
       "page": 10,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳嘉炘",
@@ -12386,7 +14620,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳嘉炘\n▲\n(復健部1801)",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "方怡雅",
@@ -12397,7 +14633,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "@\n方怡雅\n(\n1104)\n精神醫學部",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳裕豐",
@@ -12408,7 +14646,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳裕豐\n#\n(口腔顎面外科1331)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張博智",
@@ -12419,7 +14659,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張博智\n¥\n(體重管理中心1560)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃紀堯",
@@ -12430,7 +14672,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃紀堯\n＃\n(\n0602)\n耳鼻喉科",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "董懿容",
@@ -12441,7 +14685,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "¶\n董懿容\n(中醫部2801)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡明儒",
@@ -12452,7 +14698,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡明儒\n#\n(胸腔內科0142)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴任恭",
@@ -12463,7 +14711,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "戴任恭\n★\n(小兒心肺科0401)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李建勳",
@@ -12474,7 +14724,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李建勳\nn\n(失智症及輔助醫學)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐崇堯",
@@ -12485,7 +14737,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐崇堯\n●\n(癲癇及突發性異常)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐崇堯",
@@ -12496,7 +14750,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐崇堯\n11/5.11/12.11/19\n12/3.12/10.12/17.12/31\n(約診)(限掛20人)\n11/26\n李國瑋\nÙ\n12/24\n(頭痛及肉毒桿菌治療)\n09:00開始看診",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "李國瑋",
@@ -12507,7 +14763,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐崇堯\n11/5.11/12.11/19\n12/3.12/10.12/17.12/31\n(約診)(限掛20人)\n11/26\n李國瑋\nÙ\n12/24\n(頭痛及肉毒桿菌治療)\n09:00開始看診",
       "page": 10,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "吳孟霓",
@@ -12518,7 +14776,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳孟霓\n²\n(神經重症)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳柏陞",
@@ -12529,7 +14789,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳柏陞\n※\n \n(神經血管介入治療諮詢)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧相如",
@@ -12540,7 +14802,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧相如\nÙ\n(頭痛及肉毒桿菌治療)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "胡洪錦",
@@ -12551,7 +14815,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "胡洪錦\n \n(老年醫學科0181)\n(含神經內科.肌少症.跌倒評估及骨質疏鬆)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "簡靖芳",
@@ -12562,7 +14828,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "簡靖芳\nµ\n(動作障礙及肉毒桿菌治療)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪志憲",
@@ -12573,7 +14841,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "洪志憲\n»\n(疼痛及酸痛)",
       "page": 10,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憲忠",
@@ -12584,7 +14854,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憲忠\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉沛綱",
@@ -12595,7 +14867,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉沛綱",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憲忠",
@@ -12606,7 +14880,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憲忠\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李學宇",
@@ -12617,7 +14893,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李學宇\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉沛綱",
@@ -12628,7 +14906,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉沛綱",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳昱光",
@@ -12639,7 +14919,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳昱光\n11/14.11/28\n12/12.12/26\n李彥勳\n11/7.11/21\n12/5.12/19\n(視力保健)\n請於11:30前報到檢查",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "李彥勳",
@@ -12650,7 +14932,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳昱光\n11/14.11/28\n12/12.12/26\n李彥勳\n11/7.11/21\n12/5.12/19\n(視力保健)\n請於11:30前報到檢查",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林憲忠",
@@ -12661,7 +14945,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林憲忠\nö",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉沛綱",
@@ -12672,7 +14958,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉沛綱\nö",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憲忠",
@@ -12683,7 +14971,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林憲忠\nö\nõ",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉沛綱",
@@ -12694,7 +14984,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉沛綱\nS",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏延",
@@ -12705,7 +14997,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李柏延",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐旭亮",
@@ -12716,7 +15010,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐旭亮",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱力毅",
@@ -12727,7 +15023,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱力毅",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張祐誠",
@@ -12738,7 +15036,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張祐誠\n( 含糖尿病轉介特診)",
       "page": 11,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "紀宜均",
@@ -12749,7 +15049,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "紀宜均\nÌ\n(甲狀腺眼窩及眼整形特診)\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐旭亮",
@@ -12760,7 +15062,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐旭亮\nl\n(角膜塑型自費門診)\n請於10:00-11:30前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏延",
@@ -12771,7 +15075,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李柏延\n²\n▲",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "徐旭亮",
@@ -12782,7 +15088,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "徐旭亮\n⊙",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱力毅",
@@ -12793,7 +15101,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邱力毅\n⊙",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張祐誠",
@@ -12804,7 +15114,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張祐誠\nõ",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐旭亮",
@@ -12815,7 +15127,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "徐旭亮\n(門診時間：14:30-16:30)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏延",
@@ -12826,7 +15140,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李柏延\n▲\n請依約診時間報到",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "徐旭亮",
@@ -12837,7 +15153,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "徐旭亮\n⊙\n請依約診時間報到",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "張祐誠",
@@ -12848,7 +15166,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "張祐誠\n▼\nö\n請依約診時間報到",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴泓吉",
@@ -12859,7 +15179,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴泓吉\n \n( 含糖尿病轉介特診)",
       "page": 11,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -12870,7 +15192,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n 含糖尿病轉介特診\n(\n)",
       "page": 11,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -12881,7 +15205,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n 含糖尿病轉介特診\n(\n)",
       "page": 11,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "邱力毅",
@@ -12892,7 +15218,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱力毅\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴泓吉",
@@ -12903,7 +15231,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴泓吉\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴泓吉",
@@ -12914,7 +15244,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴泓吉\nö\nq\n▼\n請於15:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭凱駿",
@@ -12925,7 +15257,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭凱駿\nö\n請於14:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭凱駿",
@@ -12936,7 +15270,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭凱駿\nö\n請於14:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴泓吉",
@@ -12947,7 +15283,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴泓吉\nö\nq\n▼\n請於15:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳弘鈞",
@@ -12958,7 +15296,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳弘鈞",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾漢儀",
@@ -12969,7 +15309,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾漢儀",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳鏡安",
@@ -12980,7 +15322,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳鏡安\n11/4.11/18.\n12/2.12/16\n吳柏穎\n11/11.11/25\n12/9.12/23\n請於11:30前報到檢查",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "吳柏穎",
@@ -12991,7 +15335,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳鏡安\n11/4.11/18.\n12/2.12/16\n吳柏穎\n11/11.11/25\n12/9.12/23\n請於11:30前報到檢查",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "曾漢儀",
@@ -13002,7 +15348,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾漢儀",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳弘鈞",
@@ -13013,7 +15361,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳弘鈞",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳弘鈞",
@@ -13024,7 +15374,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳弘鈞\n▼",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾漢儀",
@@ -13035,7 +15387,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾漢儀\nq",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾漢儀",
@@ -13046,7 +15400,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾漢儀\nv",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳弘鈞",
@@ -13057,7 +15413,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳弘鈞\nö",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴昱宏",
@@ -13068,7 +15426,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴昱宏",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李柏延",
@@ -13079,7 +15439,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李柏延\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴昱宏",
@@ -13090,7 +15452,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴昱宏",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李彥勳",
@@ -13101,7 +15465,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/12.11/26\n李彥勳\n12/10.12/24\n11/5.11/19\n陳昱光\n12/3.12/17.12/31\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳昱光",
@@ -13112,7 +15478,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/12.11/26\n李彥勳\n12/10.12/24\n11/5.11/19\n陳昱光\n12/3.12/17.12/31\n請於11:00前報到檢查",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "賴昱宏",
@@ -13123,7 +15491,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴昱宏\n＃",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴昱宏",
@@ -13134,7 +15504,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴昱宏\n＃",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "紀立中",
@@ -13145,7 +15517,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "紀立中\n11/5.11/19\n12/3.12/17",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "許淑娟",
@@ -13156,7 +15530,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許淑娟",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳怡先",
@@ -13167,7 +15543,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡先\n \n( 甲狀腺眼窩及眼整形特診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許淑娟",
@@ -13178,7 +15556,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許淑娟",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邱威鈞",
@@ -13189,7 +15569,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邱威鈞\n請於11:30前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳怡先",
@@ -13200,7 +15582,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡先\n( 含糖尿病轉介特診)\n( 甲狀腺眼窩及眼整形特診)",
       "page": 11,
-      "conditional": false
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "許淑娟",
@@ -13211,7 +15595,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許淑娟\n¶",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許淑娟",
@@ -13222,7 +15608,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許淑娟\n¶",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳怡先",
@@ -13233,7 +15621,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳怡先\n＃\nÌ\n( 眼神經疾病特診)\n初診請於14:00前報到檢查",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳怡先",
@@ -13244,7 +15634,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳怡先\n＃\nÌ\n請依約診時間報到",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳國揚",
@@ -13255,7 +15647,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳國揚\n(看診地點：眼科五診)\n14:30-16:00 \n門診時間",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴昱宏",
@@ -13266,7 +15660,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴昱宏\n( 看診地點：眼科五診)( 限約診)",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴昱宏",
@@ -13277,7 +15673,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴昱宏\n( 看診地點：眼科五診)( 限約診)",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "張祐誠",
@@ -13288,7 +15686,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張祐誠\n( 限偏鄉轉介約診)",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "戴志峰",
@@ -13299,7 +15699,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴志峰\n \n( 鼻竇內視鏡手術特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王凌峰",
@@ -13310,7 +15712,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王凌峰\n \n( 鼻竇內視鏡手術特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃子晏",
@@ -13321,7 +15725,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃子晏\n( 甲狀腺、口腔頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李家和",
@@ -13332,7 +15738,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李家和\n \n( 發音困難、沙啞及音聲醫學)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林逸筑",
@@ -13343,7 +15751,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林逸筑\n \n( 甲狀腺、頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "商詠茹",
@@ -13354,7 +15764,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "商詠茹",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "簡禎佑",
@@ -13365,7 +15777,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "簡禎佑\n \n( 耳內視鏡手術、人工電子耳特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴妡方",
@@ -13376,7 +15790,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴妡方",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王緒佳",
@@ -13387,7 +15803,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王緒佳\n( 甲狀腺、頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴志峰",
@@ -13398,7 +15816,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "戴志峰\n \n( 鼻竇炎、鼻息肉特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃子晏",
@@ -13409,7 +15829,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃子晏\n( 甲狀腺、口腔頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林逸筑",
@@ -13420,7 +15842,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林逸筑\n(甲狀腺、頭頸腫瘤特別門診)\n(18:00開始看診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾良鵬",
@@ -13431,7 +15855,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾良鵬\n \n(口腔、頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王凌峰",
@@ -13442,7 +15868,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王凌峰\n \n(鼻整形)\n(18:00開始看診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳哲維",
@@ -13453,7 +15881,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳哲維★\n(18:00開始看診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾馨儀",
@@ -13464,7 +15894,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾馨儀\n(喉部疾患及嗓音吞嚥門診)\n(18:00開始看診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳哲維",
@@ -13475,7 +15907,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳哲維\n \n(\n 甲狀腺、頭頸咽喉腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾良鵬",
@@ -13486,7 +15920,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾良鵬\n( 口腔、頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭文烈",
@@ -13497,7 +15933,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭文烈",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "簡禎佑",
@@ -13508,7 +15946,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "簡禎佑\n \n(\n 耳疾、微創耳膜修補手術特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "郭文烈",
@@ -13519,7 +15959,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "郭文烈\n(09:00 開始看診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾良鵬",
@@ -13530,7 +15972,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾良鵬\n( 口腔、頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳哲維",
@@ -13541,7 +15985,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳哲維\n★",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾良鵬",
@@ -13552,7 +15998,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾良鵬\n(限約診)",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃紀堯",
@@ -13563,7 +16011,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃紀堯",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯皓允",
@@ -13574,7 +16024,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯皓允\n( 口腔及頭頸部腫瘤)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王詩瑋",
@@ -13585,7 +16037,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王詩瑋\n( 鼻竇炎、鼻腔內視鏡手術特診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴妡方",
@@ -13596,7 +16050,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "賴妡方\n(18:00開始看診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王詩瑋",
@@ -13607,7 +16063,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王詩瑋\n(18:00開始看診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王緒佳",
@@ -13618,7 +16076,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王緒佳\n( 口腔、頭頸腫瘤特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊承勳",
@@ -13629,7 +16089,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊承勳",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張寧家",
@@ -13640,7 +16102,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張寧家\n( 教學門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾馨儀",
@@ -13651,7 +16115,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾馨儀\n \n( 喉部疾患及嗓音吞嚥門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張寧家",
@@ -13662,7 +16128,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張寧家\n( 耳疾、眩暈症)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯皓允",
@@ -13673,7 +16141,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯皓允\n( 口腔及頭頸部腫瘤)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉禹宏",
@@ -13684,7 +16154,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉禹宏",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王詩瑋",
@@ -13695,7 +16167,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王詩瑋\n( 鼻科特別門診)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊承勳",
@@ -13706,7 +16180,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊承勳",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾馨儀",
@@ -13717,7 +16193,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾馨儀\n▲",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "孫宜緯",
@@ -13728,7 +16206,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "孫宜緯",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "孫宜緯",
@@ -13739,7 +16219,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "孫宜緯",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "商詠茹",
@@ -13750,7 +16232,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "商詠茹",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃紀堯",
@@ -13761,7 +16245,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃紀堯",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾馨儀",
@@ -13772,7 +16258,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾馨儀\n(限約診)",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃子晏",
@@ -13783,7 +16271,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃子晏\n(限約診)\n( 聲帶及喉部注射特診)",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李家和",
@@ -13794,7 +16284,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李家和\n▲",
       "page": 11,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林逸筑",
@@ -13805,7 +16297,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林逸筑\n★",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王碩郁",
@@ -13816,7 +16310,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王碩郁\n(\n0405)\n兒科",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐玲君",
@@ -13827,7 +16323,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n(\n1503)\n家醫科",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -13838,7 +16336,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜\n(婦產部0301)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐玲君",
@@ -13849,7 +16349,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n(\n1501)\n家醫科",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊蕙瑜",
@@ -13860,7 +16362,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊蕙瑜\n(婦產部0301)",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王碩郁",
@@ -13871,7 +16375,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王碩郁\n(\n0405)\n兒科",
       "page": 11,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -13882,7 +16388,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n⊙※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -13893,7 +16401,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王彤安\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -13904,7 +16414,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n※\n(採先報到先看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -13915,7 +16427,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡惠如\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -13926,7 +16440,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n⊙※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -13937,7 +16453,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n月\n王彤安\n12\n月\n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊家祺",
@@ -13948,7 +16466,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n月\n王彤安\n12\n月\n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "任君昊",
@@ -13959,7 +16479,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "任君昊\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -13970,7 +16492,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡惠如\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李鉌茗",
@@ -13981,7 +16505,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李鉌茗",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴筱晴",
@@ -13992,7 +16518,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "賴筱晴",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映蓉",
@@ -14003,7 +16531,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳映蓉\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉映君",
@@ -14014,7 +16544,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "劉映君\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "袁翊婷",
@@ -14025,7 +16557,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "袁翊婷\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳秉璁",
@@ -14036,7 +16570,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳秉璁\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖涵林",
@@ -14047,7 +16583,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "廖涵林\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊家祺",
@@ -14058,7 +16596,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊家祺",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃洽鑽",
@@ -14069,7 +16609,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -14080,7 +16622,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃冠兒\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -14091,7 +16635,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳韋如",
@@ -14102,7 +16648,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳韋如",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊弘毅",
@@ -14113,7 +16661,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊弘毅",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -14124,7 +16674,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼\n※\n(限約診)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "歐玲君",
@@ -14135,7 +16687,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n⊙※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -14146,7 +16700,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼\n(限約診)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳姿樺",
@@ -14157,7 +16713,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿樺",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方薇瑄",
@@ -14168,7 +16726,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "方薇瑄\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -14179,7 +16739,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李純瑩※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -14190,7 +16752,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃冠兒\n※\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -14201,7 +16765,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "沈政廷\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -14212,7 +16778,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n※\n(採先報到先看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉映君",
@@ -14223,7 +16791,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉映君",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -14234,7 +16804,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王彤安",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳秉璁",
@@ -14245,7 +16817,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳秉璁",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊家祺",
@@ -14256,7 +16830,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊家祺",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐玲君",
@@ -14267,7 +16843,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n⊙\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯韋媛",
@@ -14278,7 +16856,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯韋媛\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡育晧",
@@ -14289,7 +16869,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡育晧",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳韋如",
@@ -14300,7 +16882,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳韋如",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖涵林",
@@ -14311,7 +16895,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖涵林",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃志中",
@@ -14322,7 +16908,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃志中\n¸\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉益杰",
@@ -14333,7 +16921,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "劉益杰\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴雍哲",
@@ -14344,7 +16934,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "戴雍哲\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃鈺安",
@@ -14355,7 +16947,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃鈺安\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "袁翊婷",
@@ -14366,7 +16960,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "袁翊婷",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映蓉",
@@ -14377,7 +16973,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳映蓉",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -14388,7 +16986,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "沈政廷\n※",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿樺",
@@ -14399,7 +16999,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳姿樺\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -14410,7 +17012,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蔡惠如※\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳明蒼",
@@ -14421,7 +17025,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "吳明蒼\n(18:00開始看診)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -14432,7 +17038,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11\n月\n王彤安\n12\n月\n楊家祺\n(18:00開始看診)",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊家祺",
@@ -14443,7 +17051,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11\n月\n王彤安\n12\n月\n楊家祺\n(18:00開始看診)",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴志融",
@@ -14454,7 +17064,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴志融",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -14465,7 +17077,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "戴書郁",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -14476,7 +17090,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n林憶婷\n/",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -14487,7 +17103,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n林憶婷\n/",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -14498,7 +17116,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n蔡惠如\n/",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -14509,7 +17129,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n蔡惠如\n/",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "任君昊",
@@ -14520,7 +17142,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "任君昊",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -14531,7 +17155,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n戴書郁",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -14542,7 +17168,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n戴書郁",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃洽鑽",
@@ -14553,7 +17181,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -14564,7 +17194,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n黃冠兒",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -14575,7 +17207,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁\n黃冠兒",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -14586,7 +17220,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -14597,7 +17233,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩\n蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -14608,7 +17246,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n張庭瑋",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張庭瑋",
@@ -14619,7 +17259,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n張庭瑋",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐玲君",
@@ -14630,7 +17272,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n張博智",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張博智",
@@ -14641,7 +17285,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n張博智",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -14652,7 +17298,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼\n(限約診)\n蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蔡惠如",
@@ -14663,7 +17311,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼\n(限約診)\n蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "歐玲君",
@@ -14674,7 +17324,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n沈政廷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -14685,7 +17337,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君\n沈政廷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -14696,7 +17350,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼\n(限約診)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳姿樺",
@@ -14707,7 +17363,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿樺",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿樺",
@@ -14718,7 +17376,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳姿樺",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -14729,7 +17389,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李純瑩\n蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -14740,7 +17402,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李純瑩\n蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -14751,7 +17415,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃冠兒",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -14762,7 +17428,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "沈政廷",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -14773,7 +17441,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷 戴書郁\n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -14784,7 +17454,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷 戴書郁\n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊家祺",
@@ -14795,7 +17467,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷 戴書郁\n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃洽鑽",
@@ -14806,7 +17480,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽 王彤安\n劉映君",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -14817,7 +17493,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽 王彤安\n劉映君",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉映君",
@@ -14828,7 +17506,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃洽鑽 王彤安\n劉映君",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴書郁",
@@ -14839,7 +17519,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁 黃冠兒\n王彤安 袁翊婷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -14850,7 +17532,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁 黃冠兒\n王彤安 袁翊婷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -14861,7 +17545,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁 黃冠兒\n王彤安 袁翊婷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "袁翊婷",
@@ -14872,7 +17558,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴書郁 黃冠兒\n王彤安 袁翊婷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -14883,7 +17571,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩 蔡惠如\n吳秉璁",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -14894,7 +17584,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩 蔡惠如\n吳秉璁",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳秉璁",
@@ -14905,7 +17597,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李純瑩 蔡惠如\n吳秉璁",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -14916,7 +17610,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷 陳韋如 \n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳韋如",
@@ -14927,7 +17623,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷 陳韋如 \n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊家祺",
@@ -14938,7 +17636,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷 陳韋如 \n楊家祺",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊弘毅",
@@ -14949,7 +17649,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊弘毅 歐玲君\n任君昊",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐玲君",
@@ -14960,7 +17662,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊弘毅 歐玲君\n任君昊",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "任君昊",
@@ -14971,7 +17675,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊弘毅 歐玲君\n任君昊",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -14982,7 +17688,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼 蔡惠如\n柯韋媛 陳映蓉",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -14993,7 +17701,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼 蔡惠如\n柯韋媛 陳映蓉",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯韋媛",
@@ -15004,7 +17714,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼 蔡惠如\n柯韋媛 陳映蓉",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映蓉",
@@ -15015,7 +17727,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼 蔡惠如\n柯韋媛 陳映蓉",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "歐玲君",
@@ -15026,7 +17740,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君 沈政廷 \n李鉌茗 蔡育晧",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -15037,7 +17753,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君 沈政廷 \n李鉌茗 蔡育晧",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李鉌茗",
@@ -15048,7 +17766,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君 沈政廷 \n李鉌茗 蔡育晧",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡育晧",
@@ -15059,7 +17779,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "歐玲君 沈政廷 \n李鉌茗 蔡育晧",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -15070,7 +17792,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼 賴筱晴\n陳韋如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "賴筱晴",
@@ -15081,7 +17805,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼 賴筱晴\n陳韋如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳韋如",
@@ -15092,7 +17818,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼 賴筱晴\n陳韋如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿樺",
@@ -15103,7 +17831,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿樺 陳映蓉\n廖涵林",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映蓉",
@@ -15114,7 +17844,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿樺 陳映蓉\n廖涵林",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖涵林",
@@ -15125,7 +17857,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳姿樺 陳映蓉\n廖涵林",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳姿樺",
@@ -15136,7 +17870,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳姿樺 劉映君",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉映君",
@@ -15147,7 +17883,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳姿樺 劉映君",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李純瑩",
@@ -15158,7 +17896,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李純瑩 蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡惠如",
@@ -15169,7 +17909,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李純瑩 蔡惠如",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -15180,7 +17922,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃冠兒 吳秉璁",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳秉璁",
@@ -15191,7 +17935,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃冠兒 吳秉璁",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -15202,7 +17948,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "沈政廷 廖涵林",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "廖涵林",
@@ -15213,7 +17961,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "沈政廷 廖涵林",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -15224,7 +17974,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n(家醫一診.代碼1501)\n楊家祺\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊家祺",
@@ -15235,7 +17987,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷\n(家醫一診.代碼1501)\n楊家祺\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -15246,7 +18000,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王彤安\n \n(家醫一診.代碼1501)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -15257,7 +18013,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃冠兒\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映蓉",
@@ -15268,7 +18026,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n月\n陳映蓉\n▲\n12\n月\n王彤安\n▲\n \n(看診地點：癌症中心)\n (癌中一診.代碼2501) \n蔡惠如\n(家醫一診.代碼1501)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王彤安",
@@ -15279,7 +18039,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n月\n陳映蓉\n▲\n12\n月\n王彤安\n▲\n \n(看診地點：癌症中心)\n (癌中一診.代碼2501) \n蔡惠如\n(家醫一診.代碼1501)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蔡惠如",
@@ -15290,7 +18052,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n月\n陳映蓉\n▲\n12\n月\n王彤安\n▲\n \n(看診地點：癌症中心)\n (癌中一診.代碼2501) \n蔡惠如\n(家醫一診.代碼1501)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳炳仁",
@@ -15301,7 +18065,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳炳仁\n\n(老醫二診.代碼0126)\n陳韋如\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳韋如",
@@ -15312,7 +18078,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳炳仁\n\n(老醫二診.代碼0126)\n陳韋如\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "任君昊",
@@ -15323,7 +18091,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "任君昊\n \n(家醫一診.代碼1501)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -15334,7 +18104,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼\n \n(限約診)\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "沈政廷",
@@ -15345,7 +18117,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "沈政廷\n \n(家醫五診.代碼1505)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -15356,7 +18130,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼\n \n(限約診)\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳映蓉",
@@ -15367,7 +18143,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳映蓉\n(家醫一診.代碼1501)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -15378,7 +18156,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃冠兒\n(家醫二診.代碼1502)",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林憶婷",
@@ -15389,7 +18169,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林憶婷",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳炳仁",
@@ -15400,7 +18182,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳炳仁\n沈政廷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈政廷",
@@ -15411,7 +18195,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳炳仁\n沈政廷",
       "page": 12,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃冠兒",
@@ -15422,7 +18208,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃冠兒",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳建誼",
@@ -15433,7 +18221,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳建誼",
       "page": 12,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳正生",
@@ -15444,7 +18234,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳正生\n(含老年睡眠、情緒\n 及失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王鵬為",
@@ -15455,7 +18247,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王鵬為\n(整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林貝芸",
@@ -15466,7 +18260,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林貝芸\n(含兒青特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -15477,7 +18273,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n(含老年睡眠、情緒\n 及失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林貝芸",
@@ -15488,7 +18286,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林貝芸\n(含兒青特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃伯穎",
@@ -15499,7 +18299,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃伯穎\n(含兒青特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃俊仁",
@@ -15510,7 +18312,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃俊仁\n(含失眠特診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王鵬為",
@@ -15521,7 +18325,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王鵬為\n(整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許茵茵",
@@ -15532,7 +18338,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許茵茵\n(含兒青特別門診、 \n 整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王鵬為",
@@ -15543,7 +18351,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王鵬為\n(含酒癮特別門診)\n(限約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "簡千芮",
@@ -15554,7 +18364,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "簡千芮\n※\n(整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -15565,7 +18377,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "劉黛玲\n(含兒青特別門診、 \n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許茵茵",
@@ -15576,7 +18390,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "許茵茵\n(含兒青特別門診、\n 整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方怡雅",
@@ -15587,7 +18403,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "方怡雅\n(老年睡眠、情緒、 \n \n失智症及整合照護門診)\n(18:00開始看診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泰元",
@@ -15598,7 +18416,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳泰元",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -15609,7 +18429,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "周緯柏\n(含兒青特別門診、\n 整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -15620,7 +18442,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃俊仁",
@@ -15631,7 +18455,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃俊仁",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林皇吉",
@@ -15642,7 +18468,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "◎\n林皇吉",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳正生",
@@ -15653,7 +18481,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳正生\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳正生",
@@ -15664,7 +18494,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳正生\n(含老年睡眠、情緒及\n  失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林皇吉",
@@ -15675,7 +18507,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林皇吉\n(含酒癮特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -15686,7 +18520,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周緯柏\n(含酒癮特別門診、 \n 整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃俊仁",
@@ -15697,7 +18533,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃俊仁",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃俊仁",
@@ -15708,7 +18546,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃俊仁\n(含強迫症特診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳柏翰",
@@ -15719,7 +18559,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳柏翰",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯巧俐",
@@ -15730,7 +18572,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "柯巧俐",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林皇吉",
@@ -15741,7 +18585,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林皇吉",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃伯穎",
@@ -15752,7 +18598,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃伯穎\n(含兒青特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃伯穎",
@@ -15763,7 +18611,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃伯穎\n(含兒青特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -15774,7 +18624,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周緯柏\n(含酒癮特別門診、 \n  整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李佳璇",
@@ -15785,7 +18637,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李佳璇\n侯亭亘\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "侯亭亘",
@@ -15796,7 +18650,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李佳璇\n侯亭亘\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -15807,7 +18663,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃美鳳\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -15818,7 +18676,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃美鳳\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃伯穎",
@@ -15829,7 +18689,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃伯穎\n(含兒青特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏如佑",
@@ -15840,7 +18702,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顏如佑",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -15851,7 +18715,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃美鳳\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林柏成",
@@ -15862,7 +18728,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林柏成",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -15873,7 +18741,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周緯柏\n(含酒癮特別門診、 \n 整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -15884,7 +18754,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃美鳳\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯巧俐",
@@ -15895,7 +18767,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "柯巧俐",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏正芳",
@@ -15906,7 +18780,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏正芳\n(限約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "方怡雅",
@@ -15917,7 +18793,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "方怡雅\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -15928,7 +18806,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉黛玲\n(含兒青特別門診及 \n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泰元",
@@ -15939,7 +18819,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳泰元",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方怡雅",
@@ -15950,7 +18832,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "方怡雅\n (老年睡眠、情緒、 \n  \n失智症及整合照護門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泰元",
@@ -15961,7 +18845,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳泰元",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -15972,7 +18858,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "葉怡君\n(含老年睡眠、情緒及\n 失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳泰元",
@@ -15983,7 +18871,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳泰元",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李胤源",
@@ -15994,7 +18884,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李胤源\n林威霖\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林威霖",
@@ -16005,7 +18897,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李胤源\n林威霖\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -16016,7 +18910,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉黛玲\n(含兒青特別門診及 \n  失智症特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝耀德",
@@ -16027,7 +18923,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝耀德\n凃詒甯\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "凃詒甯",
@@ -16038,7 +18936,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝耀德\n凃詒甯\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -16049,7 +18949,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "葉怡君",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "顏正芳",
@@ -16060,7 +18962,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顏正芳",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "簡千芮",
@@ -16071,7 +18975,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "簡千芮\n(18歲以上)(限約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳鈺閔",
@@ -16082,7 +18988,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳鈺閔心理師\n(18歲以下)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -16093,7 +19001,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n陳正生\n.\n劉黛玲",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳正生",
@@ -16104,7 +19014,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n陳正生\n.\n劉黛玲",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -16115,7 +19027,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n陳正生\n.\n劉黛玲",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -16126,7 +19040,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃美鳳\n方怡雅\n.",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方怡雅",
@@ -16137,7 +19053,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃美鳳\n方怡雅\n.",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -16148,7 +19066,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n陳正生\n.\n黃美鳳\n劉黛玲\n.",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳正生",
@@ -16159,7 +19079,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n陳正生\n.\n黃美鳳\n劉黛玲\n.",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -16170,7 +19092,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n陳正生\n.\n黃美鳳\n劉黛玲\n.",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -16181,7 +19105,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉怡君\n陳正生\n.\n黃美鳳\n劉黛玲\n.",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳正生",
@@ -16192,7 +19118,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳正生",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方怡雅",
@@ -16203,7 +19131,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "方怡雅",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -16214,7 +19144,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃美鳳",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -16225,7 +19157,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "葉怡君",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃美鳳",
@@ -16236,7 +19170,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃美鳳",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -16247,7 +19183,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉黛玲\n周緯柏\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -16258,7 +19196,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉黛玲\n周緯柏\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林貝芸",
@@ -16269,7 +19209,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林貝芸",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -16280,7 +19222,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉黛玲",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林貝芸",
@@ -16291,7 +19235,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林貝芸",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃伯穎",
@@ -16302,7 +19248,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃伯穎",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -16313,7 +19261,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周緯柏",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許茵茵",
@@ -16324,7 +19274,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許茵茵",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -16335,7 +19287,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周緯柏",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉黛玲",
@@ -16346,7 +19300,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "劉黛玲",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許茵茵",
@@ -16357,7 +19313,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "許茵茵",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃伯穎",
@@ -16368,7 +19326,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "黃伯穎",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周緯柏",
@@ -16379,7 +19339,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "周緯柏\n黃伯穎\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃伯穎",
@@ -16390,7 +19352,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "周緯柏\n黃伯穎\n/",
       "page": 13,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李佳玲",
@@ -16401,7 +19365,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李佳玲\nê\n(含職災職能復健門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳嘉炘",
@@ -16412,7 +19378,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳嘉炘",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林克隆",
@@ -16423,7 +19391,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林克隆",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林克隆",
@@ -16434,7 +19404,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林克隆\np\n \n(含運動傷害特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃茂雄",
@@ -16445,7 +19417,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃茂雄",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳嘉炘",
@@ -16456,7 +19430,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳嘉炘\n※",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林克隆",
@@ -16467,7 +19443,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林克隆",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李佳玲",
@@ -16478,7 +19456,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李佳玲\nê\n(含職災職能復健門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳嘉炘",
@@ -16489,7 +19469,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳嘉炘",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李佳玲",
@@ -16500,7 +19482,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李佳玲",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李佳玲",
@@ -16511,7 +19495,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "李佳玲\n#\n(含身障運動門診)\n(18:00開始看診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "薛宇豪",
@@ -16522,7 +19508,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "薛宇豪\n(18:00開始看診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "薛宇豪",
@@ -16533,7 +19521,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "薛宇豪",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧彥伸",
@@ -16544,7 +19534,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "盧彥伸\n(\n)\n早療聯診",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾昱璇",
@@ -16555,7 +19547,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾昱璇\n&\n \n(含運動醫學特別門診)",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "闕嘉慧",
@@ -16566,7 +19560,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "闕嘉慧",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾昱璇",
@@ -16577,7 +19573,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾昱璇",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "薛宇豪",
@@ -16588,7 +19586,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "薛宇豪",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王薰毅",
@@ -16599,7 +19599,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王薰毅\n(\n)\n早療聯診",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "曾昱璇",
@@ -16610,7 +19612,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾昱璇",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林克隆",
@@ -16621,7 +19625,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林克隆",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "盧彥伸",
@@ -16632,7 +19638,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "盧彥伸",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳治廷",
@@ -16643,7 +19651,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳治廷\n鄭玄\n11\n月\n/\n(隔周)\n黃怡靜\n12\n月",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "鄭玄",
@@ -16654,7 +19664,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳治廷\n鄭玄\n11\n月\n/\n(隔周)\n黃怡靜\n12\n月",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃怡靜",
@@ -16665,7 +19677,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳治廷\n鄭玄\n11\n月\n/\n(隔周)\n黃怡靜\n12\n月",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "張永良",
@@ -16676,7 +19690,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張永良",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林晁瑞",
@@ -16687,7 +19703,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林晁瑞\n教學門診(約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林晁瑞",
@@ -16698,7 +19716,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林晁瑞\n教學門診(約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王薰毅",
@@ -16709,7 +19729,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王薰毅",
       "page": 13,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "周嘉駿",
@@ -16720,7 +19742,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周嘉駿\n教學門診(約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃怡靜",
@@ -16731,7 +19755,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃怡靜\n教學門診(約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周嘉駿",
@@ -16742,7 +19768,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周嘉駿\n教學門診(約診)",
       "page": 13,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉黛玲",
@@ -16753,7 +19781,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉黛玲\n \n(精神科五診)\n(含兒青.失智症特別門診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -16764,7 +19794,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "◆\n方姿蓉\n(老年醫學科一診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊昌",
@@ -16775,7 +19807,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊昌\n(老年醫學科一診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -16786,7 +19820,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "方姿蓉\n(高齡醫學整合門診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳炳仁",
@@ -16797,7 +19833,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳炳仁\n(老年醫學科二診)\n(先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝耀德",
@@ -16808,7 +19846,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝耀德\n凃詒甯\n/\n(精神科五診)",
       "page": 14,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "凃詒甯",
@@ -16819,7 +19859,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝耀德\n凃詒甯\n/\n(精神科五診)",
       "page": 14,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉怡君",
@@ -16830,7 +19872,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "葉怡君\n(精神科五診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝正芳",
@@ -16841,7 +19885,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝正芳\n(精神科五診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "方姿蓉",
@@ -16852,7 +19898,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "方姿蓉\n(高齡醫學整合門診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝正芳",
@@ -16863,7 +19911,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝正芳\n(高齡醫學整合門診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝正芳",
@@ -16874,7 +19924,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝正芳\n(老年醫學科一診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊昌",
@@ -16885,7 +19937,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳俊昌\n(老年醫學科教學門診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊昌",
@@ -16896,7 +19950,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳俊昌\n(老年醫學科一診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高齡衛",
@@ -16907,7 +19963,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高齡衛教指導",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高齡衛",
@@ -16918,7 +19976,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高齡衛教指導",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "董懿容",
@@ -16929,7 +19989,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "董懿容\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邢郁欣",
@@ -16940,7 +20002,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邢郁欣",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "董懿容",
@@ -16951,7 +20015,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "董懿容\n★\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邢郁欣",
@@ -16962,7 +20028,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "邢郁欣",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "董懿容",
@@ -16973,7 +20041,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "董懿容\nJ\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邢郁欣",
@@ -16984,7 +20054,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邢郁欣",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "董懿容",
@@ -16995,7 +20067,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "董懿容\n◎\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邢郁欣",
@@ -17006,7 +20080,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "邢郁欣",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "邢郁欣",
@@ -17017,7 +20093,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "邢郁欣",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "董懿容",
@@ -17028,7 +20106,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "董懿容\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧薰",
@@ -17039,7 +20119,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王慧薰\n©",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧薰",
@@ -17050,7 +20132,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王慧薰",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧薰",
@@ -17061,7 +20145,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王慧薰",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧薰",
@@ -17072,7 +20158,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王慧薰\n©",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧薰",
@@ -17083,7 +20171,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王慧薰",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林映帆",
@@ -17094,7 +20184,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林映帆",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林映帆",
@@ -17105,7 +20197,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "林映帆\n(19:00開始看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧薰",
@@ -17116,7 +20210,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "王慧薰",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊雅齡",
@@ -17127,7 +20223,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "◎\n楊雅齡",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳忠淵",
@@ -17138,7 +20236,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳忠淵\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳忠淵",
@@ -17149,7 +20249,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳忠淵\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳忠淵",
@@ -17160,7 +20262,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳忠淵\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊雅齡",
@@ -17171,7 +20275,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊雅齡",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳忠淵",
@@ -17182,7 +20288,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳忠淵\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳忠淵",
@@ -17193,7 +20301,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳忠淵\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡政勳",
@@ -17204,7 +20314,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡政勳\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡政勳",
@@ -17215,7 +20327,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡政勳\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "羅韵平",
@@ -17226,7 +20340,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "羅韵平",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡政勳",
@@ -17237,7 +20353,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蔡政勳\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡政勳",
@@ -17248,7 +20366,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡政勳\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃琮融",
@@ -17259,7 +20379,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃琮融\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡政勳",
@@ -17270,7 +20392,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡政勳\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃琮融",
@@ -17281,7 +20405,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃琮融\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡政勳",
@@ -17292,7 +20418,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蔡政勳\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐靖翔",
@@ -17303,7 +20431,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐靖翔",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宏隆",
@@ -17314,7 +20444,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宏隆\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐靖翔",
@@ -17325,7 +20457,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "徐靖翔",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宏隆",
@@ -17336,7 +20470,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宏隆\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宏隆",
@@ -17347,7 +20483,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宏隆\n#\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宏隆",
@@ -17358,7 +20496,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林宏隆\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐靖翔",
@@ -17369,7 +20509,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "徐靖翔",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宏隆",
@@ -17380,7 +20522,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林宏隆\n(採先報到先看診)",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐靖翔",
@@ -17391,7 +20535,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "徐靖翔\n \n(\n)\n自費門診，限醫師約診",
       "page": 14,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "徐靖翔",
@@ -17402,7 +20548,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "徐靖翔",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐靖翔",
@@ -17413,7 +20561,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "徐靖翔",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "徐靖翔",
@@ -17424,7 +20574,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "徐靖翔",
       "page": 14,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林宏隆",
@@ -17435,7 +20587,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林宏隆\n©\n(採先報到先看診)",
       "page": 14,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "曾智皇",
@@ -17446,7 +20600,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾智皇\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "曾智皇",
@@ -17457,7 +20613,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "曾智皇\n(限約診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王文岑",
@@ -17468,7 +20626,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王文岑\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳靜怡",
@@ -17479,7 +20639,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳靜怡\n(\n)\n限約診",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳靜怡",
@@ -17490,7 +20652,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳靜怡\n\n王文岑\n(\n)\n限約診",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王文岑",
@@ -17501,7 +20665,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳靜怡\n\n王文岑\n(\n)\n限約診",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王文岑",
@@ -17512,7 +20678,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王文岑\n\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳靜怡",
@@ -17523,7 +20691,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳靜怡\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳靜怡",
@@ -17534,7 +20704,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳靜怡\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王文岑",
@@ -17545,7 +20717,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王文岑\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "曾智皇",
@@ -17556,7 +20730,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "曾智皇\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯政全",
@@ -17567,7 +20743,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "柯政全",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳裕豐",
@@ -17578,7 +20756,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳裕豐",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瀚仁",
@@ -17589,7 +20769,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許瀚仁",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯政全",
@@ -17600,7 +20782,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯政全",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高郁勛",
@@ -17611,7 +20795,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高郁勛",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯政全",
@@ -17622,7 +20808,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯政全",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶瑋",
@@ -17633,7 +20821,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇昶瑋",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳如惠",
@@ -17644,7 +20834,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳如惠\n(\n)\n看診地點：家庭牙醫科",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶瑋",
@@ -17655,7 +20847,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇昶瑋",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯政全",
@@ -17666,7 +20860,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "柯政全",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏家銓",
@@ -17677,7 +20873,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "魏家銓",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳裕豐",
@@ -17688,7 +20886,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳裕豐\n",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶瑋",
@@ -17699,7 +20899,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/14.11/28\n蘇昶瑋\n12/12",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "蔡承熹",
@@ -17710,7 +20912,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡承熹",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊明",
@@ -17721,7 +20925,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳俊明",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯政全",
@@ -17732,7 +20938,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯政全",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏家銓",
@@ -17743,7 +20951,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "魏家銓",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瀚仁",
@@ -17754,7 +20964,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許瀚仁",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林裕珉",
@@ -17765,7 +20977,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林裕珉",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳中和",
@@ -17776,7 +20990,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳中和",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊明",
@@ -17787,7 +21003,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊明",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高郁勛",
@@ -17798,7 +21016,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高郁勛",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林裕珉",
@@ -17809,7 +21029,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林裕珉\n＃",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄒心儀",
@@ -17820,7 +21042,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄒心儀",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳裕豐",
@@ -17831,7 +21055,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳裕豐\n",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳珮蓉",
@@ -17842,7 +21068,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳珮蓉",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瀚仁",
@@ -17853,7 +21081,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許瀚仁",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高郁勛",
@@ -17864,7 +21094,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高郁勛",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶瑋",
@@ -17875,7 +21107,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇昶瑋",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳中和",
@@ -17886,7 +21120,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳中和\n(\n)\n限約診",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳中和",
@@ -17897,7 +21133,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳中和",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瀚仁",
@@ -17908,7 +21146,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許瀚仁\n(\n)\n限約診",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇昶瑋",
@@ -17919,7 +21159,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇昶瑋 林裕珉",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林裕珉",
@@ -17930,7 +21172,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇昶瑋 林裕珉",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高郁勛",
@@ -17941,7 +21185,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高郁勛 陳中和\n \n蘇昶瑋\n(\n:\n)\n地點\n癌症中心",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳中和",
@@ -17952,7 +21198,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高郁勛 陳中和\n \n蘇昶瑋\n(\n:\n)\n地點\n癌症中心",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶瑋",
@@ -17963,7 +21211,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "高郁勛 陳中和\n \n蘇昶瑋\n(\n:\n)\n地點\n癌症中心",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏家銓",
@@ -17974,7 +21224,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "魏家銓",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶瑋",
@@ -17985,7 +21237,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/14.11/28\n蘇昶瑋\n12/12\n高郁勛",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "高郁勛",
@@ -17996,7 +21250,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/14.11/28\n蘇昶瑋\n12/12\n高郁勛",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "蔡承熹",
@@ -18007,7 +21263,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡承熹 林裕珉\n高郁勛\n(\n:\n)\n地點\n癌症中心",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林裕珉",
@@ -18018,7 +21276,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡承熹 林裕珉\n高郁勛\n(\n:\n)\n地點\n癌症中心",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高郁勛",
@@ -18029,7 +21289,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡承熹 林裕珉\n高郁勛\n(\n:\n)\n地點\n癌症中心",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄒心儀",
@@ -18040,7 +21302,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄒心儀",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳中和",
@@ -18051,7 +21315,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳中和",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏家銓",
@@ -18062,7 +21328,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "魏家銓",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳珮蓉",
@@ -18073,7 +21341,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳珮蓉",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瀚仁",
@@ -18084,7 +21354,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許瀚仁 林裕珉",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林裕珉",
@@ -18095,7 +21367,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許瀚仁 林裕珉",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯政全",
@@ -18106,7 +21380,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "柯政全",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊明",
@@ -18117,7 +21393,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳俊明",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳裕豐",
@@ -18128,7 +21406,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳裕豐",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡承熹",
@@ -18139,7 +21419,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡承熹 林裕珉陳俊明",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林裕珉",
@@ -18150,7 +21432,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡承熹 林裕珉陳俊明",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳俊明",
@@ -18161,7 +21445,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡承熹 林裕珉陳俊明",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳裕豐",
@@ -18172,7 +21458,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳裕豐 柯政全魏家銓",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "柯政全",
@@ -18183,7 +21471,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳裕豐 柯政全魏家銓",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "魏家銓",
@@ -18194,7 +21484,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳裕豐 柯政全魏家銓",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瀚仁",
@@ -18205,7 +21497,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許瀚仁 陳珮蓉",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳珮蓉",
@@ -18216,7 +21510,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許瀚仁 陳珮蓉",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林士軒",
@@ -18227,7 +21523,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/9.11/23\n林士軒\n\n12/21\n11/16.11/30\n蔡宗哲\n\n12/7.12/14.12/28",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "蔡宗哲",
@@ -18238,7 +21536,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/9.11/23\n林士軒\n\n12/21\n11/16.11/30\n蔡宗哲\n\n12/7.12/14.12/28",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "周思婷",
@@ -18249,7 +21549,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n周思婷\n月\n\n12/8.12/15.12/22.12/29\n陳玠甫\n林士軒\n12/1\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳玠甫",
@@ -18260,7 +21562,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n周思婷\n月\n\n12/8.12/15.12/22.12/29\n陳玠甫\n林士軒\n12/1\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "林士軒",
@@ -18271,7 +21575,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n周思婷\n月\n\n12/8.12/15.12/22.12/29\n陳玠甫\n林士軒\n12/1\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "曾于娟",
@@ -18282,7 +21588,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/12.11/26\n曾于娟\n12/10.12/24\n\n11/5.11/19\n呂兆煜\n\n12/3.12/17.12/31\n黃靖凌\t\n \n劉胤廷",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18293,7 +21601,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/12.11/26\n曾于娟\n12/10.12/24\n\n11/5.11/19\n呂兆煜\n\n12/3.12/17.12/31\n黃靖凌\t\n \n劉胤廷",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "黃靖凌",
@@ -18304,7 +21614,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/12.11/26\n曾于娟\n12/10.12/24\n\n11/5.11/19\n呂兆煜\n\n12/3.12/17.12/31\n黃靖凌\t\n \n劉胤廷",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "劉胤廷",
@@ -18315,7 +21627,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/12.11/26\n曾于娟\n12/10.12/24\n\n11/5.11/19\n呂兆煜\n\n12/3.12/17.12/31\n黃靖凌\t\n \n劉胤廷",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "林士軒",
@@ -18326,7 +21640,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林士軒\n呂兆煜\n\n周思婷\t\n \n曾于娟\n竺翼飛\t\n \n潘金芸\n蔡宗哲",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18337,7 +21653,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林士軒\n呂兆煜\n\n周思婷\t\n \n曾于娟\n竺翼飛\t\n \n潘金芸\n蔡宗哲",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周思婷",
@@ -18348,7 +21666,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林士軒\n呂兆煜\n\n周思婷\t\n \n曾于娟\n竺翼飛\t\n \n潘金芸\n蔡宗哲",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "曾于娟",
@@ -18359,7 +21679,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林士軒\n呂兆煜\n\n周思婷\t\n \n曾于娟\n竺翼飛\t\n \n潘金芸\n蔡宗哲",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "竺翼飛",
@@ -18370,7 +21692,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林士軒\n呂兆煜\n\n周思婷\t\n \n曾于娟\n竺翼飛\t\n \n潘金芸\n蔡宗哲",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "潘金芸",
@@ -18381,7 +21705,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林士軒\n呂兆煜\n\n周思婷\t\n \n曾于娟\n竺翼飛\t\n \n潘金芸\n蔡宗哲",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蔡宗哲",
@@ -18392,7 +21718,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林士軒\n呂兆煜\n\n周思婷\t\n \n曾于娟\n竺翼飛\t\n \n潘金芸\n蔡宗哲",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18403,7 +21731,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/14\n呂兆煜\n\n12/5.12/12\n林士軒\n11/21.12/19\n\n蔡宗哲\n11/28.12/26\n\n曾于娟\t\n \n周思婷\n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "林士軒",
@@ -18414,7 +21744,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/14\n呂兆煜\n\n12/5.12/12\n林士軒\n11/21.12/19\n\n蔡宗哲\n11/28.12/26\n\n曾于娟\t\n \n周思婷\n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "蔡宗哲",
@@ -18425,7 +21757,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/14\n呂兆煜\n\n12/5.12/12\n林士軒\n11/21.12/19\n\n蔡宗哲\n11/28.12/26\n\n曾于娟\t\n \n周思婷\n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "曾于娟",
@@ -18436,7 +21770,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/14\n呂兆煜\n\n12/5.12/12\n林士軒\n11/21.12/19\n\n蔡宗哲\n11/28.12/26\n\n曾于娟\t\n \n周思婷\n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "周思婷",
@@ -18447,7 +21783,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/14\n呂兆煜\n\n12/5.12/12\n林士軒\n11/21.12/19\n\n蔡宗哲\n11/28.12/26\n\n曾于娟\t\n \n周思婷\n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "潘金芸",
@@ -18458,7 +21796,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/14\n呂兆煜\n\n12/5.12/12\n林士軒\n11/21.12/19\n\n蔡宗哲\n11/28.12/26\n\n曾于娟\t\n \n周思婷\n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "潘金芸",
@@ -18469,7 +21809,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/9.11/23\n潘金芸\n\n12/21\n11/2.11/16.11/30\n呂兆煜\n\n12/14.12/28\n周思婷\t\n \n曾于娟\n林士軒 蔡宗哲\n\n12/7",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18480,7 +21822,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/9.11/23\n潘金芸\n\n12/21\n11/2.11/16.11/30\n呂兆煜\n\n12/14.12/28\n周思婷\t\n \n曾于娟\n林士軒 蔡宗哲\n\n12/7",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "周思婷",
@@ -18491,7 +21835,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/9.11/23\n潘金芸\n\n12/21\n11/2.11/16.11/30\n呂兆煜\n\n12/14.12/28\n周思婷\t\n \n曾于娟\n林士軒 蔡宗哲\n\n12/7",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "曾于娟",
@@ -18502,7 +21848,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/9.11/23\n潘金芸\n\n12/21\n11/2.11/16.11/30\n呂兆煜\n\n12/14.12/28\n周思婷\t\n \n曾于娟\n林士軒 蔡宗哲\n\n12/7",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "周思婷",
@@ -18513,7 +21861,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/3.11/7.\n周思婷\n\n12/15.12/29\n11/10.11/24\n蔡宗哲\n\n12/22",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "蔡宗哲",
@@ -18524,7 +21874,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/3.11/7.\n周思婷\n\n12/15.12/29\n11/10.11/24\n蔡宗哲\n\n12/22",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "蔡宗哲",
@@ -18535,7 +21887,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/4.11/18\n蔡宗哲\n\n12/2.12/16.12/30\n林士軒\n11/11.11/25.\n\n12/23\n呂兆煜\t\n \n曾于娟\n潘金芸\t\n \n陳世杰",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "林士軒",
@@ -18546,7 +21900,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/4.11/18\n蔡宗哲\n\n12/2.12/16.12/30\n林士軒\n11/11.11/25.\n\n12/23\n呂兆煜\t\n \n曾于娟\n潘金芸\t\n \n陳世杰",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18557,7 +21913,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/4.11/18\n蔡宗哲\n\n12/2.12/16.12/30\n林士軒\n11/11.11/25.\n\n12/23\n呂兆煜\t\n \n曾于娟\n潘金芸\t\n \n陳世杰",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "曾于娟",
@@ -18568,7 +21926,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/4.11/18\n蔡宗哲\n\n12/2.12/16.12/30\n林士軒\n11/11.11/25.\n\n12/23\n呂兆煜\t\n \n曾于娟\n潘金芸\t\n \n陳世杰",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "潘金芸",
@@ -18579,7 +21939,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/4.11/18\n蔡宗哲\n\n12/2.12/16.12/30\n林士軒\n11/11.11/25.\n\n12/23\n呂兆煜\t\n \n曾于娟\n潘金芸\t\n \n陳世杰",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳世杰",
@@ -18590,7 +21952,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/4.11/18\n蔡宗哲\n\n12/2.12/16.12/30\n林士軒\n11/11.11/25.\n\n12/23\n呂兆煜\t\n \n曾于娟\n潘金芸\t\n \n陳世杰",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "曾于娟",
@@ -18601,7 +21965,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/12.11/26\n曾于娟\n\n12/10.12/24\n11/5.11/19\n蔡宗哲\n\n12/3.12/17.12/31",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "蔡宗哲",
@@ -18612,7 +21978,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "11/12.11/26\n曾于娟\n\n12/10.12/24\n11/5.11/19\n蔡宗哲\n\n12/3.12/17.12/31",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "周思婷",
@@ -18623,7 +21991,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周思婷\n林士軒\n\n呂兆煜\t\n \n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林士軒",
@@ -18634,7 +22004,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周思婷\n林士軒\n\n呂兆煜\t\n \n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18645,7 +22017,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周思婷\n林士軒\n\n呂兆煜\t\n \n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "潘金芸",
@@ -18656,7 +22030,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "周思婷\n林士軒\n\n呂兆煜\t\n \n潘金芸",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "曾于娟",
@@ -18667,7 +22043,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾于娟\n11/9.11/23\n\n12/21\n11/2.11/16.11/30\n周思婷\n\n12/14.12/28\n林士軒\t\n \n呂兆煜\n蔡宗哲\n18\n00\n(\n:\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "周思婷",
@@ -18678,7 +22056,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾于娟\n11/9.11/23\n\n12/21\n11/2.11/16.11/30\n周思婷\n\n12/14.12/28\n林士軒\t\n \n呂兆煜\n蔡宗哲\n18\n00\n(\n:\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "林士軒",
@@ -18689,7 +22069,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾于娟\n11/9.11/23\n\n12/21\n11/2.11/16.11/30\n周思婷\n\n12/14.12/28\n林士軒\t\n \n呂兆煜\n蔡宗哲\n18\n00\n(\n:\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18700,7 +22082,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾于娟\n11/9.11/23\n\n12/21\n11/2.11/16.11/30\n周思婷\n\n12/14.12/28\n林士軒\t\n \n呂兆煜\n蔡宗哲\n18\n00\n(\n:\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "蔡宗哲",
@@ -18711,7 +22095,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "曾于娟\n11/9.11/23\n\n12/21\n11/2.11/16.11/30\n周思婷\n\n12/14.12/28\n林士軒\t\n \n呂兆煜\n蔡宗哲\n18\n00\n(\n:\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "呂兆煜",
@@ -18722,7 +22108,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/4.11/18\n呂兆煜\n\n12/2.12/16.12/30\n潘金芸\n11/25.\n\n12/23\n林士軒\n\n1\n1/11\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "潘金芸",
@@ -18733,7 +22121,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/4.11/18\n呂兆煜\n\n12/2.12/16.12/30\n潘金芸\n11/25.\n\n12/23\n林士軒\n\n1\n1/11\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "林士軒",
@@ -18744,7 +22134,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "11/4.11/18\n呂兆煜\n\n12/2.12/16.12/30\n潘金芸\n11/25.\n\n12/23\n林士軒\n\n1\n1/11\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18755,7 +22147,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "沈明萱",
@@ -18766,7 +22160,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "沈明萱黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -18777,7 +22173,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "沈明萱黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -18788,7 +22186,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏丞偉\n\n劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18799,7 +22199,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏丞偉\n\n劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -18810,7 +22212,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃珊珊\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -18821,7 +22225,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃珊珊\n劉子禎\n\n黃靜瑜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18832,7 +22238,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃珊珊\n劉子禎\n\n黃靜瑜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -18843,7 +22251,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃珊珊\n劉子禎\n\n黃靜瑜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18854,7 +22264,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉子禎\n11/7.11/14\n\n顏丞偉\n11/28\n\n黃靜瑜\n11/21\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -18865,7 +22277,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉子禎\n11/7.11/14\n\n顏丞偉\n11/28\n\n黃靜瑜\n11/21\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -18876,7 +22290,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉子禎\n11/7.11/14\n\n顏丞偉\n11/28\n\n黃靜瑜\n11/21\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18887,7 +22303,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉子禎\n沈明萱\n\n黃靜瑜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "沈明萱",
@@ -18898,7 +22316,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉子禎\n沈明萱\n\n黃靜瑜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -18909,7 +22329,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉子禎\n沈明萱\n\n黃靜瑜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18920,7 +22342,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -18931,7 +22355,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃珊珊\n\n劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18942,7 +22368,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃珊珊\n\n劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -18953,7 +22381,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃珊珊\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉子禎",
@@ -18964,7 +22394,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉子禎黃靜瑜\n劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -18975,7 +22407,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉子禎黃靜瑜\n劉子禎\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -18986,7 +22420,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃靜瑜\n龍蜀榮\n\n顏丞偉\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "龍蜀榮",
@@ -18997,7 +22433,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃靜瑜\n龍蜀榮\n\n顏丞偉\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -19008,7 +22446,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃靜瑜\n龍蜀榮\n\n顏丞偉\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -19019,7 +22459,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏丞偉\n\n黃珊珊\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -19030,7 +22472,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏丞偉\n\n黃珊珊\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -19041,7 +22485,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃珊珊\n\t吳青樺\n\n蕭思郁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳青樺",
@@ -19052,7 +22498,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃珊珊\n\t吳青樺\n\n蕭思郁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蕭思郁",
@@ -19063,7 +22511,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃珊珊\n\t吳青樺\n\n蕭思郁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -19074,7 +22524,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏丞偉\n黃純德\n\n黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃純德",
@@ -19085,7 +22537,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏丞偉\n黃純德\n\n黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -19096,7 +22550,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "顏丞偉\n黃純德\n\n黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "葉育君",
@@ -19107,7 +22563,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉育君",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -19118,7 +22576,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顏丞偉\n楊佩玲\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "楊佩玲",
@@ -19129,7 +22589,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顏丞偉\n楊佩玲\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -19140,7 +22602,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃靜瑜\n\n黃珊珊\n顏丞偉\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -19151,7 +22615,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃靜瑜\n\n黃珊珊\n顏丞偉\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -19162,7 +22628,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃靜瑜\n\n黃珊珊\n顏丞偉\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -19173,7 +22641,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "顏丞偉\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蕭思郁",
@@ -19184,7 +22654,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭思郁顏丞偉\n黃純德\n\n黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "顏丞偉",
@@ -19195,7 +22667,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭思郁顏丞偉\n黃純德\n\n黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃純德",
@@ -19206,7 +22680,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭思郁顏丞偉\n黃純德\n\n黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃靜瑜",
@@ -19217,7 +22693,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭思郁顏丞偉\n黃純德\n\n黃靜瑜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃珊珊",
@@ -19228,7 +22706,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃珊珊\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19239,7 +22719,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n李惠娜\n\n蘇映輝",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19250,7 +22732,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n李惠娜\n\n蘇映輝",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19261,7 +22745,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n李惠娜\n\n蘇映輝",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19272,7 +22758,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n\t莊富雄\n\n蘇映輝\t\n \n何正中\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19283,7 +22771,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n\t莊富雄\n\n蘇映輝\t\n \n何正中\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19294,7 +22784,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n\t莊富雄\n\n蘇映輝\t\n \n何正中\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "何正中",
@@ -19305,7 +22797,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n\t莊富雄\n\n蘇映輝\t\n \n何正中\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19316,7 +22810,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n\t莊富雄\n\n蘇映輝\t\n \n何正中\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19327,7 +22823,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19338,7 +22836,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19349,7 +22849,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19360,7 +22862,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n李惠娜\n\n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19371,7 +22875,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n李惠娜\n\n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "何正中",
@@ -19382,7 +22888,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n李惠娜\n\n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19393,7 +22901,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t何正中\n△\n蘇映輝\t\n \n陳捷茹\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何正中",
@@ -19404,7 +22914,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t何正中\n△\n蘇映輝\t\n \n陳捷茹\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇映輝",
@@ -19415,7 +22927,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t何正中\n△\n蘇映輝\t\n \n陳捷茹\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳捷茹",
@@ -19426,7 +22940,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t何正中\n△\n蘇映輝\t\n \n陳捷茹\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李惠娜",
@@ -19437,7 +22953,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t何正中\n△\n蘇映輝\t\n \n陳捷茹\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇映輝",
@@ -19448,7 +22966,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n\n11/7.12/5\n李惠娜\n\n11/14.12/12\n陳捷茹\n\n11/21.12/19\n何正中\n11/28.12/26\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19459,7 +22979,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n\n11/7.12/5\n李惠娜\n\n11/14.12/12\n陳捷茹\n\n11/21.12/19\n何正中\n11/28.12/26\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19470,7 +22992,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n\n11/7.12/5\n李惠娜\n\n11/14.12/12\n陳捷茹\n\n11/21.12/19\n何正中\n11/28.12/26\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "何正中",
@@ -19481,7 +23005,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n\n11/7.12/5\n李惠娜\n\n11/14.12/12\n陳捷茹\n\n11/21.12/19\n何正中\n11/28.12/26\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "何正中",
@@ -19492,7 +23018,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何正中\n \n\n莊富雄\t\n \n蘇映輝\n李惠娜\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19503,7 +23031,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何正中\n \n\n莊富雄\t\n \n蘇映輝\n李惠娜\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19514,7 +23044,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何正中\n \n\n莊富雄\t\n \n蘇映輝\n李惠娜\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19525,7 +23057,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何正中\n \n\n莊富雄\t\n \n蘇映輝\n李惠娜\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19536,7 +23070,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何正中\n \n\n莊富雄\t\n \n蘇映輝\n李惠娜\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19547,7 +23083,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n蘇映輝\n\n陳捷茹\t\n \n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19558,7 +23096,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n蘇映輝\n\n陳捷茹\t\n \n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19569,7 +23109,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n蘇映輝\n\n陳捷茹\t\n \n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "何正中",
@@ -19580,7 +23122,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n蘇映輝\n\n陳捷茹\t\n \n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19591,7 +23135,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19602,7 +23148,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19613,7 +23161,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "何正中",
@@ -19624,7 +23174,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何正中\n李惠娜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19635,7 +23187,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何正中\n李惠娜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19646,7 +23200,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇映輝\n\t陳捷茹\n\n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19657,7 +23213,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇映輝\n\t陳捷茹\n\n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "何正中",
@@ -19668,7 +23226,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇映輝\n\t陳捷茹\n\n何正中",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19679,7 +23239,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳捷茹\n\t\n \n何正中\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "何正中",
@@ -19690,7 +23252,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳捷茹\n\t\n \n何正中\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊富雄",
@@ -19701,7 +23265,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "莊富雄\n\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19712,7 +23278,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n李惠娜\n\n蘇映輝",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19723,7 +23291,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n李惠娜\n\n蘇映輝",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19734,7 +23304,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n李惠娜\n\n蘇映輝",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19745,7 +23317,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n莊富雄\n\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19756,7 +23330,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n莊富雄\n\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19767,7 +23343,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n莊富雄\n\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19778,7 +23356,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李惠娜\n莊富雄\n\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19789,7 +23369,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19800,7 +23382,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19811,7 +23395,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19822,7 +23408,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n李惠娜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19833,7 +23421,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蘇映輝\n李惠娜\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19844,7 +23434,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李惠娜",
@@ -19855,7 +23447,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇映輝",
@@ -19866,7 +23460,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳捷茹",
@@ -19877,7 +23473,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊富雄\n\t李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊富雄",
@@ -19888,7 +23486,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊富雄\n李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李惠娜",
@@ -19899,7 +23499,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊富雄\n李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇映輝",
@@ -19910,7 +23512,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊富雄\n李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳捷茹",
@@ -19921,7 +23525,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊富雄\n李惠娜\n△\n蘇映輝\t\n \n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李惠娜",
@@ -19932,7 +23538,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n蘇映輝\n\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "蘇映輝",
@@ -19943,7 +23551,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n蘇映輝\n\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19954,7 +23564,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n蘇映輝\n\n陳捷茹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -19965,7 +23577,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "莊富雄",
@@ -19976,7 +23590,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19987,7 +23603,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳捷茹\n莊富雄\n\n李惠娜",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娜",
@@ -19998,7 +23616,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李惠娜\n△",
       "page": 15,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇映輝",
@@ -20009,7 +23629,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇映輝\n陳捷茹\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳捷茹",
@@ -20020,7 +23642,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇映輝\n陳捷茹\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20031,7 +23655,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周郁翔\n胡愷芳\n\n楊子萱\n黃炯霖\n△\n陳宗恩\t\n \n陳怡惠",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20042,7 +23668,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周郁翔\n胡愷芳\n\n楊子萱\n黃炯霖\n△\n陳宗恩\t\n \n陳怡惠",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "楊子萱",
@@ -20053,7 +23681,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周郁翔\n胡愷芳\n\n楊子萱\n黃炯霖\n△\n陳宗恩\t\n \n陳怡惠",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20064,7 +23694,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周郁翔\n胡愷芳\n\n楊子萱\n黃炯霖\n△\n陳宗恩\t\n \n陳怡惠",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20075,7 +23707,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周郁翔\n胡愷芳\n\n楊子萱\n黃炯霖\n△\n陳宗恩\t\n \n陳怡惠",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20086,7 +23720,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "周郁翔\n胡愷芳\n\n楊子萱\n黃炯霖\n△\n陳宗恩\t\n \n陳怡惠",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20097,7 +23733,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡愷芳\n周郁翔\n\n黃炯霖\t\n \n陳怡惠\n陳宗恩\t\n \n林語蓁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20108,7 +23746,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡愷芳\n周郁翔\n\n黃炯霖\t\n \n陳怡惠\n陳宗恩\t\n \n林語蓁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20119,7 +23759,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡愷芳\n周郁翔\n\n黃炯霖\t\n \n陳怡惠\n陳宗恩\t\n \n林語蓁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20130,7 +23772,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡愷芳\n周郁翔\n\n黃炯霖\t\n \n陳怡惠\n陳宗恩\t\n \n林語蓁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20141,7 +23785,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡愷芳\n周郁翔\n\n黃炯霖\t\n \n陳怡惠\n陳宗恩\t\n \n林語蓁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林語蓁",
@@ -20152,7 +23798,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "胡愷芳\n周郁翔\n\n黃炯霖\t\n \n陳怡惠\n陳宗恩\t\n \n林語蓁",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20163,7 +23811,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡惠\n周郁翔\n\n黃炯霖\t\n \n陳宗恩\n黃景勝\n廖官瑄\n△\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20174,7 +23824,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡惠\n周郁翔\n\n黃炯霖\t\n \n陳宗恩\n黃景勝\n廖官瑄\n△\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20185,7 +23837,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡惠\n周郁翔\n\n黃炯霖\t\n \n陳宗恩\n黃景勝\n廖官瑄\n△\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20196,7 +23850,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡惠\n周郁翔\n\n黃炯霖\t\n \n陳宗恩\n黃景勝\n廖官瑄\n△\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃景勝",
@@ -20207,7 +23863,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡惠\n周郁翔\n\n黃炯霖\t\n \n陳宗恩\n黃景勝\n廖官瑄\n△\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "廖官瑄",
@@ -20218,7 +23876,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡惠\n周郁翔\n\n黃炯霖\t\n \n陳宗恩\n黃景勝\n廖官瑄\n△\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20229,7 +23889,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳怡惠\n周郁翔\n\n黃炯霖\t\n \n陳宗恩\n黃景勝\n廖官瑄\n△\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20240,7 +23902,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃炯霖\n胡愷芳\n\n周郁翔\t\n \n廖官瑄\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20251,7 +23915,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃炯霖\n胡愷芳\n\n周郁翔\t\n \n廖官瑄\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20262,7 +23928,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃炯霖\n胡愷芳\n\n周郁翔\t\n \n廖官瑄\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "廖官瑄",
@@ -20273,7 +23941,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃炯霖\n胡愷芳\n\n周郁翔\t\n \n廖官瑄\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20284,7 +23954,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃炯霖\n胡愷芳\n\n周郁翔\t\n \n廖官瑄\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20295,7 +23967,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥均\n陳怡惠\n\n劉振聲\n黃炯霖\n△\n周郁翔\t\n \n胡愷芳\n陳宗恩",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20306,7 +23980,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥均\n陳怡惠\n\n劉振聲\n黃炯霖\n△\n周郁翔\t\n \n胡愷芳\n陳宗恩",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉振聲",
@@ -20317,7 +23993,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥均\n陳怡惠\n\n劉振聲\n黃炯霖\n△\n周郁翔\t\n \n胡愷芳\n陳宗恩",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20328,7 +24006,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥均\n陳怡惠\n\n劉振聲\n黃炯霖\n△\n周郁翔\t\n \n胡愷芳\n陳宗恩",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20339,7 +24019,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥均\n陳怡惠\n\n劉振聲\n黃炯霖\n△\n周郁翔\t\n \n胡愷芳\n陳宗恩",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20350,7 +24032,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥均\n陳怡惠\n\n劉振聲\n黃炯霖\n△\n周郁翔\t\n \n胡愷芳\n陳宗恩",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20361,7 +24045,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳彥均\n陳怡惠\n\n劉振聲\n黃炯霖\n△\n周郁翔\t\n \n胡愷芳\n陳宗恩",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20372,7 +24058,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/28\n黃炯霖\n\n12/5\n陳宗恩\n11/21.12/19\n\n周郁翔\n\n12/12.12/26",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20383,7 +24071,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/28\n黃炯霖\n\n12/5\n陳宗恩\n11/21.12/19\n\n周郁翔\n\n12/12.12/26",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20394,7 +24084,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11/7.11/28\n黃炯霖\n\n12/5\n陳宗恩\n11/21.12/19\n\n周郁翔\n\n12/12.12/26",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20405,7 +24097,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳怡惠\n周郁翔\n\n胡愷芳\t\n \n黃炯霖\n廖官瑄",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20416,7 +24110,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳怡惠\n周郁翔\n\n胡愷芳\t\n \n黃炯霖\n廖官瑄",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20427,7 +24123,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳怡惠\n周郁翔\n\n胡愷芳\t\n \n黃炯霖\n廖官瑄",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20438,7 +24136,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳怡惠\n周郁翔\n\n胡愷芳\t\n \n黃炯霖\n廖官瑄",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "廖官瑄",
@@ -20449,7 +24149,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳怡惠\n周郁翔\n\n胡愷芳\t\n \n黃炯霖\n廖官瑄",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林語蓁",
@@ -20460,7 +24162,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林語蓁\n周郁翔\n\n胡愷芳\t\n \n陳怡惠\n黃炯霖\t\n \n陳宗恩\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20471,7 +24175,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林語蓁\n周郁翔\n\n胡愷芳\t\n \n陳怡惠\n黃炯霖\t\n \n陳宗恩\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20482,7 +24188,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林語蓁\n周郁翔\n\n胡愷芳\t\n \n陳怡惠\n黃炯霖\t\n \n陳宗恩\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20493,7 +24201,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林語蓁\n周郁翔\n\n胡愷芳\t\n \n陳怡惠\n黃炯霖\t\n \n陳宗恩\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20504,7 +24214,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林語蓁\n周郁翔\n\n胡愷芳\t\n \n陳怡惠\n黃炯霖\t\n \n陳宗恩\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20515,7 +24227,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林語蓁\n周郁翔\n\n胡愷芳\t\n \n陳怡惠\n黃炯霖\t\n \n陳宗恩\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20526,7 +24240,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林語蓁\n周郁翔\n\n胡愷芳\t\n \n陳怡惠\n黃炯霖\t\n \n陳宗恩\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20537,7 +24253,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳宗恩\n陳怡惠\n\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20548,7 +24266,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳宗恩\n陳怡惠\n\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20559,7 +24279,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳宗恩\n陳怡惠\n\n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "廖官瑄",
@@ -20570,7 +24292,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖官瑄\n\t周郁翔\n\n胡愷芳\t\n \n黃炯霖\n陳宗恩\t\n \n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "周郁翔",
@@ -20581,7 +24305,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖官瑄\n\t周郁翔\n\n胡愷芳\t\n \n黃炯霖\n陳宗恩\t\n \n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20592,7 +24318,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖官瑄\n\t周郁翔\n\n胡愷芳\t\n \n黃炯霖\n陳宗恩\t\n \n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20603,7 +24331,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖官瑄\n\t周郁翔\n\n胡愷芳\t\n \n黃炯霖\n陳宗恩\t\n \n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20614,7 +24344,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖官瑄\n\t周郁翔\n\n胡愷芳\t\n \n黃炯霖\n陳宗恩\t\n \n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20625,7 +24357,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "廖官瑄\n\t周郁翔\n\n胡愷芳\t\n \n黃炯霖\n陳宗恩\t\n \n陳彥均",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20636,7 +24370,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳彥均\n\t黃炯霖\t\n\n陳宗恩\t\n \n胡愷芳",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃炯霖",
@@ -20647,7 +24383,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳彥均\n\t黃炯霖\t\n\n陳宗恩\t\n \n胡愷芳",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳宗恩",
@@ -20658,7 +24396,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳彥均\n\t黃炯霖\t\n\n陳宗恩\t\n \n胡愷芳",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20669,7 +24409,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳彥均\n\t黃炯霖\t\n\n陳宗恩\t\n \n胡愷芳",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳怡惠",
@@ -20680,7 +24422,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳怡惠\n11/18.11/25\n\n12/30\n胡愷芳\n\n11/11.\n12/9.12/23\n陳彥均\n\n11/4.12/16\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "胡愷芳",
@@ -20691,7 +24435,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳怡惠\n11/18.11/25\n\n12/30\n胡愷芳\n\n11/11.\n12/9.12/23\n陳彥均\n\n11/4.12/16\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳彥均",
@@ -20702,7 +24448,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "陳怡惠\n11/18.11/25\n\n12/30\n胡愷芳\n\n11/11.\n12/9.12/23\n陳彥均\n\n11/4.12/16\n(18:00開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "賴珮翎",
@@ -20713,7 +24461,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉致德",
@@ -20724,7 +24474,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -20735,7 +24487,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "藍鼎勛",
@@ -20746,7 +24500,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "洪純正",
@@ -20757,7 +24513,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃明德",
@@ -20768,7 +24526,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯明宏",
@@ -20779,7 +24539,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -20790,7 +24552,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "賴珮翎\n劉致德\n\n鄭凱駿\t\n \n藍鼎勛\n洪純正\n黃明德\n△\n柯明宏\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -20801,7 +24565,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳奉儀\n\n杜哲光\t\n \n鄭凱駿\n賴韞竹\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -20812,7 +24578,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳奉儀\n\n杜哲光\t\n \n鄭凱駿\n賴韞竹\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -20823,7 +24591,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳奉儀\n\n杜哲光\t\n \n鄭凱駿\n賴韞竹\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴韞竹",
@@ -20834,7 +24604,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳奉儀\n\n杜哲光\t\n \n鄭凱駿\n賴韞竹\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯明宏",
@@ -20845,7 +24617,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳奉儀\n\n杜哲光\t\n \n鄭凱駿\n賴韞竹\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王震乾",
@@ -20856,7 +24630,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -20867,7 +24643,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳人豪",
@@ -20878,7 +24656,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "藍鼎勛",
@@ -20889,7 +24669,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉致德",
@@ -20900,7 +24682,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李存恩",
@@ -20911,7 +24695,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "張閔傑",
@@ -20922,7 +24708,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -20933,7 +24721,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴珮翎",
@@ -20944,7 +24734,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯明宏",
@@ -20955,7 +24747,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王震乾\n陳奉儀\n△\n陳人豪\t\n \n藍鼎勛\n劉致德\t\n \n李存恩\n張閔傑\t\n \n鄭凱駿\n賴珮翎\t\n \n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -20966,7 +24760,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜哲光\t\n \n藍鼎勛\n陳奉儀\t\n \n方煥華\n劉致德",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "藍鼎勛",
@@ -20977,7 +24773,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜哲光\t\n \n藍鼎勛\n陳奉儀\t\n \n方煥華\n劉致德",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -20988,7 +24786,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜哲光\t\n \n藍鼎勛\n陳奉儀\t\n \n方煥華\n劉致德",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "方煥華",
@@ -20999,7 +24799,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜哲光\t\n \n藍鼎勛\n陳奉儀\t\n \n方煥華\n劉致德",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉致德",
@@ -21010,7 +24812,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜哲光\t\n \n藍鼎勛\n陳奉儀\t\n \n方煥華\n劉致德",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -21021,7 +24825,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉致德",
@@ -21032,7 +24838,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "藍鼎勛",
@@ -21043,7 +24851,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "張閔傑",
@@ -21054,7 +24864,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -21065,7 +24877,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李存恩",
@@ -21076,7 +24890,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "王震乾",
@@ -21087,7 +24903,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴珮翎",
@@ -21098,7 +24916,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯明宏",
@@ -21109,7 +24929,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭凱駿\n劉致德\n\n藍鼎勛\t\n \n張閔傑\n陳奉儀\t\n \n李存恩\n王震乾\n賴珮翎\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -21120,7 +24942,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜哲光\n11/7.12/12",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "藍鼎勛",
@@ -21131,7 +24955,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍鼎勛\n陳奉儀\n\n杜哲光\t\n \n劉致德\n洪純正\n黃明德\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -21142,7 +24968,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍鼎勛\n陳奉儀\n\n杜哲光\t\n \n劉致德\n洪純正\n黃明德\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -21153,7 +24981,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍鼎勛\n陳奉儀\n\n杜哲光\t\n \n劉致德\n洪純正\n黃明德\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉致德",
@@ -21164,7 +24994,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍鼎勛\n陳奉儀\n\n杜哲光\t\n \n劉致德\n洪純正\n黃明德\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "洪純正",
@@ -21175,7 +25007,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍鼎勛\n陳奉儀\n\n杜哲光\t\n \n劉致德\n洪純正\n黃明德\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃明德",
@@ -21186,7 +25020,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍鼎勛\n陳奉儀\n\n杜哲光\t\n \n劉致德\n洪純正\n黃明德\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯明宏",
@@ -21197,7 +25033,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "藍鼎勛\n陳奉儀\n\n杜哲光\t\n \n劉致德\n洪純正\n黃明德\n△\n柯明宏",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯明宏",
@@ -21208,7 +25046,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯明宏\n\n陳奉儀\t\n \n李存恩\n鄭凱駿\t\n \n詹雅筑",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -21219,7 +25059,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯明宏\n\n陳奉儀\t\n \n李存恩\n鄭凱駿\t\n \n詹雅筑",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李存恩",
@@ -21230,7 +25072,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯明宏\n\n陳奉儀\t\n \n李存恩\n鄭凱駿\t\n \n詹雅筑",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -21241,7 +25085,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯明宏\n\n陳奉儀\t\n \n李存恩\n鄭凱駿\t\n \n詹雅筑",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "詹雅筑",
@@ -21252,7 +25098,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "柯明宏\n\n陳奉儀\t\n \n李存恩\n鄭凱駿\t\n \n詹雅筑",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "劉致德",
@@ -21263,7 +25111,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉致德\n陳人豪\n\n藍鼎勛\t\n \n柯明宏\n賴珮翎",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳人豪",
@@ -21274,7 +25124,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉致德\n陳人豪\n\n藍鼎勛\t\n \n柯明宏\n賴珮翎",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "藍鼎勛",
@@ -21285,7 +25137,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉致德\n陳人豪\n\n藍鼎勛\t\n \n柯明宏\n賴珮翎",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "柯明宏",
@@ -21296,7 +25150,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉致德\n陳人豪\n\n藍鼎勛\t\n \n柯明宏\n賴珮翎",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴珮翎",
@@ -21307,7 +25163,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉致德\n陳人豪\n\n藍鼎勛\t\n \n柯明宏\n賴珮翎",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -21318,7 +25176,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "杜哲光\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳人豪",
@@ -21329,7 +25189,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳人豪\t\n \n鄭凱駿\n陳奉儀\t\n \n方煥華\n賴珮翎\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -21340,7 +25202,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳人豪\t\n \n鄭凱駿\n陳奉儀\t\n \n方煥華\n賴珮翎\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -21351,7 +25215,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳人豪\t\n \n鄭凱駿\n陳奉儀\t\n \n方煥華\n賴珮翎\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "方煥華",
@@ -21362,7 +25228,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳人豪\t\n \n鄭凱駿\n陳奉儀\t\n \n方煥華\n賴珮翎\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "賴珮翎",
@@ -21373,7 +25241,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳人豪\t\n \n鄭凱駿\n陳奉儀\t\n \n方煥華\n賴珮翎\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -21384,7 +25254,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳人豪\t\n \n鄭凱駿\n陳奉儀\t\n \n方煥華\n賴珮翎\t\n \n杜哲光",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "杜哲光",
@@ -21395,7 +25267,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "杜哲光\n11/9.11/23\n\n12/14.12/28\n鄭凱駿\n\n11/2.11/16.11/30\n12/7.12/21\n陳奉儀\n(\n18\n:\n00\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "鄭凱駿",
@@ -21406,7 +25280,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "杜哲光\n11/9.11/23\n\n12/14.12/28\n鄭凱駿\n\n11/2.11/16.11/30\n12/7.12/21\n陳奉儀\n(\n18\n:\n00\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "陳奉儀",
@@ -21417,7 +25293,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "杜哲光\n11/9.11/23\n\n12/14.12/28\n鄭凱駿\n\n11/2.11/16.11/30\n12/7.12/21\n陳奉儀\n(\n18\n:\n00\n開始看診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": true
     },
     {
       "name": "許坤榮",
@@ -21428,7 +25306,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許坤榮\n\t\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林宜瑾",
@@ -21439,7 +25319,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宜瑾\n龔榮章\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "龔榮章",
@@ -21450,7 +25332,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林宜瑾\n龔榮章\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳如惠",
@@ -21461,7 +25345,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳如惠\n(限約診)\n郭乃綺",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭乃綺",
@@ -21472,7 +25358,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳如惠\n(限約診)\n郭乃綺",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李坤宗",
@@ -21483,7 +25371,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李坤宗\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳如惠",
@@ -21494,7 +25384,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳如惠郭乃綺\n吳如惠\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭乃綺",
@@ -21505,7 +25397,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳如惠郭乃綺\n吳如惠\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳育苹",
@@ -21516,7 +25410,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳育苹\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "龔榮章",
@@ -21527,7 +25423,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "龔榮章龔榮章\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林宜謹",
@@ -21538,7 +25436,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林宜謹傅柏松\n郭乃綺\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "傅柏松",
@@ -21549,7 +25449,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林宜謹傅柏松\n郭乃綺\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "郭乃綺",
@@ -21560,7 +25462,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林宜謹傅柏松\n郭乃綺\n",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳如惠",
@@ -21571,7 +25475,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳如惠\t\n \n李惠娥\n龔榮章\n(限約診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "李惠娥",
@@ -21582,7 +25488,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳如惠\t\n \n李惠娥\n龔榮章\n(限約診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "龔榮章",
@@ -21593,7 +25501,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳如惠\t\n \n李惠娥\n龔榮章\n(限約診)",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳如惠",
@@ -21604,7 +25514,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳如惠\t\n \n陳育苹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳育苹",
@@ -21615,7 +25527,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "吳如惠\t\n \n陳育苹",
       "page": 15,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "林勝豐",
@@ -21626,7 +25540,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "林勝豐\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳映蓉",
@@ -21637,7 +25553,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n月\n陳映蓉\n12\n月\n王彤安\n \n(安寧緩和療護)",
       "page": 16,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王彤安",
@@ -21648,7 +25566,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "11\n月\n陳映蓉\n12\n月\n王彤安\n \n(安寧緩和療護)",
       "page": 16,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊政皓",
@@ -21659,7 +25579,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "莊政皓\n(胸腔腫瘤)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇昶瑋",
@@ -21670,7 +25592,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇昶瑋\n(口腔外科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "葉宗讓",
@@ -21681,7 +25605,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "葉宗讓\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊志仁",
@@ -21692,7 +25618,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "楊志仁\n(肺部腫瘤內科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "洪仁宇",
@@ -21703,7 +25631,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "洪仁宇\n(肺部腫瘤內科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鍾飲文",
@@ -21714,7 +25644,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鍾飲文\n(肺部腫瘤內科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高郁勛",
@@ -21725,7 +25657,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高郁勛\n(口腔外科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉益昌",
@@ -21736,7 +25670,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉益昌\n▲\n(血液腫瘤)",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "陳康盈",
@@ -21747,7 +25683,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳康盈 \n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瑞峰",
@@ -21758,7 +25696,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許瑞峰\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "杜政勳",
@@ -21769,7 +25709,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜政勳\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳建宏",
@@ -21780,7 +25722,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳建宏\n(放射腫瘤)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉益昌",
@@ -21791,7 +25735,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉益昌\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瑞峰",
@@ -21802,7 +25748,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許瑞峰\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "沈茂昌",
@@ -21813,7 +25761,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "沈茂昌\n(一般及消化系外科)\n(採先報到先看)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李憲斌",
@@ -21824,7 +25774,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "李憲斌\n(肺癌.食道癌.縱膈腔腫瘤)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉益昌",
@@ -21835,7 +25787,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉益昌\n▲\n(癌症治療)",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "吳寬澧",
@@ -21846,7 +25800,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳寬澧\n(肺部腫瘤內科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧晶",
@@ -21857,7 +25813,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王慧晶\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王閔宏",
@@ -21868,7 +25826,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王閔宏\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "卓士峯",
@@ -21879,7 +25839,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "卓士峯\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "侯明鋒",
@@ -21890,7 +25852,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "侯明鋒\n(乳房腫瘤)(採先報到先看)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "高育青",
@@ -21901,7 +25865,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "高育青\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠樺",
@@ -21912,7 +25878,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蕭惠樺\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蔡慧珍",
@@ -21923,7 +25891,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蔡慧珍\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧晶",
@@ -21934,7 +25904,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王慧晶\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李玫萱",
@@ -21945,7 +25917,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李玫萱\n(肺部腫瘤內科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王慧晶",
@@ -21956,7 +25930,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王慧晶\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張琮琨",
@@ -21967,7 +25943,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張琮琨\n(8:00開始看診)\n(胃腸、大腸腫瘤外科)\n(採先報到先看)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳宜珍",
@@ -21978,7 +25956,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "吳宜珍\n(食道、胃腸、大腸腫瘤內科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳康盈",
@@ -21989,7 +25969,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳康盈\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "李瑞英",
@@ -22000,7 +25982,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "李瑞英\n(肺部腫瘤外科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許瑞峰",
@@ -22011,7 +25995,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許瑞峰\n(癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳伯榕",
@@ -22022,7 +26008,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳伯榕\n(胃腸、大腸腫瘤外科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃敬文",
@@ -22033,7 +26021,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃敬文\n(胃腸、大腸腫瘤外科)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蘇勇曄",
@@ -22044,7 +26034,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "蘇勇曄\n (癌症治療)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "林于傑",
@@ -22055,7 +26047,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林于傑",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張琮琨",
@@ -22066,7 +26060,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "張琮琨\n▲\n(採先報到先看)",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "侯明鋒",
@@ -22077,7 +26073,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "侯明鋒\n▲\n(採先報到先看)",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "卓士峯",
@@ -22088,7 +26086,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "卓士峯",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉益昌",
@@ -22099,7 +26099,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "劉益昌",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠樺",
@@ -22110,7 +26112,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭惠樺",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "杜政勳",
@@ -22121,7 +26125,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "杜政勳",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠樺",
@@ -22132,7 +26138,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "蕭惠樺",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王閔宏",
@@ -22143,7 +26151,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "王閔宏",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳康盈",
@@ -22154,7 +26164,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳康盈",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王閔宏",
@@ -22165,7 +26177,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王閔宏",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "謝子禹",
@@ -22176,7 +26190,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "謝子禹",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "杜政勳",
@@ -22187,7 +26203,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "杜政勳\n▲",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "葉宗讓",
@@ -22198,7 +26216,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "葉宗讓",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "蕭惠樺",
@@ -22209,7 +26229,9 @@ window.KMUH_DATA = {
       "period": "夜間",
       "raw": "蕭惠樺\n(單週)\n(看診地點：肝膽胰內科一診)",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "陳韋廷",
@@ -22220,7 +26242,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "陳韋廷",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃鈞民",
@@ -22231,7 +26255,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃鈞民",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃旼儀",
@@ -22242,7 +26268,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃旼儀",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃旼儀",
@@ -22253,7 +26281,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃旼儀",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃志仁",
@@ -22264,7 +26294,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃志仁",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃旼儀",
@@ -22275,7 +26307,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃旼儀",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳韋廷",
@@ -22286,7 +26320,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳韋廷",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃鈞民",
@@ -22297,7 +26333,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃鈞民",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "陳韋廷",
@@ -22308,7 +26346,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "陳韋廷",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃志仁",
@@ -22319,7 +26359,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃志仁",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許鶴齡",
@@ -22330,7 +26372,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許鶴齡",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "翁妘畇",
@@ -22341,7 +26385,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "翁妘畇",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "翁妘畇",
@@ -22352,7 +26398,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "翁妘畇",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許鶴齡",
@@ -22363,7 +26411,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "許鶴齡",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "翁妘畇",
@@ -22374,7 +26424,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "翁妘畇\n(一般門診暨教學門診)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭元愷",
@@ -22385,7 +26437,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭元愷",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "黃鈞民",
@@ -22396,7 +26450,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "黃鈞民",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "許鶴齡",
@@ -22407,7 +26463,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "許鶴齡",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "楊宜曉",
@@ -22418,7 +26476,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "楊宜曉\n(神經血管介入治療特別門診)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭元愷",
@@ -22429,7 +26489,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭元愷",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊弘毅",
@@ -22440,7 +26502,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊弘毅",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭如君",
@@ -22451,7 +26515,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭如君\n11/13.11/27\n12/11\n黃雅靖\n11/6.11/20\n12/4.12/18",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃雅靖",
@@ -22462,7 +26528,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "鄭如君\n11/13.11/27\n12/11\n黃雅靖\n11/6.11/20\n12/4.12/18",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林瑜茵",
@@ -22473,7 +26541,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "林瑜茵",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "鄭涵芸",
@@ -22484,7 +26554,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭涵芸\n11/3.11/27\n12/1.12/15.12/29\n劉閔瑄\n11/10.11/24.\n12/8.12/22",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "劉閔瑄",
@@ -22495,7 +26567,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "鄭涵芸\n11/3.11/27\n12/1.12/15.12/29\n劉閔瑄\n11/10.11/24.\n12/8.12/22",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "王肇齡",
@@ -22506,7 +26580,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王肇齡",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "潘俞安",
@@ -22517,7 +26593,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "潘俞安\n▲",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": false,
+      "restricted": true
     },
     {
       "name": "黃立偉",
@@ -22528,7 +26606,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃立偉\n11/13.11/27\n12/11\n黃翊安\n11/6.11/20\n12/4.12/18",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "黃翊安",
@@ -22539,7 +26619,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "黃立偉\n11/13.11/27\n12/11\n黃翊安\n11/6.11/20\n12/4.12/18",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "謝季祥",
@@ -22550,7 +26632,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝季祥\n11\n月\n吳紫華\n12\n月",
       "page": 16,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "吳紫華",
@@ -22561,7 +26645,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "謝季祥\n11\n月\n吳紫華\n12\n月",
       "page": 16,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "戴嘉言",
@@ -22572,7 +26658,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "戴嘉言\n\n(看診地點：肝膽胰內科門診)",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張宇辰",
@@ -22583,7 +26671,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張宇辰\n11/2.11/9.\n11/16.11/23\n林奕辰\n12/7.12/14\n12/28\n楊智超\n11/30.12/21",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "林奕辰",
@@ -22594,7 +26684,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張宇辰\n11/2.11/9.\n11/16.11/23\n林奕辰\n12/7.12/14\n12/28\n楊智超\n11/30.12/21",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "楊智超",
@@ -22605,7 +26697,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "張宇辰\n11/2.11/9.\n11/16.11/23\n林奕辰\n12/7.12/14\n12/28\n楊智超\n11/30.12/21",
       "page": 16,
-      "conditional": true
+      "conditional": true,
+      "temporal": true,
+      "restricted": false
     },
     {
       "name": "何啟功",
@@ -22616,7 +26710,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "何啟功",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "劉奕良",
@@ -22627,7 +26723,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉奕良\n11\n月\n張宇辰\n12\n月",
       "page": 16,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "張宇辰",
@@ -22638,7 +26736,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "劉奕良\n11\n月\n張宇辰\n12\n月",
       "page": 16,
-      "conditional": true
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "莊弘毅",
@@ -22649,7 +26749,9 @@ window.KMUH_DATA = {
       "period": "上午",
       "raw": "莊弘毅",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     },
     {
       "name": "王肇齡",
@@ -22660,7 +26762,9 @@ window.KMUH_DATA = {
       "period": "下午",
       "raw": "王肇齡",
       "page": 16,
-      "conditional": false
+      "conditional": false,
+      "temporal": false,
+      "restricted": false
     }
   ]
 };
