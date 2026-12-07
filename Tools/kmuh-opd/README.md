@@ -53,3 +53,8 @@ node --test core.test.cjs
 科別清單與結果群組依科別名稱完全符合、開頭符合、包含關鍵字、間接內容符合排序，同順位沿用中文排序。每個醫師列新增「其他時段」，一鍵開啟該醫師全部診別的整週時段，不受目前搜尋科別／星期／時段限制；原日期與轉診約診限制保留。關閉視窗恢復觸發按鈕焦點，原查詢條件與已選醫師不變。
 
 完整測試：node --test core.test.cjs layout.test.cjs search-time.test.cjs relevance.test.cjs。
+
+
+## 官方掛號入口
+
+查詢時段、展開詳情、安排方案與醫師其他時段都有「官方掛號」連結，另開 https://www.kmuh.org.tw/Web/WebRegistration/Registration/chooseDept?lang=tw ，使用者須於官方頁選日期與醫師。未確認可靠的醫師／日期深層連結，因此不猜網址參數，不宣稱已帶入指定時段。沒有自動填寫病人資料或送出掛號。
