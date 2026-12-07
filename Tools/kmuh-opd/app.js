@@ -69,8 +69,8 @@ applyCurrentTime();renderDepartments();renderSelected();render();
 
 function showDoctorTimes(name){
  const sessions=C.doctorSessions(records,name);
- $('doctor-times-title').textContent=name+' · 整週門診';
- $('doctor-times-content').innerHTML='<p class="small">列出該醫師所有診別與時段，包含原表的轉診／約診及日期限制。原本的查詢條件保留。</p>'+sessions.map(({record:r,sources})=>`<details class="slot-detail"><summary><strong>週${DAY[r.day]} ${esc(r.period)}</strong> · ${esc(C.clinicInfo(r).department)} ${esc(C.clinicInfo(r).label)} <code>${esc(r.code||'依原表')}</code>${r.temporal?' · 日期待核對':''}${r.restricted?' · 有限制':''}</summary>${sources.map(sourceDetails).join('')}</details>`).join('');
+ $('doctor-times-title').textContent=name+'醫師 · 門診時間';
+ $('doctor-times-content').innerHTML=sessions.map(({record:r,sources})=>`<details class="slot-detail"><summary><strong>週${DAY[r.day]} ${esc(r.period)}</strong> · ${esc(C.clinicInfo(r).department)} ${esc(C.clinicInfo(r).label)} <code>${esc(r.code||'依原表')}</code>${r.temporal?' · 日期待核對':''}${r.restricted?' · 有限制':''}</summary>${sources.map(sourceDetails).join('')}</details>`).join('');
  $('doctor-times-dialog').showModal();
 }
 let doctorTimesTrigger=null;
