@@ -15,7 +15,7 @@ const clinicSort=(a,b)=>a.key.localeCompare(b.key,'zh-Hant',{numeric:true});
 $('source').innerHTML=`${esc(data.meta.edition)} · <a href="${esc(data.meta.source)}" target="_blank" rel="noopener">院方原表</a>`;
 $('scope').textContent=data.meta.scope;
 if(new Date().toISOString().slice(0,10)>data.meta.validThrough)message('門診表已超過適用期，請核對院方新版。');
-function departmentMatches(){return departmentNames.filter(d=>C.normalize(d+[...departments.get(d).values()].map(i=>i.label).join('')).includes(C.normalize($('department-query').value)));}
+function departmentMatches(){const matched=new Set(C.search(records,$('query').value,notes).map(r=>C.clinicInfo(r).department));return departmentNames.filter(d=>matched.has(d));}
 function renderDepartments(){
  $('department-list').innerHTML=departmentMatches().map(d=>{const items=[...departments.get(d).values()].sort(clinicSort),n=items.filter(i=>clinics.has(i.key)).length;return `<details class="dept-choice"><summary><label><input type="checkbox" data-dept="${esc(d)}" ${n===items.length?'checked':''}>${esc(d)}</label><span>${n}/${items.length} 診別</span></summary><div class="clinic-choices">${items.map(i=>`<label><input type="checkbox" data-clinic="${esc(i.key)}" ${clinics.has(i.key)?'checked':''}>${esc(i.label)} <code>${esc(i.key===i.label?'':i.key)}</code></label>`).join('')}</div></details>`;}).join('')||'<p>找不到科別</p>';
  for(const input of $('department-list').querySelectorAll('[data-dept]')){const items=[...departments.get(input.dataset.dept).values()],n=items.filter(i=>clinics.has(i.key)).length;input.indeterminate=n>0&&n<items.length;}
@@ -26,10 +26,10 @@ function dateFilter(r){return selectedDate?C.dateStatus(r,selectedDate,currentMo
 function filtered(){const period=mode==='date'?$('date-period').value:$('period').value;return C.search(records,$('query').value,notes).filter(r=>(!clinics.size||clinics.has(C.clinicInfo(r).key))&&(!period||period===r.period)&&(mode==='date'?dateFilter(r):(!$('weekday').value||r.day===Number($('weekday').value))));}
 function render(){
  const matches=filtered(),groups=new Map();
- for(const r of matches){const i=C.clinicInfo(r);if(!groups.has(i.department))groups.set(i.department,new Map());const key=i.key+'|'+r.name;if(!groups.get(i.department).has(key))groups.get(i.department).set(key,{info:i,name:r.name,slots:[]});groups.get(i.department).get(key).slots.push(r);}
+ for(const r of matches){const i=C.clinicInfo(r);if(!groups.has(i.department))groups.set(i.department,new Map());const key=C.sessionKey(r);if(!groups.get(i.department).has(key))groups.get(i.department).set(key,{info:i,name:r.name,slots:[]});groups.get(i.department).get(key).slots.push(r);}
  const ds=[...groups.keys()].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
  $('count').textContent=`${ds.length} 個科別 · ${new Set(matches.map(r=>r.name)).size} 位醫師 · ${matches.length} 筆門診${mode==='date'&&selectedDate?' · '+selectedDate:''}`;
- $('results').innerHTML=ds.slice(0,limit).map(d=>`<section class="result-group"><h2>${esc(d)}</h2>${[...groups.get(d).values()].sort((a,b)=>clinicSort(a.info,b.info)||a.name.localeCompare(b.name,'zh-Hant')).map(g=>{
+ $('results').innerHTML=ds.slice(0,limit).map(d=>`<section class="result-group"><h2>${esc(d)}</h2>${[...groups.get(d).values()].sort((a,b)=>clinicSort(a.info,b.info)||a.slots[0].day-b.slots[0].day||['上午','下午','夜間'].indexOf(a.slots[0].period)-['上午','下午','夜間'].indexOf(b.slots[0].period)||a.name.localeCompare(b.name,'zh-Hant')).map(g=>{
  const slots=g.slots.sort((a,b)=>a.day-b.day||['上午','下午','夜間'].indexOf(a.period)-['上午','下午','夜間'].indexOf(b.period));
  return `<details class="clinic-row"><summary><span class="clinic-label">${esc(g.info.label)}</span><code>${esc(slots[0].code||'依原表')}</code><strong>${esc(g.name)}</strong><span class="slot-times">${[...new Set(slots.map(r=>'週'+DAY[r.day]+' '+r.period))].join('、')}</span></summary><div class="row-detail"><button data-add="${esc(g.name)}">${selected.has(g.name)?'移出安排':'加入醫師全部診別'}</button>${slots.map(r=>`<details class="slot-detail"><summary>週${DAY[r.day]} ${esc(r.period)}${r.temporal?' · 日期待核對':''}${r.restricted?' · 有限制':''}</summary>${sourceDetails(r)}</details>`).join('')}<label>我的備註 · ${esc(g.name)}<textarea data-note="${esc(g.name)}" maxlength="4000">${esc(notes[g.name]||'')}</textarea></label><button data-save="${esc(g.name)}">儲存備註</button></div></details>`;}).join('')}</section>`).join('')||'<p class="panel">沒有符合的門診，請調整科別或時間。</p>';
  $('more').hidden=ds.length<=limit;
@@ -47,7 +47,7 @@ function calculate(){
  $('plan-result').innerHTML=`<p><strong>${mode==='date'?selectedDate+' 候選門診':('共同門診日：'+(result.common.map(d=>'週'+DAY[d]).join('、')||'無'))}</strong></p><p>最少 ${result.plans[0].days.length} 天涵蓋 ${selected.size} 位醫師。</p>${mode==='date'?'<p class="notice">依星期與原表日期篩選；同格多醫師的日期對應、隔週及輪診仍需確認。</p>':''}${result.plans.slice(0,6).map((p,i)=>`<section class="plan"><h3>方案 ${i+1} · ${p.days.map(d=>'週'+DAY[d]).join('＋')}</h3>${p.doctors.map(d=>`<h4>${esc(d.name)}</h4>${d.slots.map(r=>`<details class="slot-detail"><summary>${esc(C.clinicInfo(r).label)} <code>${esc(r.code||'依原表')}</code> · 週${DAY[r.day]} ${esc(r.period)}</summary>${sourceDetails(r)}</details>`).join('')}`).join('')}</section>`).join('')}`;
 }
 $('days').innerHTML=DAY.slice(1).map((d,i)=>`<label><input type="checkbox" value="${i+1}" checked>${d}</label>`).join('');
-$('department-query').oninput=renderDepartments;
+$('query').addEventListener('input',renderDepartments);
 $('department-list').onclick=e=>{if(e.target.closest('label'))e.stopPropagation();};
 $('department-list').onchange=e=>{if(e.target.dataset.dept){for(const i of departments.get(e.target.dataset.dept).values())e.target.checked?clinics.add(i.key):clinics.delete(i.key);}if(e.target.dataset.clinic)e.target.checked?clinics.add(e.target.dataset.clinic):clinics.delete(e.target.dataset.clinic);renderDepartments();render();};
 $('select-visible').onclick=()=>{for(const d of departmentMatches())for(const i of departments.get(d).values())clinics.add(i.key);renderDepartments();render();};
@@ -62,4 +62,7 @@ $('clear').onclick=()=>{selected.clear();renderSelected();render();};$('calculat
 for(const id of ['days','plan-period','conditional'])$(id).onchange=()=>{$('plan-result').textContent='條件已變更，請重新計算。';};
 $('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:1,notes},null,2)],{type:'application/json'}));a.download='高醫醫師備註.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
 $('import').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>2e6)throw Error('檔案過大');const b=JSON.parse(await f.text());if(b.schema!==1||!b.notes||Array.isArray(b.notes)||typeof b.notes!=='object')throw Error('格式不符');const entries=Object.entries(b.notes);if(entries.some(([k,v])=>['__proto__','constructor','prototype'].includes(k)||k.length>80||typeof v!=='string'||v.length>4000))throw Error('備註格式不符');for(const[k,v]of entries){const old=Object.hasOwn(notes,k)?notes[k]:'';notes[k]=old&&v&&old!==v?old+'\n［匯入備註］\n'+v:old||v;}persist();render();}catch(err){message('匯入失敗：'+err.message);}finally{e.target.value='';}};
-renderDepartments();renderCalendar();renderSelected();render();
+function applyCurrentTime(){const t=C.initialTime(new Date());selectedDate=t.date;mode='weekday';document.querySelector('[name="time-mode"][value="weekday"]').checked=true;$('weekday').value=String(t.day);$('period').value=t.period;$('date-period').value=t.period;$('default-time').textContent='當天：'+t.date+' 週'+DAY[t.day]+' '+t.period+'（台灣時間）';changeTime();}
+$('now-time').onclick=applyCurrentTime;
+$('all-times').onclick=()=>{mode='weekday';document.querySelector('[name="time-mode"][value="weekday"]').checked=true;$('weekday').value='';$('period').value='';$('date-period').value='';selectedDate='';changeTime();};
+applyCurrentTime();renderDepartments();renderSelected();render();
