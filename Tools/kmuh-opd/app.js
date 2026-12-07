@@ -12,7 +12,7 @@ const records=data.records,departments=new Map();
 for(const r of records){const i=C.clinicInfo(r);if(!departments.has(i.department))departments.set(i.department,new Map());departments.get(i.department).set(i.key,i);}
 const departmentNames=[...departments.keys()].sort((a,b)=>a.localeCompare(b,'zh-Hant',{numeric:true}));
 const clinicSort=(a,b)=>a.key.localeCompare(b.key,'zh-Hant',{numeric:true});
-$('source').innerHTML=`${esc(data.meta.edition)} · <a href="${esc(data.meta.source)}" target="_blank" rel="noopener">院方原表</a>`;
+$('source').textContent=data.meta.edition;
 $('scope').textContent=data.meta.scope;
 if(new Date().toISOString().slice(0,10)>data.meta.validThrough)message('門診表已超過適用期，請核對院方新版。');
 function departmentMatches(){const matched=new Set(C.search(records,$('query').value,notes).map(r=>C.clinicInfo(r).department));return C.rankDepartments(departmentNames.filter(d=>matched.has(d)),$('query').value);}
