@@ -46,7 +46,21 @@
     return {date,day:new Date(date+'T12:00:00Z').getUTCDay(),period:hour<12?'上午':hour<17?'下午':'夜間'};
   }
   function sessionKey(r){return JSON.stringify([clinicInfo(r).key,r.name,r.day,r.period]);}
-  const api={normalize,search,plan,clinicInfo,dateStatus,initialTime,sessionKey};
+  function rankDepartments(names,query){
+    const q=normalize(query);
+    const rank=name=>{const n=normalize(name);return !q?0:n===q?0:n.startsWith(q)?1:n.includes(q)?2:3;};
+    return [...names].sort((a,b)=>rank(a)-rank(b)||a.localeCompare(b,'zh-Hant',{numeric:true}));
+  }
+  function doctorSessions(records,name){
+    const grouped=new Map();
+    for(const r of records.filter(r=>r.name===name)){
+      const key=sessionKey(r);
+      if(!grouped.has(key))grouped.set(key,{record:r,sources:[]});
+      grouped.get(key).sources.push(r);
+    }
+    return [...grouped.values()].sort((a,b)=>a.record.day-b.record.day||['上午','下午','夜間'].indexOf(a.record.period)-['上午','下午','夜間'].indexOf(b.record.period)||a.record.code.localeCompare(b.record.code));
+  }
+  const api={normalize,search,plan,clinicInfo,dateStatus,initialTime,sessionKey,rankDepartments,doctorSessions};
   if(typeof module!=='undefined')module.exports=api;
   root.KMUHCore=api;
 })(typeof window==='undefined'?globalThis:window);
