@@ -361,7 +361,7 @@
         }
         pin.prepend(title);
         svg.appendChild(pin);
-        return { place: place, pin: pin, box: box, text: text, halfWidth: width / 2, labelLift: lift, cutout: cutout, wallArrows: wallArrows };
+        return { place: place, pin: pin, box: box, text: text, canOpen: canOpen, halfWidth: width / 2, labelLift: lift, cutout: cutout, wallArrows: wallArrows };
       });
       var mark = null, plate = null, plateTxt = null;
       if (o.mark) {
@@ -402,16 +402,25 @@
             var p = pano.project(item.place.yaw, item.place.pitch);
             var size = Math.min(scale * (item.place.size || 1), (w - 16) / (2 * item.halfWidth));
             var halfWidth = item.halfWidth * size;
+            var labelY = -129 - item.labelLift;
+            var liftToFit = item.canOpen && item.place.labelOnly;
             var visible = p.front && p.x >= 8 && p.x <= w - 8 &&
-              p.y - (130 + item.labelLift) * size >= zt && p.y + 12 * size <= zb;
+              (liftToFit ? p.y >= 0 && p.y <= hh && zb - zt >= 50 * size :
+                p.y + labelY * size >= zt && p.y + 12 * size <= zb);
             item.pin.style.display = visible ? '' : 'none';
             if (visible) {
               item.pin.setAttribute('transform', 'translate(' + fmt(p) + ') scale(' + size + ')');
-              // Keep the label in view while the beacon stays at its photo anchor.
+              // Move only the label to fit, leaving beacons and wall arrows anchored.
               var center = Math.max(halfWidth + 8, Math.min(w - halfWidth - 8, p.x));
               var labelOffset = (center - p.x) / size;
+              if (liftToFit) {
+                var labelTop = Math.max(zt + 4, Math.min(zb - 42 * size - 4, p.y + labelY * size));
+                labelY = (labelTop - p.y) / size;
+              }
               item.box.setAttribute('x', labelOffset - item.halfWidth);
+              item.box.setAttribute('y', labelY);
               item.text.setAttribute('x', labelOffset);
+              item.text.setAttribute('y', labelY + 29);
               if (item.cutout) {
                 var contour = item.place.turnOcclusion.map(function (point) { return pano.project(point[0], point[1]); });
                 var points = contour.every(function (q) { return q.front; }) ? contour.map(function (q) {
