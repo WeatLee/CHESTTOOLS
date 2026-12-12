@@ -1,7 +1,7 @@
 // 離線快取。改任何檔案後請把 CACHE 版本號加一。
 const CACHE_PREFIX = 'chesttools-kmuh-navigation-';
-const CACHE = CACHE_PREFIX + 'v3';
-const FILES = ['./', 'index.html', 'style.css', 'app.js?v=3', 'router.js', 'pano.js', 'data/map.js?v=3', 'manifest.webmanifest', 'icon.svg'];
+const CACHE = CACHE_PREFIX + 'v4';
+const FILES = ['./', 'index.html', 'style.css', 'app.js?v=3', 'router.js', 'pano.js', 'data/map.js?v=4', 'manifest.webmanifest', 'icon.svg'];
 // 路線一、二會用到的全景與縮圖（其餘照片第一次看到時才快取）
 const PHOTOS = ["p01","p06-lobby","p07-corridor","p08-hall","p13-elevators","p14-junction","p15","p16","p09-junction","p10-junction","p02"];
 PHOTOS.forEach(id => FILES.push('photos/pano/' + id + '.jpg'));
