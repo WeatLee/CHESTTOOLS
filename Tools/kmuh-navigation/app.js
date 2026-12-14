@@ -6,6 +6,14 @@
   document.getElementById('disclaimer').textContent = D.disclaimer;
 
   var rafId = 0;
+  var cardObserver;
+  var hintShown = false;
+  var lastAdvance = -Infinity;
+  function disconnectStage() {
+    if (cardObserver) cardObserver.disconnect();
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = 0;
+  }
   var state = { screen: 'start', from: null, to: null, route: null, steps: null, i: 0 };
 
   function h(tag, cls, text) {
@@ -49,7 +57,7 @@
   }
 
   // 校正模式（?calibrate=1）：把畫面拖到「該往哪走」的方向，按鈕存下來；存在這個瀏覽器的 localStorage
-  var CAL = false;
+  var CAL = /[?&]calibrate=1/.test(location.search);
   function calLoad() { try { return JSON.parse(localStorage.getItem('kmuh-yaw') || '{}'); } catch (e) { return {}; } }
   function calSave(o) { try { localStorage.setItem('kmuh-yaw', JSON.stringify(o)); } catch (e) {} }
   // 該步驟要走的方向（度）；沒有就回傳 null（不顯示 AR 箭頭）
@@ -243,14 +251,14 @@
   }
 
   function stage(o) {
+    disconnectStage();
     app.replaceChildren();
-    var st = h('div', 'stage');
+    var st = h('div', 'stage ' + state.screen);
     var pv = h('div', 'stage-pano');
     var pano = P && P.get();
     var top = h('div', 'stage-top'), bottom = h('div', 'stage-bottom');
     if (o.top) top.appendChild(o.top);
     if (o.bottom) bottom.appendChild(o.bottom);
-    if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
     var ar = h('div', 'ar'), edge = h('div', 'ar-edge');
     var NS = 'http://www.w3.org/2000/svg';
     var svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'ar-floor');
@@ -292,7 +300,12 @@
           pin.setAttribute('tabindex', '0');
           pin.setAttribute('aria-label', place.label + '，切換全景');
           function openNext() { o.onLandmark(place); }
-          pin.addEventListener('click', openNext);
+          var start;
+          pin.addEventListener('pointerdown', function (e) { start = [e.clientX, e.clientY]; });
+          pin.addEventListener('click', function (e) {
+            if (e.detail && start && Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 8) return;
+            openNext();
+          });
           pin.addEventListener('keydown', function (event) {
             if (event.key === 'Enter' || event.key === ' ') {
               event.preventDefault();
@@ -349,7 +362,6 @@
           // Fixed angular vertices keep these arrows aligned with the wall as the view rotates.
           var wall = document.createElementNS(NS, 'g');
           wall.setAttribute('class', 'ar-reference-turn');
-          wall.setAttribute('fill-opacity', '0.82');
           wall.setAttribute('aria-hidden', 'true');
           wallArrows = place.wallArrows.map(function (vertices) {
             var polygon = document.createElementNS(NS, 'polygon');
@@ -359,9 +371,15 @@
           });
           svg.appendChild(wall);
         }
+        if (canOpen) {
+          var hit = document.createElementNS(NS, 'rect');
+          hit.setAttribute('fill', 'transparent');
+          hit.setAttribute('width', width);
+          pin.prepend(hit);
+        }
         pin.prepend(title);
         svg.appendChild(pin);
-        return { place: place, pin: pin, box: box, text: text, canOpen: canOpen, halfWidth: width / 2, labelLift: lift, cutout: cutout, wallArrows: wallArrows };
+        return { place: place, pin: pin, hit: hit, box: box, text: text, canOpen: canOpen, halfWidth: width / 2, labelLift: lift, cutout: cutout, wallArrows: wallArrows };
       });
       var mark = null, plate = null, plateTxt = null;
       if (o.mark) {
@@ -385,7 +403,9 @@
       function fmt(p) { return p.x.toFixed(1) + ',' + p.y.toFixed(1); }
       var update = function () {
         var w = pv.clientWidth, hh = pv.clientHeight;
-        var zt = top.offsetHeight + 16, zb = hh - bottom.offsetHeight - 16;
+        var sideLayout = pv.offsetLeft > 0;
+        var zt = sideLayout ? 6 : top.offsetTop + top.offsetHeight + 6;
+        var zb = o.bottom && !sideLayout && bottom.offsetHeight ? bottom.offsetTop - 6 : hh - 8;
         svg.setAttribute('viewBox', '0 0 ' + w + ' ' + hh);
         if (o.target == null) {
           svg.style.display = landmarks.length || referenceRoutes.length ? '' : 'none';
@@ -416,6 +436,12 @@
               if (liftToFit) {
                 var labelTop = Math.max(zt + 4, Math.min(zb - 42 * size - 4, p.y + labelY * size));
                 labelY = (labelTop - p.y) / size;
+              }
+              if (item.hit) {
+                var hitHeight = Math.max(42, 48 / size);
+                item.hit.setAttribute('height', hitHeight);
+                item.hit.setAttribute('x', labelOffset - item.halfWidth);
+                item.hit.setAttribute('y', labelY + 21 - hitHeight / 2);
               }
               item.box.setAttribute('x', labelOffset - item.halfWidth);
               item.box.setAttribute('y', labelY);
@@ -491,10 +517,17 @@
         });
       };
       pano.onFrame(update);
+      cardObserver = new ResizeObserver(function () {
+        st.style.setProperty('--dock', (o.bottom && bottom.offsetHeight ? st.clientHeight - bottom.offsetTop : 0) + 'px');
+        update();
+      });
+      cardObserver.observe(top);
+      cardObserver.observe(bottom);
+      cardObserver.observe(st);
       if (referenceRoutes.length && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
         var lastFrame = 0;
         function animateRoute(now) {
-          if (now - lastFrame >= 33) {
+          if (!document.hidden && pano.state.ready && now - lastFrame >= 33) {
             lastFrame = now;
             routePhase = (now % 1500) / 1500 * .65;
             update();
@@ -503,25 +536,72 @@
         }
         rafId = requestAnimationFrame(animateRoute);
       }
-      pano.setImage(panoUrl(o.photo), o.view != null ? o.view : (o.target == null ? 0 : o.target), function (err) {
-        note.textContent = err ? '照片載入失敗' : '用手指左右滑動，可以看四周';
-        if (!err) setTimeout(function () { note.classList.add('fade'); }, 4000);
+      var yaw = o.view != null ? o.view : (o.target == null ? 0 : o.target);
+      var pitch = o.pitch == null ? -14 : o.pitch;
+      var reset = h('button', 'recenter', '◎ 回正');
+      reset.hidden = true;
+      reset.onclick = function () {
+        pano.resetView(yaw, pitch);
+        reset.hidden = true;
         if (o.onYaw) o.onYaw(pano.getYaw());
-        update();
-      }, o.pitch == null ? -14 : o.pitch);
-      pano.onMove(function () { note.classList.add('fade'); if (o.onYaw) o.onYaw(pano.getYaw()); });
+        pano.el.focus({ preventScroll: true });
+      };
+      function loadPhoto() {
+        reset.hidden = true;
+        pano.el.style.visibility = ar.style.visibility = 'hidden';
+        note.textContent = '載入照片中…';
+        pano.setImage(panoUrl(o.photo), yaw, function (err) {
+          if (!st.isConnected) return;
+          if (err) {
+            note.textContent = '照片載入失敗';
+            note.appendChild(btn('重新載入', 'primary', loadPhoto));
+            return;
+          }
+          pano.el.style.visibility = ar.style.visibility = '';
+          note.hidden = hintShown;
+          hintShown = true;
+          note.textContent = '左右滑動看四周';
+          setTimeout(function () { note.classList.add('fade'); }, 2400);
+          if (o.onYaw) o.onYaw(pano.getYaw());
+          update();
+          if (o.ready) o.ready();
+        }, pitch);
+      }
+      loadPhoto();
+      pano.onMove(function () {
+        if (!pano.state.ready) return;
+        note.hidden = true;
+        reset.hidden = false;
+        if (o.onYaw) o.onYaw(pano.getYaw());
+      });
       pv.appendChild(note);
+      st.appendChild(reset);
     } else if (o.photo) {
       var img = h('img'); img.src = o.landmarks ? panoUrl(o.photo) : thumbUrl(o.photo);
       img.alt = o.caption || ''; if (o.landmarks) img.style.objectFit = 'contain';
       pv.appendChild(img);
     }
     st.appendChild(pv); st.appendChild(ar); st.appendChild(top); if (o.bottom) st.appendChild(bottom);
+    if (o.photo && pano && state.screen !== 'arrive') {
+      var expand = h('button', 'expand');
+      expand.setAttribute('aria-label', '全螢幕看全景');
+      expand.setAttribute('aria-pressed', 'false');
+      var toolbar = top.querySelector('.top') || top;
+      expand.onclick = function () {
+        var full = st.classList.toggle('immersive');
+        (full ? st : toolbar).appendChild(expand);
+        expand.focus({ preventScroll: true });
+        expand.setAttribute('aria-pressed', String(full));
+        expand.setAttribute('aria-label', full ? '顯示導航操作' : '全螢幕看全景');
+        update();
+      };
+      toolbar.appendChild(expand);
+    }
     app.appendChild(st);
   }
 
   function show(screen, patch) {
-    if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+    disconnectStage();
     Object.assign(state, patch || {}, { screen: screen });
     if (screen === 'start') state.previousReference = null;
     document.body.classList.toggle('staged', screen === 'steps' || screen === 'arrive' || screen === 'lobby');
@@ -535,11 +615,13 @@
 
   function renderStart() {
     app.replaceChildren();
+    var brand = h('header', 'brand', '高醫院內導航');
+    var logo = h('span', 'logo');
+    logo.setAttribute('aria-hidden', 'true');
+    brand.prepend(logo);
+    app.appendChild(brand);
     app.appendChild(h('h1', null, '您現在在哪裡？'));
-    app.appendChild(h('p', 'hint', '請點選最像您現在位置的照片。'));
-    var education = h('a', 'link', '返回胸腔內科檢查衛教');
-    education.href = '../lung-showcase.html';
-    app.appendChild(education);
+    app.appendChild(h('p', 'hint', '點選所在位置，開始 360° 導航。'));
     var g = h('div', 'grid');
     D.starts.forEach(function (id) {
       var n = nodes[id];
@@ -558,16 +640,36 @@
       g.appendChild(b);
     });
     app.appendChild(g);
-    app.appendChild(btn('查看 A 棟電梯／藥局川堂', 'plain full', function () {
+    var scenes = h('details', 'scenes');
+    scenes.appendChild(h('summary', null, '瀏覽其他全景'));
+    app.appendChild(scenes);
+    if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+      var download = btn('下載離線全景', 'plain full offline', function () {
+        download.disabled = true;
+        download.textContent = '正在準備離線全景…';
+        workerRegistration.then(function (registration) {
+          if (!registration) {
+            download.textContent = '離線功能暫時無法使用';
+            return;
+          }
+          navigator.serviceWorker.ready.then(function (ready) {
+            ready.active.postMessage({ type: 'all' });
+          });
+        });
+      });
+      download.setAttribute('aria-live', 'polite');
+      app.appendChild(download);
+    }
+    scenes.appendChild(btn('查看 A 棟電梯／藥局川堂', 'plain full', function () {
       show('lobby', { lobbyIndex: -1, reference: 'corridorReference' });
     }));
-    app.appendChild(btn('查看往藥局及 A 棟電梯的長廊', 'plain full', function () {
+    scenes.appendChild(btn('查看往藥局及 A 棟電梯的長廊', 'plain full', function () {
       show('lobby', { lobbyIndex: -1, reference: 'hallReference' });
     }));
-    app.appendChild(btn('查看 A 棟電梯前長廊', 'plain full', function () {
+    scenes.appendChild(btn('查看 A 棟電梯前長廊', 'plain full', function () {
       show('lobby', { lobbyIndex: -1, reference: 'junctionReference' });
     }));
-    app.appendChild(btn('查看 A 棟電梯走廊轉角', 'plain full', function () {
+    scenes.appendChild(btn('查看 A 棟電梯走廊轉角', 'plain full', function () {
       show('lobby', { lobbyIndex: -1, reference: 'elevatorApproachReference' });
     }));
   }
@@ -582,9 +684,9 @@
     var reference = state.reference || 'lobbyReference';
     var ref = D[reference];
     var routeIndex = D.firstRoutePanoramas.indexOf(reference);
-    var previousScene = routeIndex > 0 && D.firstRoutePanoramas[routeIndex - 1];
+    var previousScene = ref.previousReference || (routeIndex > 0 && D.firstRoutePanoramas[routeIndex - 1]);
     var nextScene = ref.nextReference || (routeIndex >= 0 && D.firstRoutePanoramas[routeIndex + 1]);
-    var top = h('div', 'top');
+    var top = h('div', 'top scene-title');
     top.appendChild(h('h1', 'say', ref.title));
     top.appendChild(btn('返回', 'plain', function () {
       var previous = state.previousReference;
@@ -608,7 +710,7 @@
         });
       }
     }
-    var bottom = h('div');
+    var bottom = h('div', 'scene-controls');
     var nav = h('div', 'nav');
     nav.setAttribute('aria-label', '全景前後切換');
     if (previousScene) {
@@ -640,10 +742,13 @@
       renderLobby();
       app.querySelector('select').focus();
     });
-    bottom.insertBefore(select, bottom.firstChild);
-    if (ref.from) bottom.appendChild(btn('從大廳開始導航', 'primary full', function () {
-      show('dest', { from: ref.from });
-    }));
+    if (ref.landmarks.length > 1) bottom.insertBefore(select, bottom.firstChild);
+    if (ref.from) {
+      nav.firstChild.className = 'btn plain';
+      nav.appendChild(btn('從大廳開始導航', 'primary full', function () {
+        show('dest', { from: ref.from });
+      }));
+    }
     var point = ref.landmarks[index];
     var focus = point || ref.landmarks[0];
     var landmarks = (point ? [point] : ref.landmarks).flatMap(function (place) {
@@ -680,10 +785,24 @@
     top.appendChild(back);
     app.appendChild(top);
     app.appendChild(h('h1', null, '您要去哪裡？'));
+    var routes = h('div', 'grid routes');
     var g = h('div', 'grid');
     D.destinations.forEach(function (id) {
       var n = nodes[id];
       var r = R.route(D, state.from, id);
+      if (id === 'A9_bronch' && r && r.steps.length) {
+        routes.appendChild(h('h2', null, n.name + ' · A 棟 9 樓'));
+        [r, R.alternative(D, state.from, id, r)].filter(Boolean).forEach(function (route) {
+          var steps = routeSteps(route, id);
+          var name = via(route);
+          routes.appendChild(btn('經 ' + name, 'route-choice', function () {
+            show('steps', { to: id, route: route, steps: steps, i: 0 });
+          }, (name === 'A 棟電梯' ? '經藥局旁長廊' : '全家對面搭電梯') + ' · 共 ' + steps.length + ' 步'));
+        });
+        app.appendChild(routes);
+        app.appendChild(h('h2', null, '其他地點'));
+        return;
+      }
       var b = btn(n.name, r ? '' : 'pending', function () {
         if (!r) return show('nopath', { to: id });
         if (r.steps.length === 0) return show('arrive', { to: id, steps: [] });
@@ -727,21 +846,80 @@
     };
   }
 
+  var preparedRoute;
+  function prepareRoute() {
+    if (!navigator.serviceWorker || !navigator.serviceWorker.controller || state.route === preparedRoute) return;
+    preparedRoute = state.route;
+    var photos = state.steps.map(function (step) {
+      var guide = stepGuide(step);
+      return guide ? guide.photo : step.photo || nodes[step.from].photo;
+    });
+    photos.push(nodes[state.to].photo);
+    navigator.serviceWorker.controller.postMessage({ type: 'route', photos: photos.filter(Boolean) });
+  }
+
+  function via(route) {
+    return route.steps.some(function (step) {
+      return step.from === 'A1_elev' || step.to === 'A1_elev';
+    }) ? 'A 棟電梯' : '啟川大樓電梯';
+  }
+
   function renderSteps() {
     var s = state.steps[state.i], total = state.steps.length;
     var top = h('div');
     var row = h('div', 'top');
-    row.appendChild(h('span', 'progress', '第 ' + (state.i + 1) + ' 步，共 ' + total + ' 步'));
-    var home = h('button', 'link', '重新開始'); home.type = 'button';
-    home.addEventListener('click', function () { show('start'); });
-    row.appendChild(home);
+    var alt = state.route && R.alternative(D, state.from, state.to, state.route);
+    var progress = '第 ' + (state.i + 1) + '／' + total + ' 步';
+    row.appendChild(h('span', 'progress', progress));
+    row.appendChild(h('span', 'destination', nodes[state.to].name));
+    var options = h('button', 'link options', '路線選單');
+    options.onclick = function () {
+      var dialog = h('dialog', 'route-menu');
+      dialog.setAttribute('aria-label', '路線選單');
+      dialog.appendChild(h('h1', null, '路線選單'));
+      dialog.appendChild(h('p', 'hint', s.say));
+      if (s.from === 'A9_elev' && s.to === 'A9_outR') {
+        dialog.appendChild(h('p', 'hint', '支鏡室對面是呼吸照護中心。'));
+      }
+      if (alt) {
+        dialog.appendChild(h('p', null, '目前經 ' + via(state.route) + '，切換後會從第 1 步開始。'));
+        dialog.appendChild(btn('改經 ' + via(alt), 'plain', function () {
+          dialog.close();
+          show('steps', { route: alt, steps: routeSteps(alt, state.to), i: 0 });
+        }));
+      }
+      dialog.appendChild(btn('重新開始', 'plain', function () {
+        if (confirm('要結束目前導航，重新選擇起點嗎？')) {
+          dialog.close();
+          show('start');
+        }
+      }));
+      dialog.appendChild(btn('繼續導航', 'primary', function () { dialog.close(); }));
+      dialog.onclose = function () { dialog.remove(); };
+      app.appendChild(dialog);
+      dialog.showModal();
+    };
+    row.appendChild(options);
     top.appendChild(row);
-    var bar = h('div', 'bar'); var fill = h('i');
-    fill.style.width = Math.round(((state.i + 1) / total) * 100) + '%';
-    bar.appendChild(fill); top.appendChild(bar);
+    var bar = h('div', 'bar');
+    for (var i = 0; i < total; i++) bar.appendChild(h('i', i <= state.i ? 'passed' : ''));
+    top.appendChild(bar);
     var tx = h('div', 'steptext');
     tx.appendChild(dirIcon(s.dir));
-    tx.appendChild(h('p', 'say', s.say));
+    var shortDirections = {
+      '從診間出來，往前走到醫院大廳。': '走出診間，直走到醫院大廳',
+      '到了醫院大廳。直走到聖誕樹後方，再右轉進川堂。': '走到聖誕樹後方，右轉進川堂',
+      '出電梯後右轉，往支鏡室。': '出電梯右轉，往支鏡室',
+      '到轉角後右轉，進入 A 棟電梯走廊。': '轉角右轉，進入 A 棟電梯走廊',
+      '沿護理站右側往前，走過櫃台後左轉，繼續往支鏡室。': '靠護理站右側走，過櫃台後左轉'
+    };
+    var instruction = h('p', 'say');
+    var phrases = (shortDirections[s.say] || s.say).split('，');
+    phrases.forEach(function (phrase, index) {
+      instruction.appendChild(h('span', 'phrase', phrase + (index < phrases.length - 1 ? '，' : '')));
+    });
+    instruction.setAttribute('aria-label', progress + '，' + instruction.textContent);
+    tx.appendChild(instruction);
     top.appendChild(tx);
 
     var bottom = h('div');
@@ -762,17 +940,14 @@
     var nav = h('div', 'nav');
     if (state.i > 0) nav.appendChild(btn('上一步', 'plain', function () { show('steps', { i: state.i - 1 }); }));
     var last = state.i === total - 1;
-    function advance() { last ? show('arrive') : show('steps', { i: state.i + 1 }); }
+    function advance() {
+      if (performance.now() - lastAdvance < 320) return;
+      lastAdvance = performance.now();
+      last ? show('arrive') : show('steps', { i: state.i + 1 });
+    }
     nav.appendChild(btn(last ? '我到了' : '下一步', 'primary' + (state.i > 0 ? '' : ' full'), advance));
     bottom.appendChild(nav);
-    var alt = state.route && R.alternative(D, state.from, state.to, state.route);
-    if (alt) {
-      var l = h('button', 'link', '看另一條路線'); l.type = 'button';
-      // 目前若是替代路線，再按一次會切回原本的路線（alternative 是對稱的）
-      l.addEventListener('click', function () { show('steps', { route: alt, steps: routeSteps(alt, state.to), i: 0 }); });
-      bottom.appendChild(l);
-    }
-    bottom.appendChild(h('div', 'mini', D.disclaimer));
+    bottom.appendChild(h('div', 'mini', '原型，非院方官方版本，請以現場指示為準'));
 
     var nx = state.steps[state.i + 1];
     var nextGuide = nx && stepGuide(nx);
@@ -780,16 +955,31 @@
     var guide = stepGuide(s);
     var landmark = guide && guide.landmark;
     var floorRoute = landmark && landmark.floorRoute;
+    var target = guide || s.mode === 'elevator' ? null : stepYaw(s);
+    if (target != null && !s.path && !s.mark) {
+      var radians = target * Math.PI / 180;
+      floorRoute = {
+        view: s.view == null ? target : s.view, pitch: -14, widthScale: .76,
+        points: [0.9, 7].map(function (distance) {
+          return [Math.sin(radians) * distance, Math.cos(radians) * distance];
+        })
+      };
+      target = null;
+    }
     var view = floorRoute ? floorRoute.view : landmark ? landmark.yaw : guide ? guide.view : s.view;
-    if (floorRoute && landmark.nextReference && !landmark.wallArrows && !floorRoute.fixedView) {
+    if (floorRoute && landmark && landmark.nextReference && !landmark.wallArrows && !floorRoute.fixedView) {
       view += (((landmark.yaw - view + 540) % 360) - 180) / 2;
     }
     stage({
       photo: guide ? guide.photo : s.photo || nodes[s.from].photo,
+      ready: function () {
+        if (nextPhoto) { var pre = new Image(); pre.src = panoUrl(nextPhoto); }
+        prepareRoute();
+      },
       caption: '您現在的位置：' + (guide ? guide.title : nodes[s.from].name),
       landmarks: landmark ? [landmark] : null,
       floorRoutes: floorRoute ? [floorRoute] : null,
-      target: guide || s.mode === 'elevator' ? null : stepYaw(s),
+      target: target,
       path: s.mode === 'elevator' ? null : s.path, view: view,
       pitch: floorRoute ? floorRoute.pitch : landmark ? landmark.pitch : guide ? guide.pitch : null,
       mark: s.mark, top: top, bottom: bottom,
@@ -797,13 +987,12 @@
         D[landmark.nextReference].photo === nextPhoto ? advance : null,
       onYaw: function (y) { curYaw = y; if (calText) calText.textContent = '目前視角：' + y + '°（0 = 相機正面，正數向右）'; }
     });
-    // 預先載入下一張照片
-    if (nextPhoto) { var pre = new Image(); pre.src = panoUrl(nextPhoto); }
+
   }
 
   function renderArrive() {
     var top = h('div', 'done');
-    top.appendChild(h('div', 'arrow plainicon', '✅'));
+    top.appendChild(h('div', 'arrival-check', '✓'));
     top.appendChild(h('h1', null, '您到了'));
     top.appendChild(h('p', 'say', placeLabel(nodes[state.to])));
     var bottom = h('div');
@@ -824,6 +1013,17 @@
   render();
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
-    navigator.serviceWorker.register('sw.js').catch(function () {});
+    navigator.serviceWorker.addEventListener('message', function (e) {
+      var button = app.querySelector('.offline');
+      if (!button || !e.data || e.data.type !== 'offline') return;
+      var status = e.data;
+      button.disabled = !status.finished;
+      button.textContent = '已下載 ' + status.done + '／' + status.total;
+      if (status.finished) button.textContent += status.done === status.total ? '，可離線使用' : '，點此重試';
+    });
+    var workerRegistration = navigator.serviceWorker.register('sw.js').catch(function () {
+      var button = app.querySelector('.offline');
+      if (button) { button.textContent = '離線功能暫時無法使用'; button.disabled = true; }
+    });
   }
 })();
