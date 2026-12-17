@@ -293,7 +293,7 @@
         var title = document.createElementNS(NS, 'title');
         var canOpen = place.nextReference && o.onLandmark;
         var label = landmarkLabel(place) + (canOpen ? ' ›' : '');
-        var width = label.length * 24 + 32;
+        var width = place.roomNumber ? 44 : label.length * 24 + 32;
         if (canOpen) {
           pin.classList.add('ar-landmark-link');
           pin.setAttribute('role', 'button');
@@ -336,10 +336,12 @@
         box.setAttribute('x', -width / 2);
         box.setAttribute('width', width);
         var lift = place.labelLift || 0;
-        box.setAttribute('y', -129 - lift);
+        var labelTop = place.roomNumber ? -21 : -129 - lift;
+        box.setAttribute('y', labelTop);
+        if (place.roomNumber) box.setAttribute('rx', '20');
         var text = pin.querySelector('text');
-        text.setAttribute('y', -100 - lift);
-        text.textContent = label;
+        text.setAttribute('y', labelTop + 29);
+        text.textContent = place.roomNumber || label;
         var cutout = null;
         if (place.turnMarker && place.turnOcclusion) {
           var mask = document.createElementNS(NS, 'mask');
@@ -379,7 +381,7 @@
         }
         pin.prepend(title);
         svg.appendChild(pin);
-        return { place: place, pin: pin, hit: hit, box: box, text: text, canOpen: canOpen, halfWidth: width / 2, labelLift: lift, cutout: cutout, wallArrows: wallArrows };
+        return { place: place, pin: pin, hit: hit, box: box, text: text, canOpen: canOpen, halfWidth: width / 2, labelTop: labelTop, cutout: cutout, wallArrows: wallArrows };
       });
       var mark = null, plate = null, plateTxt = null;
       if (o.mark) {
@@ -422,7 +424,7 @@
             var p = pano.project(item.place.yaw, item.place.pitch);
             var size = Math.min(scale * (item.place.size || 1), (w - 16) / (2 * item.halfWidth));
             var halfWidth = item.halfWidth * size;
-            var labelY = -129 - item.labelLift;
+            var labelY = item.labelTop;
             var liftToFit = item.canOpen && item.place.labelOnly;
             var visible = p.front && p.x >= 8 && p.x <= w - 8 &&
               (liftToFit ? p.y >= 0 && p.y <= hh && zb - zt >= 50 * size :
@@ -672,6 +674,15 @@
     scenes.appendChild(btn('查看 A 棟電梯走廊轉角', 'plain full', function () {
       show('lobby', { lobbyIndex: -1, reference: 'elevatorApproachReference' });
     }));
+    scenes.appendChild(btn('查看 9ES 腦中風病房', 'plain full', function () {
+      show('lobby', { lobbyIndex: -1, reference: 'strokeWard9ESReference' });
+    }));
+    scenes.appendChild(btn('查看胸腔內科候診區', 'plain full', function () {
+      show('lobby', { lobbyIndex: -1, reference: 'clinicWaitingReference' });
+    }));
+    scenes.appendChild(btn('查看胸腔內科第 1 至 4 診', 'plain full', function () {
+      show('lobby', { lobbyIndex: -1, reference: 'clinicRoomsReference' });
+    }));
   }
 
   function landmarkLabel(place) {
@@ -750,7 +761,10 @@
       }));
     }
     var point = ref.landmarks[index];
-    var focus = point || ref.landmarks[0];
+    var defaultLandmark = ref.defaultLandmark && ref.landmarks.find(function (place) {
+      return place.id === ref.defaultLandmark;
+    });
+    var focus = point || defaultLandmark || ref.landmarks[0];
     var landmarks = (point ? [point] : ref.landmarks).flatMap(function (place) {
       return place.nearbyLandmark ? [place, place.nearbyLandmark] : [place];
     });
@@ -767,11 +781,11 @@
       });
     }
     var initialRoute = focus.floorRoute;
-    var view = initialRoute ? initialRoute.view : focus.yaw;
+    var view = focus.view == null ? (initialRoute ? initialRoute.view : focus.yaw) : focus.view;
     if (initialRoute && focus.nextReference && !focus.wallArrows && !initialRoute.fixedView) view += (((focus.yaw - view + 540) % 360) - 180) / 2;
     stage({ photo: ref.photo, caption: ref.title, landmarks: landmarks,
       target: null, floorRoutes: routes, view: view,
-      pitch: initialRoute ? initialRoute.pitch : focus.pitch, top: top, bottom: bottom,
+      pitch: initialRoute ? initialRoute.pitch : (ref.pitch == null ? focus.pitch : ref.pitch), top: top, bottom: bottom,
       onLandmark: function (place) { openReference(place.nextReference); }
     });
   }
@@ -824,8 +838,8 @@
   }
 
   function routeSteps(route, destination) {
-    if (destination !== 'A9_bronch') return route.steps;
     return route.steps.flatMap(function (step) {
+      if (destination !== 'A9_bronch' && !(step.from === 'F1_chest' && step.to === 'F1_lobby')) return [step];
       var extra = D.firstRouteExtraSteps[step.from + '>' + step.to] || [];
       return [step].concat(extra.map(function (details) {
         return Object.assign({}, step, details);
@@ -977,12 +991,12 @@
         prepareRoute();
       },
       caption: '您現在的位置：' + (guide ? guide.title : nodes[s.from].name),
-      landmarks: landmark ? [landmark] : null,
+      landmarks: landmark ? (landmark.nearbyLandmark ? [landmark, landmark.nearbyLandmark] : [landmark]) : null,
       floorRoutes: floorRoute ? [floorRoute] : null,
       target: target,
       path: s.mode === 'elevator' ? null : s.path, view: view,
       pitch: floorRoute ? floorRoute.pitch : landmark ? landmark.pitch : guide ? guide.pitch : null,
-      mark: s.mark, top: top, bottom: bottom,
+      mark: guide ? null : s.mark, top: top, bottom: bottom,
       onLandmark: landmark && landmark.nextReference &&
         D[landmark.nextReference].photo === nextPhoto ? advance : null,
       onYaw: function (y) { curYaw = y; if (calText) calText.textContent = '目前視角：' + y + '°（0 = 相機正面，正數向右）'; }

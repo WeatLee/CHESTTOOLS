@@ -22,7 +22,9 @@
         "id": "service",
         "label": "聯合服務中心",
         "yaw": -45,
-        "pitch": -9.5
+        "pitch": -9.5,
+        "beaconLift": 14,
+        "labelLift": 14
       },
       {
         "label": "大門",
@@ -1607,31 +1609,43 @@
     "landmarks": [
       {
         "id": "upToNinthFloor",
-        "label": "啟川大樓電梯往 9 樓",
-        "yaw": 15,
-        "pitch": -12,
-        "size": 0.78,
-        "labelOnly": true,
+        "label": "啟川大樓電梯",
+        "direction": "right",
+        "yaw": 7.18,
+        "pitch": -15.65,
+        "size": 0.66,
+        "ground": true,
+        "labelLift": 30,
+        "beaconLift": 30,
         "floorRoute": {
-          "view": -8,
+          "view": -18,
           "pitch": -14,
           "fixedView": true,
-          "cornerTrim": 0.16,
-          "widthScale": 0.76,
+          "cornerTrim": 0.24,
+          "widthScale": 0.7,
           "points": [
             [
-              0.61,
-              1.41
+              -0.128,
+              1.284
             ],
             [
-              -0.29,
-              3.887
+              -1.274,
+              5.301
             ],
             [
-              1.12,
-              4.4
+              0.743,
+              5.877
             ]
           ]
+        },
+        "nearbyLandmark": {
+          "label": "全家便利商店",
+          "yaw": -42.67,
+          "pitch": -15.85,
+          "size": 0.62,
+          "ground": true,
+          "beaconLift": 64,
+          "labelLift": 64
         },
         "nextReference": "qichuanNinthFloorReference"
       },
@@ -1647,9 +1661,10 @@
         "nextReference": "lobbyReference",
         "nearbyLandmark": {
           "label": "服務台",
-          "yaw": 160.5,
-          "pitch": -12.3,
-          "size": 0.53,
+          "yaw": 163,
+          "pitch": -8,
+          "size": 0.56,
+          "labelLift": 25,
           "labelOnly": true
         }
       }
@@ -1659,6 +1674,7 @@
     "title": "啟川大樓 9 樓電梯口",
     "photo": "p22-qichuan",
     "previousReference": "qichuanElevatorRoomReference",
+    "nextReference": "qichuanStrokeStationReference",
     "landmarks": [
       {
         "id": "bronchoscopy",
@@ -1795,6 +1811,7 @@
     "title": "腦中風護理站",
     "photo": "p21-qichuan",
     "previousReference": "qichuanNinthFloorReference",
+    "nextReference": "qichuanHallReference",
     "landmarks": [
       {
         "id": "bronchoscopy",
@@ -1923,19 +1940,192 @@
       }
     ]
   },
+  "strokeWard9ESReference": {
+    "title": "9ES 腦中風病房",
+    "photo": "p19-qichuan",
+    "source": "使用者以 1000052775、1000052777 標示轉角與走廊盡頭",
+    "previousReference": "qichuanStrokeStationReference",
+    "nextReference": "qichuanHallReference",
+    "landmarks": [
+      {
+        "id": "aElevators",
+        "label": "往 A 棟電梯間",
+        "direction": "right",
+        "yaw": -37.7,
+        "pitch": -4.5,
+        "size": 0.65,
+        "labelOnly": true,
+        "floorRoute": {
+          "view": -39,
+          "pitch": -14,
+          "fixedView": true,
+          "cornerTrim": 0.15,
+          "widthScale": 0.76,
+          "points": [
+            [
+              -0.7844,
+              1.0142
+            ],
+            [
+              -6.388,
+              3.8903
+            ],
+            [
+              -4.88,
+              6.83
+            ]
+          ],
+          "occlusion": [
+            [
+              [
+                -50.598,
+                -6.981
+              ],
+              [
+                -45.13,
+                -6.131
+              ],
+              [
+                -36.535,
+                -9.114
+              ],
+              [
+                -23.714,
+                -12.317
+              ],
+              [
+                -0.836,
+                -11.262
+              ],
+              [
+                2.972,
+                -29.027
+              ],
+              [
+                -15.998,
+                -35.205
+              ],
+              [
+                -35.49,
+                -26.145
+              ],
+              [
+                -45.674,
+                -16.357
+              ],
+              [
+                -50.912,
+                -11.16
+              ]
+            ]
+          ]
+        },
+        "wallArrows": [
+          [
+            [
+              -42.493,
+              0.893
+            ],
+            [
+              -41.342,
+              0.895
+            ],
+            [
+              -39.95,
+              -0.955
+            ],
+            [
+              -41.477,
+              -2.826
+            ],
+            [
+              -42.646,
+              -2.817
+            ],
+            [
+              -41.118,
+              -0.952
+            ]
+          ],
+          [
+            [
+              -39.015,
+              1.112
+            ],
+            [
+              -37.848,
+              1.114
+            ],
+            [
+              -36.41,
+              -0.744
+            ],
+            [
+              -37.927,
+              -2.627
+            ],
+            [
+              -39.113,
+              -2.622
+            ],
+            [
+              -37.592,
+              -0.742
+            ]
+          ],
+          [
+            [
+              -35.499,
+              1.33
+            ],
+            [
+              -34.324,
+              1.331
+            ],
+            [
+              -32.852,
+              -0.528
+            ],
+            [
+              -34.346,
+              -2.417
+            ],
+            [
+              -35.54,
+              -2.415
+            ],
+            [
+              -34.038,
+              -0.528
+            ]
+          ]
+        ],
+        "nextReference": "ninthFloorElevatorReference"
+      },
+      {
+        "id": "ward9EN",
+        "label": "9EN 病房",
+        "view": 27,
+        "yaw": 27,
+        "pitch": -9,
+        "size": 0.56,
+        "labelOnly": true
+      }
+    ]
+  },
   "qichuanHallReference": {
     "title": "9 樓長廊",
     "photo": "p18-qichuan",
     "view": 150,
     "pitch": -8,
     "previousReference": "qichuanStrokeStationReference",
-    "nextReference": "bronchoscopyHallReference",
+    "nextReference": "bronchoscopyLeftApproachReference",
     "landmarks": [
       {
         "id": "bronchoscopy",
         "label": "往支鏡室",
         "direction": "straight",
-        "yaw": 150,
+        "yaw": 145,
         "pitch": -8,
         "size": 0.68,
         "labelOnly": true,
@@ -1950,16 +2140,16 @@
               -0.779423
             ],
             [
-              4.5,
-              -7.794229
+              6.5,
+              -11.25833
             ]
           ]
         },
-        "nextReference": "bronchoscopyHallReference"
+        "nextReference": "bronchoscopyLeftApproachReference"
       },
       {
         "id": "strokeStation",
-        "label": "回腦中風護理站",
+        "label": "往 9ES 護理站",
         "direction": "straight",
         "yaw": -30,
         "pitch": -8,
@@ -1976,8 +2166,8 @@
               0.779423
             ],
             [
-              -4.5,
-              7.794229
+              -6.5,
+              11.25833
             ]
           ]
         },
@@ -4103,6 +4293,7 @@
   "hallReference": {
     "title": "往藥局及 A 棟電梯的長廊",
     "photo": "p08-hall",
+    "defaultLandmark": "aElevator",
     "source": "使用者 2026-12-11 指定 p08 及兩張標記圖",
     "landmarks": [
       {
@@ -5699,7 +5890,7 @@
         "size": 0.61,
         "turnMarker": "right",
         "turnLift": 42,
-        "labelLift": 58,
+        "labelLift": 32,
         "floorRoute": {
           "view": 0,
           "pitch": -13,
@@ -6195,7 +6386,7 @@
         "pitch": -21.88,
         "size": 0.72,
         "labelOnly": true,
-        "labelLift": 220,
+        "labelLift": 120,
         "wallArrows": [
           [
             [
@@ -6630,6 +6821,7 @@
         "label": "往 B／C 棟",
         "direction": "left",
         "yaw": 145.39,
+        "view": 160,
         "pitch": -17.41,
         "size": 0.68,
         "labelOnly": true,
@@ -6784,9 +6976,72 @@
           "label": "呼吸照顧中心",
           "yaw": 164.8,
           "pitch": -15,
-          "size": 0.63
+          "size": 0.63,
+          "labelOnly": true
         },
         "nextReference": "ninthFloorElevatorReference"
+      }
+    ]
+  },
+  "bronchoscopyLeftApproachReference": {
+    "title": "支鏡室外走廊",
+    "photo": "p17",
+    "view": 60,
+    "pitch": -15,
+    "source": "使用者 2026-12-16 附圖 1000052763，與 P17 的灰門、出口牌及消防箱比對",
+    "previousReference": "qichuanHallReference",
+    "nextReference": "bronchoscopyRoomReference",
+    "landmarks": [
+      {
+        "id": "bronchoscopy",
+        "label": "支鏡室",
+        "direction": "left",
+        "yaw": 37.37,
+        "pitch": -39.32,
+        "size": 0.9,
+        "beaconLift": 166,
+        "labelLift": 166,
+        "floorRoute": {
+          "view": 60,
+          "fixedView": true,
+          "pitch": -15,
+          "cornerTrim": 0.12,
+          "widthScale": 0.76,
+          "points": [
+            [
+              0.8352,
+              0.4325
+            ],
+            [
+              1.6287,
+              0.8519
+            ],
+            [
+              1.2598,
+              1.6496
+            ]
+          ]
+        },
+        "nextReference": "bronchoscopyRoomReference"
+      },
+      {
+        "id": "aElevator",
+        "label": "A 棟電梯廳",
+        "direction": "straight",
+        "yaw": 62.01,
+        "pitch": -10.73,
+        "size": 0.5,
+        "beaconLift": 35,
+        "labelLift": 42,
+        "nextReference": "ninthFloorElevatorReference"
+      },
+      {
+        "id": "respiratoryCare",
+        "label": "呼吸照顧中心",
+        "yaw": 68.37,
+        "pitch": -16.51,
+        "size": 0.56,
+        "labelOnly": true
       }
     ]
   },
@@ -6797,7 +7052,315 @@
     "pitch": -4,
     "landmarks": []
   },
+  "clinicWaitingReference": {
+    "title": "胸腔內科候診區",
+    "photo": "p01",
+    "nextReference": "clinicEntranceReference",
+    "landmarks": [
+      {
+        "id": "exit",
+        "label": "往醫院大廳",
+        "direction": "left",
+        "yaw": 117,
+        "pitch": -19,
+        "labelOnly": true,
+        "size": 0.68,
+        "floorRoute": {
+          "view": 132,
+          "pitch": -14,
+          "fixedView": true,
+          "widthScale": 0.69,
+          "cornerTrim": 0.2,
+          "points": [
+            [
+              0.941,
+              -0.85
+            ],
+            [
+              1.779,
+              -2.557
+            ],
+            [
+              3.71,
+              -1.609
+            ]
+          ]
+        },
+        "nextReference": "clinicEntranceReference"
+      }
+    ]
+  },
+  "clinicRoomsReference": {
+    "title": "胸腔內科第 1 至 4 診",
+    "photo": "p01",
+    "nextReference": "clinicWaitingReference",
+    "pitch": -4,
+    "landmarks": [
+      {
+        "label": "第 1 診",
+        "roomNumber": "1",
+        "view": -6,
+        "yaw": -18.55,
+        "pitch": -2,
+        "labelOnly": true,
+        "size": 0.48
+      },
+      {
+        "label": "第 2 診",
+        "roomNumber": "2",
+        "view": -6,
+        "yaw": -16.11,
+        "pitch": -5.5,
+        "labelOnly": true,
+        "size": 0.48
+      },
+      {
+        "label": "第 3 診",
+        "roomNumber": "3",
+        "view": -6,
+        "yaw": -13.2,
+        "pitch": -7.5,
+        "labelOnly": true,
+        "size": 0.48
+      },
+      {
+        "label": "第 4 診",
+        "roomNumber": "4",
+        "view": -6,
+        "yaw": 4.38,
+        "pitch": -10,
+        "labelOnly": true,
+        "size": 0.55
+      }
+    ]
+  },
+  "clinicEntranceReference": {
+    "title": "內科門診區入口",
+    "photo": "p02",
+    "previousReference": "clinicWaitingReference",
+    "nextReference": "clinicLobbyHallReference",
+    "landmarks": [
+      {
+        "id": "toLobby",
+        "label": "往醫院大廳",
+        "direction": "left",
+        "yaw": -19.68,
+        "pitch": -15.53,
+        "labelOnly": true,
+        "size": 0.68,
+        "floorRoute": {
+          "view": 0,
+          "pitch": -14,
+          "fixedView": true,
+          "widthScale": 0.76,
+          "cornerTrim": 0.14,
+          "points": [
+            [
+              -0.106,
+              1.151
+            ],
+            [
+              -0.477,
+              4.848
+            ],
+            [
+              -1.878,
+              4.808
+            ]
+          ]
+        },
+        "nextReference": "clinicLobbyHallReference"
+      },
+      {
+        "id": "toClinic",
+        "label": "往胸腔內科診間",
+        "direction": "right",
+        "yaw": -168.11,
+        "pitch": -18.94,
+        "labelOnly": true,
+        "size": 0.68,
+        "floorRoute": {
+          "view": 180,
+          "pitch": -14,
+          "fixedView": true,
+          "widthScale": 0.76,
+          "cornerTrim": 0.14,
+          "points": [
+            [
+              0.052,
+              -1.803
+            ],
+            [
+              0.2,
+              -4.139
+            ],
+            [
+              -1.012,
+              -4.298
+            ]
+          ]
+        },
+        "nextReference": "clinicRoomsReference"
+      }
+    ]
+  },
+  "clinicLobbyHallReference": {
+    "title": "聯合服務中心旁走廊",
+    "photo": "p03",
+    "previousReference": "clinicEntranceReference",
+    "nextReference": "lobbyReference",
+    "landmarks": [
+      {
+        "id": "toLobby",
+        "label": "前方左轉",
+        "direction": "left",
+        "yaw": -40.03,
+        "pitch": -5.66,
+        "labelOnly": true,
+        "size": 0.62,
+        "floorRoute": {
+          "view": -37,
+          "pitch": -14,
+          "fixedView": true,
+          "widthScale": 0.76,
+          "cornerTrim": 0.14,
+          "points": [
+            [
+              -0.757,
+              1.041
+            ],
+            [
+              -7.636,
+              10.478
+            ],
+            [
+              -8.795,
+              9.634
+            ]
+          ]
+        },
+        "nextReference": "lobbyReference",
+        "nearbyLandmark": {
+          "label": "聯合服務中心",
+          "yaw": -61.23,
+          "pitch": -21.92,
+          "size": 0.74,
+          "ground": true,
+          "beaconLift": 98,
+          "labelLift": 98
+        },
+        "wallArrows": [
+          [
+            [
+              -46.314,
+              -1.809
+            ],
+            [
+              -44.943,
+              -0.096
+            ],
+            [
+              -43.778,
+              -0.096
+            ],
+            [
+              -45.148,
+              -1.815
+            ],
+            [
+              -43.88,
+              -3.567
+            ],
+            [
+              -45.062,
+              -3.558
+            ]
+          ],
+          [
+            [
+              -43.387,
+              -1.822
+            ],
+            [
+              -42.02,
+              -0.096
+            ],
+            [
+              -40.843,
+              -0.096
+            ],
+            [
+              -42.206,
+              -1.826
+            ],
+            [
+              -40.902,
+              -3.585
+            ],
+            [
+              -42.096,
+              -3.579
+            ]
+          ],
+          [
+            [
+              -40.427,
+              -1.83
+            ],
+            [
+              -39.072,
+              -0.096
+            ],
+            [
+              -37.888,
+              -0.096
+            ],
+            [
+              -39.236,
+              -1.832
+            ],
+            [
+              -37.902,
+              -3.593
+            ],
+            [
+              -39.103,
+              -3.591
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "hospitalLobby",
+        "label": "醫院大廳",
+        "view": 21,
+        "yaw": 29.5,
+        "pitch": -10,
+        "size": 0.64,
+        "ground": true,
+        "nextReference": "lobbyReference"
+      }
+    ]
+  },
   "firstRouteExtraSteps": {
+    "F1_chest>F1_lobby": [
+      {
+        "guide": [
+          "clinicEntranceReference",
+          "toLobby"
+        ],
+        "dir": "left",
+        "say": "沿走廊直走，到前方牆邊左轉。"
+      },
+      {
+        "guide": [
+          "clinicLobbyHallReference",
+          "toLobby"
+        ],
+        "dir": "left",
+        "say": "沿聯合服務中心旁直走，到前方左轉。"
+      }
+    ],
     "A1_sign>A1_elev": [
       {
         "guide": [
@@ -6818,8 +7381,20 @@
     ]
   },
   "stepGuides": {
+    "F1_chest>F1_lobby": [
+      "clinicWaitingReference",
+      "exit"
+    ],
+    "F1_lobby>F1_chest": [
+      "clinicEntranceReference",
+      "toClinic"
+    ],
     "A9_outR>A9_bronch": [
       "bronchoscopyHallReference",
+      "bronchoscopy"
+    ],
+    "A9_outL>A9_bronch": [
+      "bronchoscopyLeftApproachReference",
       "bronchoscopy"
     ],
     "A9_outR>A9_elev": [
@@ -6964,14 +7539,14 @@
     },
     {
       "id": "A9_outL",
-      "name": "支鏡室外（對面是呼吸照護中心）",
+      "name": "支鏡室外（對面是呼吸照顧中心）",
       "building": "A棟",
       "floor": 9,
       "kind": "junction",
-      "photo": "p15",
+      "photo": "p17",
       "photoVerified": true,
       "verified": true,
-      "source": "使用者口述 2026-12-10（15 是支鏡室外，對面為呼吸照護中心，應為倒數第二張）"
+      "source": "使用者 2026-12-16 指定此視角左轉進支鏡室，右側為呼吸照顧中心"
     },
     {
       "id": "F1_elev",
@@ -7108,12 +7683,12 @@
       "from": "F1_chest",
       "to": "F1_lobby",
       "mode": "walk",
-      "dir": "straight",
+      "dir": "left",
       "cost": 10,
-      "photo": "p02",
-      "yaw": 0,
-      "say": "從診間出來，往前走到醫院大廳。",
-      "sayBack": "從醫院大廳，走回診間。",
+      "photo": "p01",
+      "yaw": 140,
+      "say": "走出診間，沿候診區往前，再從左側出口離開。",
+      "sayBack": "進內科門診區後右轉，往胸腔內科診間。",
       "verified": true,
       "source": "使用者口述 2026-12-10"
     },
@@ -7253,12 +7828,12 @@
       "yaw": 150,
       "path": [
         [
-          9,
+          13,
           0
         ]
       ],
-      "say": "沿著長廊往前走，走到支鏡室外面。對面是呼吸照護中心。",
-      "sayBack": "從支鏡室外，沿長廊走回腦中風護理站方向。",
+      "say": "沿長廊直走，到支鏡室外。",
+      "sayBack": "從支鏡室外，沿長廊走回 9ES 護理站方向。",
       "verified": true,
       "source": "使用者口述 2026-12-10"
     },
@@ -7266,21 +7841,10 @@
       "from": "A9_outL",
       "to": "A9_bronch",
       "mode": "walk",
-      "dir": "straight",
+      "dir": "left",
       "cost": 15,
-      "yaw": 0,
-      "path": [
-        [
-          2.4,
-          0
-        ]
-      ],
-      "mark": [
-        0,
-        -18,
-        "支鏡室"
-      ],
-      "say": "支鏡室就在您的左手邊。",
+      "yaw": 60,
+      "say": "往前走到灰色門前，左轉進入支鏡室。",
       "sayBack": "從支鏡室，走到門外。",
       "verified": true,
       "source": "使用者口述 2026-12-10"

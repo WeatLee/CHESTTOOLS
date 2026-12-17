@@ -1,9 +1,9 @@
 // 離線快取。改任何檔案後請把 CACHE 版本號加一。
 const CACHE_PREFIX = 'chesttools-kmuh-navigation-';
-const CACHE = CACHE_PREFIX + 'v95';
-const FILES = ['./', 'index.html', 'style.css?v=95', 'app.js?v=95', 'router.js', 'pano.js?v=95', 'data/map.js?v=95', 'manifest.webmanifest', 'icon.svg'];
+const CACHE = CACHE_PREFIX + 'v112';
+const FILES = ['./', 'index.html', 'style.css?v=112', 'app.js?v=112', 'router.js', 'pano.js?v=112', 'data/map.js?v=112', 'manifest.webmanifest', 'icon.svg'];
 // 安裝只下載介面與縮圖，全景依路線或手動下載。
-const PHOTOS = ["p01","p02","p06-lobby","p05-qichuan","p22-qichuan","p21-qichuan","p18-qichuan","p07-corridor","p08-hall","p09-junction","p10-junction","p13-elevators","p14-junction","p15","p16","p05"];
+const PHOTOS = ["p01","p02","p06-lobby","p05-qichuan","p22-qichuan","p21-qichuan","p19-qichuan","p18-qichuan","p07-corridor","p08-hall","p09-junction","p10-junction","p13-elevators","p14-junction","p15","p17","p16","p03","p05"];
 
 ['p01', 'p06-lobby'].forEach(id => FILES.push('photos/thumb/' + id + '.jpg'));
 self.addEventListener('install', e => {
