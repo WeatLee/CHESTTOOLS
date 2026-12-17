@@ -7378,6 +7378,7 @@
         "pitch": -10,
         "size": 0.64,
         "ground": true,
+        "showInNavigation": true,
         "nextReference": "lobbyReference"
       }
     ]

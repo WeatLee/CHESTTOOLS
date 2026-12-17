@@ -863,8 +863,9 @@
     if (!guide) return null;
     var reference = D[guide[0]];
     var landmark = reference.landmarks.find(function (place) { return place.id === guide[1]; });
-    var context = (reference.contextLandmarks || []).concat(reference.showOtherDirectionsInNavigation ?
-      reference.landmarks.filter(function (place) { return place !== landmark; }) : []);
+    var context = (reference.contextLandmarks || []).concat(reference.landmarks.filter(function (place) {
+      return place !== landmark && (reference.showOtherDirectionsInNavigation || place.showInNavigation);
+    }));
     context = context.map(function (place) {
       return Object.assign({}, place, { nextReference: null });
     });
