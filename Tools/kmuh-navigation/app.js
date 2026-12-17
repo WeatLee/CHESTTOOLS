@@ -767,7 +767,7 @@
     var focus = point || defaultLandmark || ref.landmarks[0];
     var landmarks = (point ? [point] : ref.landmarks).flatMap(function (place) {
       return place.nearbyLandmark ? [place, place.nearbyLandmark] : [place];
-    });
+    }).concat(ref.contextLandmarks || []);
     var routes = landmarks.map(function (place) { return place.floorRoute; }).filter(Boolean);
     if (!point) {
       // A shared straight section is already drawn by the route that branches first.
@@ -838,11 +838,22 @@
   }
 
   function routeSteps(route, destination) {
-    return route.steps.flatMap(function (step) {
+    return route.steps.flatMap(function (step, index) {
+      var prev = route.steps[index - 1], next = route.steps[index + 1];
+      if (prev && prev.from === 'F1_chest' && step.from === 'F1_lobby' && step.to === 'F1_corr') return [];
       if (destination !== 'A9_bronch' && !(step.from === 'F1_chest' && step.to === 'F1_lobby')) return [step];
       var extra = D.firstRouteExtraSteps[step.from + '>' + step.to] || [];
       return [step].concat(extra.map(function (details) {
-        return Object.assign({}, step, details);
+        var expanded = Object.assign({}, step, details);
+        if (details.guide[0] === 'clinicLobbyHallReference' && next) {
+          if (next.to === 'F1_corr') expanded.nextReference = 'corridorReference';
+          if (next.to === 'F1_elev') {
+            expanded.guide = ['clinicLobbyHallReference', 'hospitalLobby'];
+            expanded.dir = 'right';
+            expanded.say = '往柱子右側的醫院大廳走。';
+          }
+        }
+        return expanded;
       }));
     });
   }
@@ -851,12 +862,20 @@
     var guide = step.guide || D.stepGuides[step.from + '>' + step.to];
     if (!guide) return null;
     var reference = D[guide[0]];
+    var landmark = reference.landmarks.find(function (place) { return place.id === guide[1]; });
+    var context = (reference.contextLandmarks || []).concat(reference.showOtherDirectionsInNavigation ?
+      reference.landmarks.filter(function (place) { return place !== landmark; }) : []);
+    context = context.map(function (place) {
+      return Object.assign({}, place, { nextReference: null });
+    });
+    if (landmark && step.nextReference) landmark = Object.assign({}, landmark, { nextReference: step.nextReference });
     return {
       photo: reference.photo,
       title: reference.title,
       view: reference.view,
       pitch: reference.pitch,
-      landmark: reference.landmarks.find(function (place) { return place.id === guide[1]; })
+      contextLandmarks: context,
+      landmark: landmark
     };
   }
 
@@ -969,6 +988,17 @@
     var guide = stepGuide(s);
     var landmark = guide && guide.landmark;
     var floorRoute = landmark && landmark.floorRoute;
+    var contextRoutes = guide ? guide.contextLandmarks.map(function (place) {
+      var route = place.floorRoute;
+      if (route && route.overviewStart) {
+        var start = route.overviewStart;
+        return Object.assign({}, route, {
+          points: [start].concat(route.points.slice(1)),
+          startOffset: Math.hypot(start[0] - route.points[0][0], start[1] - route.points[0][1])
+        });
+      }
+      return route;
+    }).filter(Boolean) : [];
     var target = guide || s.mode === 'elevator' ? null : stepYaw(s);
     if (target != null && !s.path && !s.mark) {
       var radians = target * Math.PI / 180;
@@ -991,8 +1021,8 @@
         prepareRoute();
       },
       caption: '您現在的位置：' + (guide ? guide.title : nodes[s.from].name),
-      landmarks: landmark ? (landmark.nearbyLandmark ? [landmark, landmark.nearbyLandmark] : [landmark]) : null,
-      floorRoutes: floorRoute ? [floorRoute] : null,
+      landmarks: guide ? (landmark ? [landmark, landmark.nearbyLandmark].filter(Boolean) : []).concat(guide.contextLandmarks) : null,
+      floorRoutes: floorRoute ? [floorRoute].concat(contextRoutes) : contextRoutes,
       target: target,
       path: s.mode === 'elevator' ? null : s.path, view: view,
       pitch: floorRoute ? floorRoute.pitch : landmark ? landmark.pitch : guide ? guide.pitch : null,

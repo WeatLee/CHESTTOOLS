@@ -2178,6 +2178,7 @@
   "corridorReference": {
     "title": "往 A 棟電梯／藥局的川堂",
     "photo": "p07-corridor",
+    "showOtherDirectionsInNavigation": true,
     "source": "使用者 2026-12-11 指定 p07、前後視角與三個方向",
     "landmarks": [
       {
@@ -7056,6 +7057,44 @@
     "title": "胸腔內科候診區",
     "photo": "p01",
     "nextReference": "clinicEntranceReference",
+    "contextLandmarks": [
+      {
+        "label": "第 1 診",
+        "roomNumber": "1",
+        "view": -6,
+        "yaw": -18.55,
+        "pitch": -2,
+        "labelOnly": true,
+        "size": 0.48
+      },
+      {
+        "label": "第 2 診",
+        "roomNumber": "2",
+        "view": -6,
+        "yaw": -16.11,
+        "pitch": -5.5,
+        "labelOnly": true,
+        "size": 0.48
+      },
+      {
+        "label": "第 3 診",
+        "roomNumber": "3",
+        "view": -6,
+        "yaw": -13.2,
+        "pitch": -7.5,
+        "labelOnly": true,
+        "size": 0.48
+      },
+      {
+        "label": "第 4 診",
+        "roomNumber": "4",
+        "view": -6,
+        "yaw": 4.38,
+        "pitch": -10,
+        "labelOnly": true,
+        "size": 0.55
+      }
+    ],
     "landmarks": [
       {
         "id": "exit",
@@ -7137,6 +7176,7 @@
   "clinicEntranceReference": {
     "title": "內科門診區入口",
     "photo": "p02",
+    "showOtherDirectionsInNavigation": true,
     "previousReference": "clinicWaitingReference",
     "nextReference": "clinicLobbyHallReference",
     "landmarks": [
