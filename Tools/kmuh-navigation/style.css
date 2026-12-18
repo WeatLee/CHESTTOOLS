@@ -180,7 +180,7 @@ body.staged { overflow: hidden; background: #112629; }
 
 /* Lobby beacons: keep the name and projected anchor still while the icon moves. */
 .ar-landmark .name-bg { fill: rgba(15, 33, 15, .95); stroke: #aaff38; stroke-width: 2; }
-.ar-landmark-link { pointer-events: bounding-box; cursor: pointer; }
+.ar-landmark-link { pointer-events: visiblePainted; cursor: pointer; }
 .ar-landmark-link:hover .name-bg, .ar-landmark-link:focus-visible .name-bg {
   fill: #284626;
   stroke-width: 4;

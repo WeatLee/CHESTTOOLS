@@ -1,7 +1,7 @@
 // 離線快取。改任何檔案後請把 CACHE 版本號加一。
 const CACHE_PREFIX = 'chesttools-kmuh-navigation-';
-const CACHE = CACHE_PREFIX + 'v114';
-const FILES = ['./', 'index.html', 'style.css?v=114', 'app.js?v=114', 'router.js', 'pano.js?v=114', 'data/map.js?v=114', 'manifest.webmanifest', 'icon.svg'];
+const CACHE = CACHE_PREFIX + 'v115';
+const FILES = ['./', 'index.html', 'style.css?v=115', 'app.js?v=115', 'router.js', 'pano.js?v=115', 'data/map.js?v=115', 'manifest.webmanifest', 'icon.svg'];
 // 安裝只下載介面與縮圖，全景依路線或手動下載。
 const PHOTOS = ["p01","p02","p06-lobby","p05-qichuan","p22-qichuan","p21-qichuan","p19-qichuan","p18-qichuan","p07-corridor","p08-hall","p09-junction","p10-junction","p13-elevators","p14-junction","p15","p17","p16","p03","p05"];
 

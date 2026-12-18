@@ -294,18 +294,21 @@
         var canOpen = place.nextReference && o.onLandmark;
         var label = landmarkLabel(place) + (canOpen ? ' ›' : '');
         var width = place.roomNumber ? 44 : label.length * 24 + 32;
+        function openNext() { o.onLandmark(place); }
+        function bindTap(element) {
+          var start;
+          element.addEventListener('pointerdown', function (e) { start = [e.clientX, e.clientY]; });
+          element.addEventListener('click', function (e) {
+            if (e.detail && start && Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 8) return;
+            openNext();
+          });
+        }
         if (canOpen) {
           pin.classList.add('ar-landmark-link');
           pin.setAttribute('role', 'button');
           pin.setAttribute('tabindex', '0');
           pin.setAttribute('aria-label', place.label + '，切換全景');
-          function openNext() { o.onLandmark(place); }
-          var start;
-          pin.addEventListener('pointerdown', function (e) { start = [e.clientX, e.clientY]; });
-          pin.addEventListener('click', function (e) {
-            if (e.detail && start && Math.hypot(e.clientX - start[0], e.clientY - start[1]) > 8) return;
-            openNext();
-          });
+          bindTap(pin);
           pin.addEventListener('keydown', function (event) {
             if (event.key === 'Enter' || event.key === ' ') {
               event.preventDefault();
@@ -377,7 +380,11 @@
           var hit = document.createElementNS(NS, 'rect');
           hit.setAttribute('fill', 'transparent');
           hit.setAttribute('width', width);
-          pin.prepend(hit);
+          // 擴大的觸控區放在所有可見標籤下方，避免攔截相鄰地標。
+          hit.setAttribute('pointer-events', 'all');
+          hit.style.cursor = 'pointer';
+          bindTap(hit);
+          svg.insertBefore(hit, svg.firstChild);
         }
         pin.prepend(title);
         svg.appendChild(pin);
@@ -430,6 +437,7 @@
               (liftToFit ? p.y >= 0 && p.y <= hh && zb - zt >= 50 * size :
                 p.y + labelY * size >= zt && p.y + 12 * size <= zb);
             item.pin.style.display = visible ? '' : 'none';
+            if (item.hit) item.hit.style.display = visible ? '' : 'none';
             if (visible) {
               item.pin.setAttribute('transform', 'translate(' + fmt(p) + ') scale(' + size + ')');
               // Move only the label to fit, leaving beacons and wall arrows anchored.
@@ -440,6 +448,7 @@
                 labelY = (labelTop - p.y) / size;
               }
               if (item.hit) {
+                item.hit.setAttribute('transform', item.pin.getAttribute('transform'));
                 var hitHeight = Math.max(42, 48 / size);
                 item.hit.setAttribute('height', hitHeight);
                 item.hit.setAttribute('x', labelOffset - item.halfWidth);
@@ -605,7 +614,7 @@
   function show(screen, patch) {
     disconnectStage();
     Object.assign(state, patch || {}, { screen: screen });
-    if (screen === 'start') state.previousReference = null;
+    if (screen !== 'lobby') { state.previousReference = null; state.resumeGuide = false; }
     document.body.classList.toggle('staged', screen === 'steps' || screen === 'arrive' || screen === 'lobby');
     render();
     window.scrollTo(0, 0);
@@ -691,33 +700,41 @@
     return place.label;
   }
 
+  function focusIndex(reference, id) {
+    return id ? D[reference].landmarks.findIndex(function (p) { return p.id === id; }) : -1;
+  }
+
   function renderLobby() {
     var reference = state.reference || 'lobbyReference';
     var ref = D[reference];
     var routeIndex = D.firstRoutePanoramas.indexOf(reference);
-    var previousScene = ref.previousReference || (routeIndex > 0 && D.firstRoutePanoramas[routeIndex - 1]);
+    var previousScene = state.previousReference ? state.previousReference.reference : ref.previousReference || (routeIndex > 0 && D.firstRoutePanoramas[routeIndex - 1]);
     var nextScene = ref.nextReference || (routeIndex >= 0 && D.firstRoutePanoramas[routeIndex + 1]);
+    var index = state.lobbyIndex == null ? -1 : state.lobbyIndex;
+    var point = ref.landmarks[index];
+    if (point && point.nextReference) nextScene = point.nextReference;
+    if (previousScene === nextScene) nextScene = null;
     var top = h('div', 'top scene-title');
     top.appendChild(h('h1', 'say', ref.title));
-    top.appendChild(btn('返回', 'plain', function () {
+    top.appendChild(btn(state.resumeGuide ? '回導航' : '返回', 'plain', function () {
       var previous = state.previousReference;
-      if (previous) {
+      if (state.resumeGuide) {
+        show('steps');
+      } else if (previous) {
         show('lobby', previous);
       } else {
         show('start');
       }
     }));
-    var index = state.lobbyIndex || 0;
-    function openReference(nextReference) {
+    function openReference(nextReference, focusId) {
       var previous = state.previousReference;
-      if (previous && previous.reference === nextReference) {
+      if (!focusId && previous && previous.reference === nextReference) {
         show('lobby', previous);
       } else {
         show('lobby', {
           reference: nextReference,
-          lobbyIndex: -1,
-          previousReference: nextReference === previousScene ? null :
-            { reference: reference, lobbyIndex: index, previousReference: previous }
+          lobbyIndex: focusIndex(nextReference, focusId),
+          previousReference: { reference: reference, lobbyIndex: index, previousReference: previous }
         });
       }
     }
@@ -728,8 +745,8 @@
       nav.appendChild(btn('上一張', nextScene ? 'plain' : 'plain full', function () { openReference(previousScene); }));
     }
     if (nextScene) {
-      nav.appendChild(btn(ref.nextLabel || '下一張', previousScene ? 'primary' : 'primary full',
-        function () { openReference(nextScene); }));
+      nav.appendChild(btn((nextScene === ref.nextReference && ref.nextLabel) || '下一張', previousScene ? 'primary' : 'primary full',
+        function () { openReference(nextScene, point && point.focusId); }));
     }
     if (nav.children.length) bottom.appendChild(nav);
     if (!ref.landmarks.length) {
@@ -755,20 +772,19 @@
     });
     if (ref.landmarks.length > 1) bottom.insertBefore(select, bottom.firstChild);
     if (ref.from) {
-      nav.firstChild.className = 'btn plain';
+      if (nav.firstChild) nav.firstChild.className = 'btn plain';
       nav.appendChild(btn('從大廳開始導航', 'primary full', function () {
         show('dest', { from: ref.from });
       }));
     }
-    var point = ref.landmarks[index];
     var defaultLandmark = ref.defaultLandmark && ref.landmarks.find(function (place) {
       return place.id === ref.defaultLandmark;
     });
     var focus = point || defaultLandmark || ref.landmarks[0];
-    var landmarks = (point ? [point] : ref.landmarks).flatMap(function (place) {
+    var landmarks = ref.landmarks.flatMap(function (place) {
       return place.nearbyLandmark ? [place, place.nearbyLandmark] : [place];
     }).concat(ref.contextLandmarks || []);
-    var routes = landmarks.map(function (place) { return place.floorRoute; }).filter(Boolean);
+    var routes = (point ? [point] : landmarks).map(function (place) { return place.floorRoute; }).filter(Boolean);
     if (!point) {
       // A shared straight section is already drawn by the route that branches first.
       routes = routes.map(function (route) {
@@ -786,7 +802,7 @@
     stage({ photo: ref.photo, caption: ref.title, landmarks: landmarks,
       target: null, floorRoutes: routes, view: view,
       pitch: initialRoute ? initialRoute.pitch : (ref.pitch == null ? focus.pitch : ref.pitch), top: top, bottom: bottom,
-      onLandmark: function (place) { openReference(place.nextReference); }
+      onLandmark: function (place) { openReference(place.nextReference, place.focusId); }
     });
   }
 
@@ -841,17 +857,21 @@
     return route.steps.flatMap(function (step, index) {
       var prev = route.steps[index - 1], next = route.steps[index + 1];
       if (prev && prev.from === 'F1_chest' && step.from === 'F1_lobby' && step.to === 'F1_corr') return [];
+      if (prev && prev.from === 'F1_chest' && step.to === 'F1_service') return [];
       if (destination !== 'A9_bronch' && !(step.from === 'F1_chest' && step.to === 'F1_lobby')) return [step];
       var extra = D.firstRouteExtraSteps[step.from + '>' + step.to] || [];
       return [step].concat(extra.map(function (details) {
         var expanded = Object.assign({}, step, details);
-        if (details.guide[0] === 'clinicLobbyHallReference' && next) {
-          if (next.to === 'F1_corr') expanded.nextReference = 'corridorReference';
-          if (next.to === 'F1_elev') {
-            expanded.guide = ['clinicLobbyHallReference', 'hospitalLobby'];
-            expanded.dir = 'right';
-            expanded.say = '往柱子右側的醫院大廳走。';
-          }
+        if (details.guide[0] === 'clinicLobbyHallReference' && (!next || next.to !== 'F1_corr')) {
+          expanded.guide = ['clinicLobbyHallReference', 'hospitalLobby'];
+          expanded.dir = 'right';
+          expanded.say = '往柱子右側的醫院大廳走。';
+        }
+        if (details.guide[0] === 'clinicLobbyHallReference' && destination === 'F1_service') {
+          expanded.guide = ['clinicLobbyHallReference', 'toLobby'];
+          expanded.dir = 'left';
+          expanded.say = '聯合服務中心就在左手邊。';
+          expanded.landmarkOnly = true;
         }
         return expanded;
       }));
@@ -860,16 +880,21 @@
 
   function stepGuide(step) {
     var guide = step.guide || D.stepGuides[step.from + '>' + step.to];
+    // 尚無專屬路線的步驟也沿用同一張已標記的大廳全景。
+    if (!guide && step.from === D.lobbyReference.from) guide = ['lobbyReference', null];
     if (!guide) return null;
     var reference = D[guide[0]];
     var landmark = reference.landmarks.find(function (place) { return place.id === guide[1]; });
+    if (step.landmarkOnly) landmark = landmark.nearbyLandmark;
+    // 轉身仍能點其他地標，僅反向路段保留地線，避免岔路同時指向兩個目的地。
     var context = (reference.contextLandmarks || []).concat(reference.landmarks.filter(function (place) {
-      return place !== landmark && (reference.showOtherDirectionsInNavigation || place.showInNavigation);
+      return place !== landmark;
+    }).flatMap(function (place) {
+      var reverse = landmark && Math.cos((place.yaw - landmark.yaw) * Math.PI / 180) < 0;
+      var pin = reverse || reference.showOtherDirectionsInNavigation ? place :
+        Object.assign({}, place, { floorRoute: null });
+      return place.nearbyLandmark && place.nearbyLandmark !== landmark ? [pin, place.nearbyLandmark] : [pin];
     }));
-    context = context.map(function (place) {
-      return Object.assign({}, place, { nextReference: null });
-    });
-    if (landmark && step.nextReference) landmark = Object.assign({}, landmark, { nextReference: step.nextReference });
     return {
       photo: reference.photo,
       title: reference.title,
@@ -1028,8 +1053,13 @@
       path: s.mode === 'elevator' ? null : s.path, view: view,
       pitch: floorRoute ? floorRoute.pitch : landmark ? landmark.pitch : guide ? guide.pitch : null,
       mark: guide ? null : s.mark, top: top, bottom: bottom,
-      onLandmark: landmark && landmark.nextReference &&
-        D[landmark.nextReference].photo === nextPhoto ? advance : null,
+      onLandmark: function (place) {
+        var ref = place.nextReference;
+        if (place === landmark && D[ref].photo === nextPhoto) return advance();
+        // 分支只開啟全景，不改動原本的路線與步數。
+        show('lobby', { reference: ref, lobbyIndex: focusIndex(ref, place.focusId),
+          previousReference: null, resumeGuide: true });
+      },
       onYaw: function (y) { curYaw = y; if (calText) calText.textContent = '目前視角：' + y + '°（0 = 相機正面，正數向右）'; }
     });
 

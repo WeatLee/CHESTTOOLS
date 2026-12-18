@@ -13,7 +13,7 @@
     "bronchoscopyRoomReference"
   ],
   "lobbyReference": {
-    "title": "啟川大樓大廳",
+    "title": "醫院大廳",
     "photo": "p06-lobby",
     "from": "F1_lobby",
     "source": "使用者 2026-12-11 指定 p06 與五張照片",
@@ -21,6 +21,7 @@
       {
         "id": "service",
         "label": "聯合服務中心",
+        "nextReference": "clinicLobbyHallReference",
         "yaw": -45,
         "pitch": -9.5,
         "beaconLift": 14,
@@ -34,6 +35,8 @@
       },
       {
         "label": "內科門診區",
+        "nextReference": "clinicLobbyHallReference",
+        "focusId": "toClinic",
         "direction": "left",
         "yaw": -71.4,
         "pitch": -10.3,
@@ -988,6 +991,7 @@
       },
       {
         "label": "服務台",
+        "labelOnly": true,
         "yaw": 79,
         "pitch": -17,
         "ground": true
@@ -1914,6 +1918,15 @@
         "nextReference": "qichuanHallReference"
       },
       {
+        "id": "ward9ES",
+        "label": "9ES 腦中風病房",
+        "yaw": 143,
+        "pitch": -9,
+        "size": 0.6,
+        "labelOnly": true,
+        "nextReference": "strokeWard9ESReference"
+      },
+      {
         "id": "elevators",
         "label": "回啟川大樓電梯",
         "yaw": 21.74,
@@ -2103,6 +2116,15 @@
         "nextReference": "ninthFloorElevatorReference"
       },
       {
+        "id": "hall",
+        "label": "往支鏡室長廊",
+        "yaw": -150,
+        "pitch": -8,
+        "size": 0.62,
+        "labelOnly": true,
+        "nextReference": "qichuanHallReference"
+      },
+      {
         "id": "ward9EN",
         "label": "9EN 病房",
         "view": 27,
@@ -2171,7 +2193,8 @@
             ]
           ]
         },
-        "nextReference": "qichuanStrokeStationReference"
+        "nextReference": "qichuanStrokeStationReference",
+        "focusId": "ward9ES"
       }
     ]
   },
@@ -2443,6 +2466,8 @@
       },
       {
         "label": "往內科門診區",
+        "nextReference": "clinicLobbyHallReference",
+        "focusId": "toClinic",
         "direction": "right",
         "yaw": -154.3,
         "pitch": -3.1,
@@ -3328,7 +3353,8 @@
         }
       },
       {
-        "label": "回啟川大樓大廳",
+        "id": "lobby",
+        "label": "回醫院大廳",
         "direction": "left",
         "yaw": -178.1,
         "pitch": -8.5,
@@ -4298,7 +4324,8 @@
     "source": "使用者 2026-12-11 指定 p08 及兩張標記圖",
     "landmarks": [
       {
-        "label": "回啟川大樓大廳",
+        "id": "lobby",
+        "label": "回醫院大廳",
         "direction": "left",
         "yaw": 171.4,
         "pitch": -9.3,
@@ -5120,7 +5147,8 @@
             ]
           ]
         },
-        "nextReference": "corridorReference"
+        "nextReference": "corridorReference",
+        "focusId": "lobby"
       },
       {
         "id": "pharmacy",
@@ -5451,7 +5479,9 @@
               ]
             ]
           ]
-        }
+        },
+        "nextReference": "junctionReference",
+        "focusId": "pharmacy"
       },
       {
         "id": "aElevator",
@@ -5462,6 +5492,7 @@
         "ground": true,
         "size": 0.59,
         "turnMarker": "right",
+        "labelLift": 34,
         "turnOcclusion": [
           [
             4.76,
@@ -5913,6 +5944,7 @@
         "nextReference": "elevatorApproachReference"
       },
       {
+        "id": "pharmacy",
         "label": "藥局",
         "yaw": 84.73,
         "pitch": -16.73,
@@ -5922,7 +5954,8 @@
         "labelLift": 150
       },
       {
-        "label": "回大廳",
+        "id": "lobby",
+        "label": "回醫院大廳",
         "direction": "left",
         "yaw": 169.51,
         "pitch": -6.46,
@@ -6370,7 +6403,8 @@
             ]
           ]
         },
-        "nextReference": "hallReference"
+        "nextReference": "hallReference",
+        "focusId": "lobby"
       }
     ]
   },
@@ -6489,7 +6523,8 @@
         "nextReference": "aElevatorRoomReference"
       },
       {
-        "label": "回大廳",
+        "id": "lobby",
+        "label": "回醫院大廳",
         "direction": "left",
         "yaw": -163.08,
         "pitch": -2.95,
@@ -6688,7 +6723,8 @@
             ]
           ]
         },
-        "nextReference": "junctionReference"
+        "nextReference": "junctionReference",
+        "focusId": "lobby"
       }
     ]
   },
@@ -7026,6 +7062,16 @@
         "nextReference": "bronchoscopyRoomReference"
       },
       {
+        "id": "backHall",
+        "label": "往 9ES 護理站",
+        "yaw": -120,
+        "pitch": -8,
+        "size": 0.62,
+        "labelOnly": true,
+        "nextReference": "qichuanHallReference",
+        "focusId": "strokeStation"
+      },
+      {
         "id": "aElevator",
         "label": "A 棟電梯廳",
         "direction": "straight",
@@ -7171,6 +7217,39 @@
         "labelOnly": true,
         "size": 0.55
       }
+    ],
+    "contextLandmarks": [
+      {
+        "id": "exit",
+        "label": "往醫院大廳",
+        "direction": "left",
+        "yaw": 117,
+        "pitch": -19,
+        "labelOnly": true,
+        "size": 0.68,
+        "floorRoute": {
+          "view": 132,
+          "pitch": -14,
+          "fixedView": true,
+          "widthScale": 0.69,
+          "cornerTrim": 0.2,
+          "points": [
+            [
+              0.941,
+              -0.85
+            ],
+            [
+              1.779,
+              -2.557
+            ],
+            [
+              3.71,
+              -1.609
+            ]
+          ]
+        },
+        "nextReference": "clinicEntranceReference"
+      }
     ]
   },
   "clinicEntranceReference": {
@@ -7248,7 +7327,7 @@
     "title": "聯合服務中心旁走廊",
     "photo": "p03",
     "previousReference": "clinicEntranceReference",
-    "nextReference": "lobbyReference",
+    "nextReference": "corridorReference",
     "landmarks": [
       {
         "id": "toLobby",
@@ -7279,7 +7358,7 @@
             ]
           ]
         },
-        "nextReference": "lobbyReference",
+        "nextReference": "corridorReference",
         "nearbyLandmark": {
           "label": "聯合服務中心",
           "yaw": -61.23,
@@ -7378,8 +7457,17 @@
         "pitch": -10,
         "size": 0.64,
         "ground": true,
-        "showInNavigation": true,
         "nextReference": "lobbyReference"
+      },
+      {
+        "id": "toClinic",
+        "label": "往胸腔內科診間",
+        "yaw": 141,
+        "pitch": -9,
+        "labelOnly": true,
+        "size": 0.64,
+        "nextReference": "clinicEntranceReference",
+        "focusId": "toClinic"
       }
     ]
   },
