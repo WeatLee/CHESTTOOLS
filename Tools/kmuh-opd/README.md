@@ -58,3 +58,12 @@ node --test core.test.cjs
 ## 高醫網路掛號入口
 
 頁面標題旁提供單一「高醫網路掛號」連結；各門診時段不重複放置掛號按鈕，另開 https://www.kmuh.org.tw/Web/WebRegistration/Registration/chooseDept?lang=tw ，使用者須於官方頁選日期與醫師。未確認可靠的醫師／日期深層連結，因此不猜網址參數，不宣稱已帶入指定時段。沒有自動填寫病人資料或送出掛號。
+
+
+## 科別別名搜尋
+
+人工維護 `data/dept_aliases.json`（實際解析科別名稱 → 別名陣列），與 PDF 產出的 `data.js`、`extraction-audit.json` 分開；`update_data.py` 不讀寫別名表。搜尋不分大小寫，科別名稱或別名完全符合優先，部分符合其次；同一別名可出現在多科，如 Onco 對應血液腫瘤內科及放射腫瘤部。別名僅擴充科別搜尋，不產生醫師英文或拼音姓名。
+
+名稱對應：心臟血管外科 → 心臟外科；神經內科 → 神經部；一般及消化外科 → 一般及消化系外科；放射腫瘤科 → 放射腫瘤部。小兒科別名涵蓋小兒一般科、心肺科、血液腫瘤科、神經科、新生兒科；特殊門診及小兒外科另外待補。
+
+修改別名或每次更新 PDF 資料後，執行 `node sync-dept-aliases.cjs`，產生支援直接開啟 HTML 的 `data/dept_aliases.js` 與最新 `data/dept_aliases_unmapped.md`；這個指令不修改人工 JSON。頁面底部也會即時列出目前資料尚未對應的項目。發布前執行 `node sync-dept-aliases.cjs --check` 與 `node --test *.test.cjs`。
