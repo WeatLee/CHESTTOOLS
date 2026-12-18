@@ -128,7 +128,8 @@ window.KMUH_DEPT_ALIASES = {
   "放射腫瘤部": [
     "放腫",
     "RT",
-    "Onco"
+    "Onco",
+    "R/T"
   ],
   "小兒一般科": [
     "兒科",
