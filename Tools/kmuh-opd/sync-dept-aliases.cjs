@@ -17,7 +17,7 @@ const outputs={
 };
 for(const [name,content] of Object.entries(outputs)) {
  const file=path.join(base,name);
- if(process.argv.includes('--check')) {if(!fs.existsSync(file)||fs.readFileSync(file,'utf8')!==content)throw Error('Run node sync-dept-aliases.cjs: '+name);}
+ if(process.argv.includes('--check')) {if(!fs.existsSync(file)||fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n')!==content)throw Error('Run node sync-dept-aliases.cjs: '+name);}
  else fs.writeFileSync(file,content);
 }
 console.log(JSON.stringify({mapped:Object.keys(aliases).length,unmapped:missing.length,unknown}));
