@@ -44,3 +44,13 @@ test('coverage is complete, alias keys exist, and generated files are current',(
  const offline={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/data/dept_aliases.js','utf8'),offline);
  assert.equal(JSON.stringify(offline.window.KMUH_DEPT_ALIASES),JSON.stringify(aliases));
 });
+
+test('shared GM and dentist aliases return every configured department',()=>{
+ assert.deepEqual([...departments('gM')].sort(),['一般醫學內科','老年醫學科'].sort());
+ const expected=Object.keys(aliases).filter(name=>aliases[name].includes('dentist')).sort();
+ assert.equal(expected.length,14);
+ assert(expected.includes('口腔顎面外科'));
+ assert(expected.includes('家庭牙醫科'));
+ assert.deepEqual([...departments('DENTIST')].sort(),expected);
+ for(const name of expected)assert.equal(C.departmentRank(name,'dentist',aliases),0);
+});
