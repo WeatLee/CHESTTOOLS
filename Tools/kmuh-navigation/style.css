@@ -203,12 +203,13 @@ body.staged { overflow: hidden; background: #112629; }
 .ar-reference-tape { fill: #42dc77; fill-opacity: .76; stroke: #275e23; stroke-opacity: .38; stroke-width: .55px; }
 .ar-reference-arrow { fill: #42dc77; fill-opacity: .79; }
 .ar-reference-dash { fill: #ebfff0; fill-opacity: .88; }
-.ar-reference-turn { animation: ar-reference-flash 1.95s linear infinite; }
-.ar-reference-chevron { fill: #adff32; stroke: #204704; stroke-width: 1.5px; }
-@keyframes ar-reference-flash {
-  0%, 46%, 100% { opacity: 1; }
-  60%, 82% { opacity: .55; }
+.ar-reference-chevron { fill: #adff32; stroke: #204704; stroke-width: 1.5px; animation: ar-chevron-sweep 1.3s linear infinite; }
+/* 三個箭頭依轉向方向輪流亮起（右轉＝由左往右），每個箭頭用 animation-delay 錯開 */
+@keyframes ar-chevron-sweep {
+  0%, 100% { opacity: .3; }
+  15%, 40% { opacity: 1; }
+  60% { opacity: .3; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ar-reference-turn { animation: none; }
+  .ar-reference-chevron { animation: none; opacity: 1; }
 }

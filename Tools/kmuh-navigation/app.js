@@ -210,6 +210,7 @@
         pointer.setAttribute('d', 'M8,-18H-5L-20,0L-5,18H8L-7,0Z');
         var side = route.turnCue === 'right' ? -1 : 1;
         pointer.setAttribute('transform', 'translate(' + (-i * 21 * side) + ',0) scale(' + side + ',1)');
+        pointer.style.animationDelay = (side === -1 ? i : 2 - i) * 0.22 + 's';
       }
     }
     return function (w, height, top, bottom, motion) {
@@ -293,7 +294,8 @@
         var title = document.createElementNS(NS, 'title');
         var canOpen = place.nextReference && o.onLandmark;
         var label = landmarkLabel(place) + (canOpen ? ' ›' : '');
-        var width = place.roomNumber ? 44 : label.length * 24 + 32;
+        var lines = place.labelLines ? place.labelLines.map(function (l, i, arr) { return i === arr.length - 1 && canOpen ? l + ' ›' : l; }) : null;
+        var width = place.roomNumber ? 44 : (lines ? Math.max.apply(null, lines.map(function (l) { return l.length; })) * 24 + 32 : label.length * 24 + 32);
         function openNext() { o.onLandmark(place); }
         function bindTap(element) {
           var start;
@@ -321,14 +323,14 @@
         if (place.turnMarker === 'right') {
           var arrows = '';
           for (var i = 0; i < 3; i++) {
-            arrows += '<path class="ar-reference-chevron" d="M8,-18H-5L-20,0L-5,18H8L-7,0Z" transform="translate(' + (-20 - i * 22) + ',' + (-48 - (place.turnLift || 0)) + ') scale(-1,1)"/>';
+            arrows += '<path class="ar-reference-chevron" d="M8,-18H-5L-20,0L-5,18H8L-7,0Z" transform="translate(' + (-20 - i * 22) + ',' + (-48 - (place.turnLift || 0)) + ') scale(-1,1)" style="animation-delay:' + ((2 - i) * 0.22) + 's"/>';
           }
           symbol = '<g class="ar-reference-turn">' + arrows + '</g>';
         } else if (!place.labelOnly) {
           symbol = '<ellipse class="anchor" rx="13" ry="' + (place.ground ? '5' : '9') + '"/><g class="beacon"><path d="M-7 -62 Q-7 -69 0 -69 Q7 -69 7 -62 L5 -35 Q5 -30 0 -30 Q-5 -30 -5 -35Z"/><circle cy="-19" r="6"/></g>';
         }
         pin.innerHTML = symbol + '<rect class="name-bg" y="-129" height="42" rx="10"/><text class="name" y="-100" text-anchor="middle"></text>';
-        if (place.beaconLift) {
+        if (place.beaconLift && pin.querySelector('.beacon')) {
           var raised = document.createElementNS(NS, 'g');
           raised.setAttribute('transform', 'translate(0,' + (-place.beaconLift) + ')');
           var beacon = pin.querySelector('.beacon');
@@ -344,7 +346,12 @@
         if (place.roomNumber) box.setAttribute('rx', '20');
         var text = pin.querySelector('text');
         text.setAttribute('y', labelTop + 29);
-        text.textContent = place.roomNumber || label;
+        var tspans = [];
+        if (lines) {
+          // 多行標籤：框往上加高，底邊位置不變
+          lines.forEach(function (l) { var ts = document.createElementNS(NS, 'tspan'); ts.textContent = l; text.appendChild(ts); tspans.push(ts); });
+          box.setAttribute('height', 42 + 30 * (lines.length - 1));
+        } else text.textContent = place.roomNumber || label;
         var cutout = null;
         if (place.turnMarker && place.turnOcclusion) {
           var mask = document.createElementNS(NS, 'mask');
@@ -362,18 +369,33 @@
           defs.appendChild(mask);
           pin.querySelector('.ar-reference-turn').setAttribute('mask', 'url(#' + id + ')');
         }
-        var wallArrows = [];
+        var wallArrows = [], wallCuts = [];
         if (place.wallArrows) {
           // Fixed angular vertices keep these arrows aligned with the wall as the view rotates.
           var wall = document.createElementNS(NS, 'g');
           wall.setAttribute('class', 'ar-reference-turn');
           wall.setAttribute('aria-hidden', 'true');
+          if (place.arrowOcclusion) {
+            // 人物遮罩：箭頭在人的後方（依全景角度投影，隨視角移動）
+            var wmask = document.createElementNS(NS, 'mask'), wid = 'wall-mask-' + index;
+            wmask.setAttribute('id', wid); wmask.setAttribute('maskUnits', 'userSpaceOnUse');
+            wmask.setAttribute('x', '-2000'); wmask.setAttribute('y', '-2000'); wmask.setAttribute('width', '6000'); wmask.setAttribute('height', '6000');
+            wmask.innerHTML = '<rect x="-2000" y="-2000" width="6000" height="6000" fill="white"/>';
+            wallCuts = place.arrowOcclusion.map(function (poly) {
+              var cut = document.createElementNS(NS, 'polygon'); cut.setAttribute('fill', 'black'); wmask.appendChild(cut); return { el: cut, poly: poly };
+            });
+            defs.appendChild(wmask); wall.setAttribute('mask', 'url(#' + wid + ')');
+          }
           wallArrows = place.wallArrows.map(function (vertices) {
             var polygon = document.createElementNS(NS, 'polygon');
             polygon.setAttribute('class', 'ar-reference-chevron');
             wall.appendChild(polygon);
             return { polygon: polygon, vertices: vertices };
           });
+          var goesRight = place.direction !== 'left';
+          var byYaw = wallArrows.map(function (w) { return { w: w, c: w.vertices.reduce(function (s, v) { return s + v[0]; }, 0) / w.vertices.length }; });
+          byYaw.sort(function (p, q) { return goesRight ? p.c - q.c : q.c - p.c; });
+          byYaw.forEach(function (it, rank) { it.w.polygon.style.animationDelay = (rank * 0.22) + 's'; });
           svg.appendChild(wall);
         }
         if (canOpen) {
@@ -388,7 +410,7 @@
         }
         pin.prepend(title);
         svg.appendChild(pin);
-        return { place: place, pin: pin, hit: hit, box: box, text: text, canOpen: canOpen, halfWidth: width / 2, labelTop: labelTop, cutout: cutout, wallArrows: wallArrows };
+        return { place: place, pin: pin, hit: hit, box: box, text: text, canOpen: canOpen, halfWidth: width / 2, labelTop: labelTop, cutout: cutout, wallArrows: wallArrows, wallCuts: wallCuts, tspans: tspans };
       });
       var mark = null, plate = null, plateTxt = null;
       if (o.mark) {
@@ -428,6 +450,10 @@
               arrow.polygon.style.display = inFront ? '' : 'none';
               if (inFront) arrow.polygon.setAttribute('points', corners.map(fmt).join(' '));
             });
+            item.wallCuts.forEach(function (cut) {
+              var pts = cut.poly.map(function (v) { return pano.project(v[0], v[1]); });
+              cut.el.setAttribute('points', pts.every(function (q) { return q.front; }) ? pts.map(fmt).join(' ') : '');
+            });
             var p = pano.project(item.place.yaw, item.place.pitch);
             var size = Math.min(scale * (item.place.size || 1), (w - 16) / (2 * item.halfWidth));
             var halfWidth = item.halfWidth * size;
@@ -454,10 +480,12 @@
                 item.hit.setAttribute('x', labelOffset - item.halfWidth);
                 item.hit.setAttribute('y', labelY + 21 - hitHeight / 2);
               }
+              var extra = item.tspans.length > 1 ? 30 * (item.tspans.length - 1) : 0;
               item.box.setAttribute('x', labelOffset - item.halfWidth);
-              item.box.setAttribute('y', labelY);
+              item.box.setAttribute('y', labelY - extra);
               item.text.setAttribute('x', labelOffset);
               item.text.setAttribute('y', labelY + 29);
+              item.tspans.forEach(function (ts, i) { ts.setAttribute('x', labelOffset); ts.setAttribute('y', labelY + 29 - extra + 30 * i); });
               if (item.cutout) {
                 var contour = item.place.turnOcclusion.map(function (point) { return pano.project(point[0], point[1]); });
                 var points = contour.every(function (q) { return q.front; }) ? contour.map(function (q) {
@@ -796,9 +824,11 @@
         });
       });
     }
+    // 同一畫面有分岔時，聚焦的地標也要畫出另一條路線（extraFloorRoutes）
+    (focus.extraFloorRoutes || []).forEach(function (route) { routes.push(route); });
     var initialRoute = focus.floorRoute;
     var view = focus.view == null ? (initialRoute ? initialRoute.view : focus.yaw) : focus.view;
-    if (initialRoute && focus.nextReference && !focus.wallArrows && !initialRoute.fixedView) view += (((focus.yaw - view + 540) % 360) - 180) / 2;
+    if (initialRoute && focus.nextReference && (!focus.wallArrows || focus.shiftView) && !initialRoute.fixedView) view += (((focus.yaw - view + 540) % 360) - 180) / 2;
     stage({ photo: ref.photo, caption: ref.title, landmarks: landmarks,
       target: null, floorRoutes: routes, view: view,
       pitch: initialRoute ? initialRoute.pitch : (ref.pitch == null ? focus.pitch : ref.pitch), top: top, bottom: bottom,
@@ -1037,7 +1067,7 @@
       target = null;
     }
     var view = floorRoute ? floorRoute.view : landmark ? landmark.yaw : guide ? guide.view : s.view;
-    if (floorRoute && landmark && landmark.nextReference && !landmark.wallArrows && !floorRoute.fixedView) {
+    if (floorRoute && landmark && landmark.nextReference && (!landmark.wallArrows || landmark.shiftView) && !floorRoute.fixedView) {
       view += (((landmark.yaw - view + 540) % 360) - 180) / 2;
     }
     stage({
@@ -1079,13 +1109,24 @@
     nav.appendChild(btn('回到最前面', 'plain full', function () { show('start'); }));
     bottom.appendChild(nav);
     bottom.appendChild(h('div', 'mini', D.disclaimer));
-    stage({ photo: nodes[state.to].photo, caption: '目的地：' + nodes[state.to].name, target: null, top: top, bottom: bottom });
+    var ag = D.arrivalGuides && D.arrivalGuides[state.to];
+    var aref = ag && D[ag[0]], aplace = aref && aref.landmarks.find(function (p) { return p.id === ag[1]; });
+    if (aplace) {
+      stage({ photo: aref.photo, caption: '目的地：' + nodes[state.to].name, landmarks: [Object.assign({}, aplace, { floorRoute: null })],
+        floorRoutes: [], target: null, view: aplace.yaw, pitch: -6, top: top, bottom: bottom });
+    } else {
+      stage({ photo: nodes[state.to].photo, caption: '目的地：' + nodes[state.to].name, target: null, top: top, bottom: bottom });
+    }
   }
 
   function render() {
     ({ start: renderStart, lobby: renderLobby, dest: renderDest, nopath: renderNoPath, steps: renderSteps, arrive: renderArrive })[state.screen]();
   }
-  render();
+  // 檢查用：?scene=<場景代號>&i=<地標序號，-1 為全部> 直接開啟自由瀏覽的某個場景（例如 ?scene=hallReference&i=0）
+  var SC = /[?&]scene=(\w+)(?:&i=(-?\d+))?/.exec(location.search);
+  if (SC && D[SC[1]] && D[SC[1]].landmarks) show('lobby', { reference: SC[1], lobbyIndex: SC[2] == null ? -1 : +SC[2] });
+  else if (/[?&]arrive=(\w+)/.test(location.search) && nodes[RegExp.$1]) show('arrive', { to: RegExp.$1, steps: [] });
+  else render();
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
     navigator.serviceWorker.addEventListener('message', function (e) {
