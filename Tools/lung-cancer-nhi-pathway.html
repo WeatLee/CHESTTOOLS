@@ -83,29 +83,102 @@
   function entry(id){
     const d=items[id];
     const url=d.article||(d.pmid?'https://pubmed.ncbi.nlm.nih.gov/'+d.pmid+'/':'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(d.study.split(' / ')[0]+' '+(d.trial?'lung cancer':d.name.split(' ·')[0].split(' ')[0])));
-    return '<div class="rx-item"><strong>'+esc(d.name)+'</strong><div>研究　'+link(url,d.study+(d.pmid||d.article?'':'（PubMed 檢索）'))+'</div>'+
+    const study=d.papers?d.papers.map(([name,pmid])=>link('https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/',name)).join('　'):link(url,d.study+(d.pmid||d.article?'':'（PubMed 檢索）'));
+    const limit=d.phaseNote?'<p class="rx-limit">'+esc(d.phaseNote)+'</p>':'';
+    return '<div class="rx-item"><strong>'+esc(d.name)+'</strong><div>研究　'+study+'</div>'+
       (d.steps?'<div class="rx-origin">原研究療程</div><ol class="rx-steps">'+
         d.steps.map(([title,text])=>'<li><b>'+esc(title)+'</b><div>'+esc(text)+'</div></li>').join('')+'</ol>'+
-        (d.phaseNote?'<p class="rx-limit">'+esc(d.phaseNote)+'</p>':'')+
+        limit+
         (d.alternative?'<div class="rx-alt"><b>現行參考</b>　'+esc(d.alternative)+'</div>':''):
-        (d.trial?'<div><b>原研究</b>　'+esc(d.trial)+'</div>':'')+
+        (d.trial?'<div><b>原研究</b>　'+esc(d.trial)+'</div>':'')+limit+
         (d.current&&d.current!==d.trial?'<div><b>'+(d.trial?'現行參考':'成人打法')+'</b>　'+esc(d.current)+'</div>':''))+
       (d.link?link(d.link,d.link.includes('ema.europa')?'歐盟仿單':d.link.includes('dailymed')?'美國仿單':id==='Oma'?'台灣仿單':'藥品資料'):'')+
       (d.note?'<p>'+esc(d.note)+'</p>':'')+(d.protocol?'　'+link(d.protocol,'方案細節'):'')+(id==='Oma'?xolair():'')+'</div>';
   }
   const expand=ids=>[...new Set(ids.split(' ').flatMap(id=>(groups[id]??id).split(' ')).filter(id=>items[id]))];
-  function box(ids,scope='肺癌'){
+  function box(ids,scope='肺癌',open=false){
     const keys=expand(ids);
     if(!keys.length)return '';
-    return '<details class="rx-panel"><summary>研究與打法 <small>成人 · '+scope+' · '+keys.length+' 項</small></summary>'+
+    return '<details class="rx-panel"'+(open?' open':'')+'><summary>研究與打法 <small>成人 · '+scope+' · '+keys.length+' 項</small></summary>'+
       '<div class="rx-inner"><p>待臨床校對。各項為獨立方案，請依適應症、器官功能與台灣仿單核對。研究療程及國外仿單不代表健保給付。</p>'+
       keys.map(entry).join('')+
       '</div></details>';
   }
-  function search(rows,terms){
-    if(!rows.length)return '';
+  // 商品名依食藥署許可證（未註銷）中文品名。條文與療程只寫學名。
+  const brands=[['pembrolizumab','keytruda|吉舒達'],['nivolumab','opdivo|保疾伏'],['atezolizumab','tecentriq|癌自禦'],['durvalumab','imfinzi|抑癌寧'],['ipilimumab','yervoy|益伏'],['cemiplimab','libtayo|力汰瘤'],['tislelizumab','tevimbra|汰瘤安'],
+    ['osimertinib','tagrisso|泰格莎'],['gefitinib','iressa|艾瑞莎'],['erlotinib','tarceva|得舒緩'],['afatinib','giotrif|妥復克'],['dacomitinib','vizimpro|肺欣妥'],['amivantamab','rybrevant|肺倍恩'],
+    ['alectinib','alecensa|安立適'],['brigatinib','alunbrig|癌能畢'],['lorlatinib','lorviqua|瘤利剋'],['ceritinib','zykadia|立克癌'],['crizotinib','xalkori|截剋瘤'],['entrectinib','rozlytrek|羅思克'],['repotrectinib','augtyro|歐格樂'],
+    ['dabrafenib','tafinlar|泰伏樂'],['trametinib','mekinist|麥欣霓'],['tepotinib','tepmetko|德邁特'],['larotrectinib','vitrakvi|維泰凱'],['bevacizumab','avastin|癌思停'],
+    ['pemetrexed','alimta|愛寧達'],['vinorelbine','navelbine|溫諾平'],['docetaxel','taxotere|剋癌易'],['topotecan','hycamtin|癌康定'],['gemcitabine','gemzar'],['ts-1','愛斯萬'],['uft','ufur|友復|uracil-tegafur'],
+    ['omalizumab','xolair|喜瑞樂'],['mepolizumab','nucala|舒肺樂'],['benralizumab','fasenra|肺昇朗'],['dupilumab','dupixent|杜避炎'],['tezepelumab','tezspire|泰莎樂'],['nintedanib','ofev|抑肺纖'],['pirfenidone','pirespa|比樂舒活'],
+    ['trelegy','肺樂喜易利達|肺樂喜'],['trimbow','喘寶'],['enerzair','艾能舒'],['breztri','必肺暢'],['montelukast','singulair|欣流'],['loratadine','clarityne|納寧']
+  ].map(([drug,names])=>[drug,new RegExp('(?<![a-z])(?:'+names+')(?![a-z])','gi')]);
+  const regimen=id=>[items[id].trial?'':items[id].name,items[id].trial,items[id].current,/^Top/.test(id)?'topotecan':''].join(' ').toLowerCase();
+  const drugNames=[...new Set(Object.keys(items).flatMap(id=>regimen(id).match(/[a-z]{2,}(?:mab|nib|taxel|platin|trexed|fenidone|kast|adine|oside|tecan|citabine|relbine)(?![a-z])/g)||[]))];
+  const name=re=>id=>re.test(items[id].name);
+  const only=list=>id=>list.split(' ').includes(id);
+  const lung=id=>Boolean(items[id].trial);
+  // 依序比對，命中的字會從查詢移除，條件之間取交集。
+  const intents=[
+    [/非小細胞肺癌|(?<![a-z])nsclc(?![a-z])/gi,id=>lung(id)&&!/(?:^| )SCLC/.test(items[id].name)],
+    [/小細胞肺癌|(?<![a-z])(?:es-)?sclc(?![a-z])/gi,name(/(?:^| )SCLC/)],
+    [/t790m/gi,name(/T790M/)],[/(?:exon|外顯子) ?20|ex20ins/gi,name(/exon 20/)],
+    [/exon ?21|l858r|exon ?19|ex19del/gi,id=>/^EGFR · /.test(items[id].name)],
+    [/egfr/gi,name(/^EGFR/)],[/(?<![a-z])alk(?![a-z])/gi,name(/^ALK/)],[/ros-?1/gi,name(/^ROS1/)],[/braf(?: ?v600e?)?/gi,name(/^BRAF/)],
+    [/(?<![a-z])met(?![a-z])(?: ?exon ?14)?/gi,name(/^MET/)],[/ntrk/gi,name(/^NTRK/)],
+    [/非鱗狀(?:細胞癌)?/g,id=>/^(?:非鱗狀|NSCLC)/.test(items[id].name)&&id!=='L05'],[/肺?鱗狀(?:細胞癌)?/g,id=>/^(?:鱗狀|NSCLC)/.test(items[id].name)&&!['L01','L02'].includes(id)],
+    [/免疫檢查點(?:抑制劑)?|免疫(?:治療|藥物?)?|(?<![a-z])ici(?![a-z])/g,id=>/pembrolizumab|nivolumab|atezolizumab|durvalumab|cemiplimab|tislelizumab/.test(regimen(id))],
+    [/術前(?:輔助|前導)?(?:性)?(?:治療)?/g,name(/術前/)],[/(?:術後|手術後|切除後)(?:的)?(?:輔助)?(?:性)?(?:治療)?/g,name(/術後|切除後/)],[/輔助(?:性)?治療/g,name(/術前|術後|切除後/)],
+    [/鞏固(?:治療)?/g,name(/鞏固/)],[/維持(?:治療|療法)/g,id=>name(/維持/)(id)||(items[id].steps||[]).some(s=>/維持/.test(s[0]))],
+    [/標靶(?:治療|藥物?)?/g,id=>lung(id)&&/nib|amivantamab/.test(regimen(id))],
+    [/第?一線/g,name(/一線|EGFR · 合併治療|^ROS1$|^MET/)],[/第?二線/g,name(/^ROS1$|^MET|^BRAF|^NTRK|二線|後線|復發|crizotinib 後|TKI 後|治療後/)],[/第?三線/g,name(/三線|後線/)],[/後線/g,name(/二線|三線|後線|復發|crizotinib 後|TKI 後|治療後/)],[/復發/g,name(/復發/)],
+    [/氣喘|哮喘|asthma/gi,only('Oma Mep Ben Dup Tez Mon Tre Tri Ene')],[/慢性阻塞性肺(?:疾)?病|肺阻塞|copd/gi,only('Tre Tri Bre')],
+    [/(?:特發性)?肺(?:部)?纖維化|(?<![a-z])ipf(?![a-z])/gi,only('Nin Pir')],[/間質性肺(?:疾)?病|(?:ssc-|pf-)?ild(?![a-z])/gi,only('Nin')],[/過敏性鼻炎|鼻炎/g,only('Lor')],
+    [/肺癌/g,lung]
+  ];
+  const bare=s=>s.toLowerCase().replace(/[\s.\-·]/g,'');
+  function trials(token){
+    const t=bare(token);
+    if(!/^(?:[a-z][a-z0-9]{2,}|9la)$/.test(t)||/^(?:lung|cancer|asthma|global|japan|phase|versus|oral|best|care|supportive|placebo|allergic|rhinitis|controlled|chronic|pooled|integrated|syrup)$/.test(t)||drugNames.some(d=>t.startsWith(d)))return [];
+    return Object.keys(items).filter(id=>[...items[id].study.split(/ \/ | · /),...(items[id].papers||[]).map(p=>p[0])].some(s=>bare(s).startsWith(t)||(t==='9la'&&bare(s).endsWith(t))));
+  }
+  function plan(query){
+    let q=query.toLowerCase(), keys=null;
+    const keep=test=>{keys=(keys||Object.keys(items)).filter(test)};
+    for(const [drug,re] of brands)q=q.replace(re,' '+drug+' ');
+    const whole=trials(q);
+    if(whole.length)return {keys:whole,rest:''};
+    q=q.replace(/(?<![a-z0-9])(?:s-1|ts-?1)(?![a-z0-9])/g,()=>{keep(id=>id==='S1');return ' '}).replace(/(?<![a-z])(?:uft|tegafur)(?![a-z])/g,()=>{keep(id=>/tegafur 計/.test(items[id].trial||''));return ' '});
+    for(const drug of [...drugNames,'trelegy','trimbow','enerzair','breztri'])q=q.replaceAll(drug,()=>{keep(id=>regimen(id).includes(drug));return ' '});
+    for(const [re,test] of intents)q=q.replace(re,()=>{keep(test);return ' '});
+    q=q.split(/\s+/).filter(Boolean).filter(token=>{
+      const section=token.match(/^([69]\.\d+(?:\.\d+)?)\.?$/);
+      if(section&&rules[section[1]]){const ids=expand(rules[section[1]]);keep(id=>ids.includes(id));return false}
+      const found=trials(token);
+      if(found.length){keep(id=>found.includes(id));return false}
+      return true;
+    }).join(' ');
+    return {keys,rest:q};
+  }
+  // 療程所屬的健保條號。免疫合併方案只列主條，不列搭配化療的條號。
+  function sections(ids){
+    const out=new Set();
+    for(const id of ids){
+      const all=Object.keys(rules).filter(k=>expand(rules[k]).includes(id)), main=all.filter(k=>['9.69','9.126'].includes(k));
+      for(const k of main.length?main:all.filter(k=>!['9.5','9.16'].includes(k)))out.add(k);
+    }
+    return [...out].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+  }
+  const label=keys=>keys.every(lung)?'肺癌':keys.every(id=>!lung(id))?'呼吸道':'肺癌／呼吸道';
+  function search(rows,terms,{query='',section=''}={}){
+    const direct=plan(query||terms.join(' '));
+    const inSection=id=>!section||(lung(id)?'9':'6')===section;
     const q=terms.join(' ').toLowerCase();
     if(/avelumab|tremelimumab|dostarlimab|乳癌|間皮瘤|肝癌|皮膚癌|胃癌|大腸|直腸|泌尿|頭頸|卵巢|黑色素|膀胱|腎癌|食道|子宮|淋巴瘤|胰臟|前列腺|攝護腺|膽道|白血病|鼻咽|骨髓瘤|mesothelioma|兒童|新生兒|早產/.test(q))return '';
+    // 藥名、基因、情境或試驗名都認得時直接篩選療程，不受條文段落用字影響。
+    const pending=/uft|tegafur|9\.11/.test(q)&&/晚期|末期|轉移|cisplatin/.test(q);
+    if(direct.keys&&!direct.rest&&!pending)return box(direct.keys.filter(inSection).join(' '),label(direct.keys));
+    if(!rows.length)return '';
     const hits=new Set(rows);
     const pendingUft=/uft|tegafur|9\.11/.test(q)&&/晚期|末期|轉移|cisplatin/.test(q);
     if(pendingUft && rows.some(x=>x.section===9&&x.ordinal===88))return '<details class="rx-panel"><summary>研究與打法 · 成人肺癌</summary><div class="rx-inner">晚期 UFT ＋ cisplatin 時程待確認，不列劑量。</div></details>';
@@ -135,9 +208,15 @@
     if(section9 && /^肺癌$/.test(q))keys=expand(Object.entries(rules).filter(([k])=>k.startsWith('9.')).map(([,v])=>v).join(' '));
     if(/非小細胞|nsclc/.test(q))keys=keys.filter(id=>!/(?:^| )SCLC/.test(items[id].name));
     else if(/小細胞肺|sclc/.test(q))keys=keys.filter(id=>/(?:^| )SCLC/.test(items[id].name));
-    return box(keys.join(' '),keys.every(id=>items[id].trial)?'肺癌':keys.every(id=>!items[id].trial)?'呼吸道':'肺癌／呼吸道');
+    if(direct.keys)keys=keys.filter(id=>direct.keys.includes(id));
+    return keys.length?box(keys.join(' '),label(keys)):'';
   }
-  window.NhiDose={box,search};
+  // 條文查無同段文字時，指出這些療程要看哪一條。
+  function related(query){
+    const direct=plan(query);
+    return direct.keys&&!direct.rest?sections(direct.keys):[];
+  }
+  window.NhiDose={box,search,related};
 }
 )({
  "items": {
@@ -193,9 +272,10 @@
    "name": "EGFR · 合併治療",
    "study": "NEJ026",
    "trial": "Erlotinib 150 mg PO QD ＋ bevacizumab 15 mg/kg IV q3w",
-   "current": "Erlotinib 150 mg PO QD\nBevacizumab 15 mg/kg IV q3w",
+   "current": "",
    "link": "",
-   "pmid": "30975627"
+   "pmid": "30975627",
+   "phaseNote": "健保 9.37｜bevacizumab 給付劑量限 7.5 mg/kg，每 3 週 1 次。研究與標準劑量為 15 mg/kg。"
   },
   "T08": {
    "name": "EGFR T790M · 二線",
@@ -220,6 +300,7 @@
    "current": "Amivantamab IV \u003c80 kg: 1400 mg on weeks 1,2,3,4; then 1750 mg q3w from week 7 (day 43).\nAmivantamab IV ≥80 kg: 1750 mg on weeks 1,2,3,4; then 2100 mg q3w from week 7.\nSplit first dose over days 1/2 (day 1: 350 mg; day 2: remaining dose). No amivantamab on weeks 5/6.\nCarboplatin AUC 5 + pemetrexed 500 mg/m² IV q3w × 4 cycles; then pemetrexed maintenance with amivantamab.\nPremedication and infusion-reaction precautions required; IV schedule only.",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8",
    "pmid": "37870976",
+   "note": "Pemetrexed 須補充維生素｜葉酸 400–1000 μg 每日口服，首劑前 7 天開始，至末劑後 21 天。維生素 B12 1 mg 肌肉注射，首劑前 1 週一次，之後每 3 個週期一次。",
    "alternative": "",
    "phaseNote": "僅列 IV 方案。Amivantamab 須依仿單預先給藥，並監測輸注反應。",
    "steps": [
@@ -277,7 +358,7 @@
    "name": "ALK · 一線",
    "study": "ASCEND-4",
    "trial": "Ceritinib 750 mg PO QD fasting (trial)",
-   "current": "Ceritinib 450 mg PO QD with food (current regimen).\nASCEND-4 used 750 mg PO QD fasting; do not label 450 mg fed as the trial dose.",
+   "current": "Ceritinib 450 mg PO QD with food.",
    "link": "",
    "pmid": "28126333",
    "note": "研究使用空腹劑量，與現行隨餐劑量不同。"
@@ -296,7 +377,7 @@
    "trial": "Brigatinib 180 mg 組先以 90 mg PO QD 導入 7 天，再 180 mg PO QD",
    "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
    "link": "",
-   "pmid": "",
+   "pmid": "28475456",
    "alternative": "",
    "phaseNote": "",
    "steps": [
@@ -316,7 +397,7 @@
    "trial": "Lorlatinib 100 mg PO QD",
    "current": "Lorlatinib 100 mg PO QD",
    "link": "",
-   "pmid": ""
+   "pmid": "30413378"
   },
   "T18": {
    "name": "ROS1",
@@ -404,7 +485,7 @@
    "trial": "Gefitinib 250 mg PO QD",
    "current": "Gefitinib 250 mg PO QD",
    "link": "",
-   "pmid": ""
+   "pmid": "19027483"
   },
   "L02": {
    "name": "NSCLC · 二線",
@@ -412,7 +493,7 @@
    "trial": "Erlotinib 150 mg PO QD",
    "current": "Erlotinib 150 mg PO QD",
    "link": "",
-   "pmid": ""
+   "pmid": "16014882"
   },
   "L03": {
    "name": "NSCLC · 三線",
@@ -420,7 +501,7 @@
    "trial": "Erlotinib 150 mg PO QD",
    "current": "Erlotinib 150 mg PO QD",
    "link": "",
-   "pmid": ""
+   "pmid": "16014882"
   },
   "L04": {
    "name": "化療後維持",
@@ -438,7 +519,7 @@
     ],
     [
      "維持治療",
-     "若疾病未惡化，接續  Erlotinib 150 mg PO QD。"
+     "若疾病未惡化，接續 Erlotinib 150 mg PO QD。"
     ]
    ]
   },
@@ -448,7 +529,7 @@
    "trial": "Afatinib 40 mg PO QD",
    "current": "Afatinib 40 mg PO QD",
    "link": "",
-   "pmid": ""
+   "pmid": "26156651"
   },
   "P1": {
    "name": "NSCLC · 一線單用",
@@ -562,6 +643,7 @@
    "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。Pemetrexed 仍 q3w。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
    "pmid": "29658856",
+   "note": "Pemetrexed 須補充維生素｜葉酸 400–1000 μg 每日口服，首劑前 7 天開始，至末劑後 21 天。維生素 B12 1 mg 肌肉注射，首劑前 1 週一次，之後每 3 個週期一次。",
    "alternative": "Pembrolizumab 另可用 400 mg IV q6w。Pemetrexed 仍 q3w。",
    "phaseNote": "Pembrolizumab 合併期與維持期合計至多 35 個週期。",
    "steps": [
@@ -583,6 +665,7 @@
    "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
    "pmid": "",
    "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549519/",
+   "note": "Pemetrexed 須補充維生素｜葉酸 400–1000 μg 每日口服，首劑前 7 天開始，至末劑後 21 天。維生素 B12 1 mg 肌肉注射，首劑前 1 週一次，之後每 3 個週期一次。",
    "alternative": "",
    "phaseNote": "",
    "steps": [
@@ -643,6 +726,7 @@
    "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
    "pmid": "35403841",
+   "note": "Pemetrexed 須補充維生素｜葉酸 400–1000 μg 每日口服，首劑前 7 天開始，至末劑後 21 天。維生素 B12 1 mg 肌肉注射，首劑前 1 週一次，之後每 3 個週期一次。",
    "alternative": "",
    "phaseNote": "",
    "steps": [
@@ -659,7 +743,7 @@
   "NeoS": {
    "name": "鱗狀 NSCLC · 術前",
    "study": "CheckMate 816",
-   "trial": "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×3。",
+   "trial": "Nivolumab 360 mg IV D1 q3w ×3，合併下列一種化療。\nCarboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1。\nCisplatin 75 mg/m² IV D1 ＋ gemcitabine 1000 或 1250 mg/m² IV D1、8。",
    "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
    "pmid": "35403841",
@@ -668,7 +752,7 @@
    "steps": [
     [
      "術前治療 · 3 個週期",
-     "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²\n均 IV D1，q3w。"
+     "Nivolumab 360 mg IV D1 q3w，合併下列一種化療。\n方案 A　Carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1。\n方案 B　Cisplatin 75 mg/m² IV D1 ＋ gemcitabine 1000 或 1250 mg/m² IV D1、8。"
     ],
     [
      "治療後",
@@ -745,6 +829,7 @@
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
    "pmid": "33476593",
    "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10",
+   "note": "Pemetrexed 須補充維生素｜葉酸 400–1000 μg 每日口服，首劑前 7 天開始，至末劑後 21 天。維生素 B12 1 mg 肌肉注射，首劑前 1 週一次，之後每 3 個週期一次。",
    "alternative": "",
    "phaseNote": "免疫治療自開始起合計最長 2 年。",
    "steps": [
@@ -772,8 +857,7 @@
    "trial": "Gemcitabine 1250 mg/m² IV D1、8 ＋ cisplatin 100 mg/m² IV D1。",
    "current": "美國標示 21 天方案，依腎功能及療程核對。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86",
-   "pmid": "",
-   "article": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86"
+   "pmid": "10458212"
   },
   "TopPO": {
    "name": "SCLC · 復發",
@@ -813,7 +897,8 @@
    "trial": "Cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w，至多 6 週期。",
    "current": "",
    "link": "",
-   "pmid": "18506025"
+   "pmid": "18506025",
+   "note": "Pemetrexed 須補充維生素｜葉酸 400–1000 μg 每日口服，首劑前 7 天開始，至末劑後 21 天。維生素 B12 1 mg 肌肉注射，首劑前 1 週一次，之後每 3 個週期一次。"
   },
   "Pem2": {
    "name": "非鱗狀 NSCLC · 後線單用",
@@ -821,7 +906,8 @@
    "trial": "Pemetrexed 500 mg/m² IV D1 q3w。",
    "current": "",
    "link": "",
-   "pmid": "15117980"
+   "pmid": "15117980",
+   "note": "Pemetrexed 須補充維生素｜葉酸 400–1000 μg 每日口服，首劑前 7 天開始，至末劑後 21 天。維生素 B12 1 mg 肌肉注射，首劑前 1 週一次，之後每 3 個週期一次。"
   },
   "S1": {
    "name": "NSCLC · 含鉑治療後",
@@ -829,8 +915,7 @@
    "trial": "TS-1（tegafur/gimeracil/oteracil）依體表面積每日共 80、100 或 120 mg，分早晚兩次飯後口服。D1–28 用藥，休息 14 天，每 6 週一療程。單用，須另核對腎功能。",
    "current": "",
    "link": "",
-   "pmid": "",
-   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469651/"
+   "pmid": "29045553"
   },
   "UAd": {
    "name": "肺腺癌 · 術後輔助",
