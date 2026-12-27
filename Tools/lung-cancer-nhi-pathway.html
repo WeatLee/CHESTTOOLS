@@ -17,7 +17,612 @@
     .mobile-actions{display:none}
     @media(max-width:680px){.top{padding-top:20px}.wrap{padding:0 10px}.panel{padding:18px 14px}.choices{grid-template-columns:1fr}.therapy>summary{align-items:flex-start}.therapy-body dl{grid-template-columns:1fr}.therapy-body dt{padding-bottom:1px;border:0}.therapy-body dd{padding-top:1px}.mobile-actions{position:sticky;bottom:8px;display:flex;gap:8px;margin:22px 0 0;padding:8px;background:#ffffffee;border:1px solid var(--line);border-radius:25px;box-shadow:0 8px 28px #16364b22;z-index:10}.mobile-actions .btn{flex:1;text-align:center;padding:8px}.actions{display:none}}
   </style>
-</head>
+<!--dose:start--><style>.rx-panel.rx-panel{margin:12px 0;border:1px solid #a6cfc9;border-radius:12px;background:#fff;color:#153747;font:15px/1.65 system-ui,sans-serif;text-align:left;overflow:hidden;min-width:0;max-width:100%;box-shadow:none}
+.rx-panel.rx-panel>summary{display:list-item;cursor:pointer;background:#edf8f5;color:#105e57;padding:10px 14px;font:bold 15px/1.6 system-ui,sans-serif;list-style:revert}
+.rx-panel.rx-panel>summary:after,.rx-panel.rx-panel>summary:before{content:none}
+.rx-panel small{font:13px/1.6 system-ui,sans-serif;color:#4c6672}
+.rx-panel summary small{margin-left:10px}
+.rx-inner{padding:12px 15px;overflow-wrap:anywhere}
+.rx-inner p{margin:0 0 9px;font-size:14px}
+.rx-item{padding:12px 0;border-top:1px solid #deebe9;white-space:pre-line}
+.rx-item>strong{display:block;color:#124a5a}
+.rx-item a{display:inline-block;color:#00675e;text-decoration:underline;text-underline-offset:3px}
+.rx-scroll{overflow:auto;max-height:60vh;isolation:isolate}
+.rx-scroll table{width:max-content;border-collapse:separate;border-spacing:2px;font-size:14px}
+.rx-scroll th,.rx-scroll td{padding:7px;text-align:center;background:#eef2f5;white-space:nowrap;line-height:1.45}
+.rx-scroll th{position:sticky;left:0;background:#20495a;color:#fff;z-index:1}
+.rx-scroll thead th{top:0;left:auto;z-index:2}
+.rx-scroll thead th:first-child{left:0;z-index:3}
+.rx-scroll td.two{background:#fff1dd;color:#703e0c}
+.rx-scroll td.four{background:#e0f5ed;color:#125646}
+.rx-scroll tr:hover td{box-shadow:inset 0 0 0 1px #357e77}
+.rx-panel,.rx-scroll{contain:inline-size}
+#results,section:has(>#results),.therapy-body,.card>.body{min-width:0}
+</style><script>(function installDose({items,groups,rules}) {
+  const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  const link = (url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>';
+  // Positive = every four weeks. Negative = every two weeks. Missing = no recommendation.
+  function xolair(){
+    const kg=[25,30,40,50,60,70,80,90,125,150];
+    const upper=[100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1500];
+    const grid=[
+      [75,75,75,150,150,150,150,150,300,300],
+      [150,150,150,300,300,300,300,300,450,600],
+      [150,150,225,300,300,450,450,450,600,-375],
+      [225,225,300,450,450,450,600,600,-450,-525],
+      [225,300,450,450,600,600,-375,-375,-525,-600],
+      [300,300,450,600,600,-375,-450,-450,-600],
+      [300,-225,450,600,-375,-450,-450,-525],
+      [-225,-225,-300,-375,-450,-450,-525,-600],
+      [-225,-225,-300,-375,-450,-525,-600],
+      [-225,-300,-375,-450,-525,-600],
+      [-225,-300,-375,-450,-600],
+      [-300,-300,-450,-525,-600],
+      [-300,-375,-450,-525],
+      [-300,-375,-525,-600]
+    ];
+    const bin=(a,i,start)=>(i?'&gt;'+a[i-1]:'≥'+start)+'–'+a[i];
+    return '<strong>台灣喜瑞樂仿單 113.06.27 · 表二、三合併</strong><p>列為治療前總 IgE（IU/mL），欄為體重（kg）。每格為每次皮下注射 mg 與間隔。上限含等號，— 表示無建議劑量。超出表列範圍不得投與。</p>'+
+      '<p>本版健保 6.2.6 初次申請總 IgE 為 30–1300 IU/mL，每月最多 2 次。仿單超過 1300 的列不代表給付。可左右捲動查表。</p>'+
+      '<div class="rx-scroll" tabindex="0" role="region" aria-label="喜瑞樂成人氣喘劑量表"><table><thead><tr><th>IgE ＼ kg</th>'+
+      kg.map((x,i)=>'<th scope="col">'+bin(kg,i,20)+'</th>').join('')+'</tr></thead><tbody>'+
+      grid.map((row,i)=>'<tr><th scope="row">'+bin(upper,i,30)+'</th>'+kg.map((_,j)=>{
+        const v=row[j];return v?'<td class="'+(v<0?'two':'four')+'">'+Math.abs(v)+' mg<br>每 '+(v<0?2:4)+' 週</td>':'<td>—</td>';
+      }).join('')+'</tr>').join('')+'</tbody></table></div>';
+  }
+  function entry(id){
+    const d=items[id];
+    const url=d.article||(d.pmid?'https://pubmed.ncbi.nlm.nih.gov/'+d.pmid+'/':'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(d.study.split(' / ')[0]+' '+(d.trial?'lung cancer':d.name.split(' ·')[0].split(' ')[0])));
+    return '<div class="rx-item"><strong>'+esc(d.name)+'</strong><div>研究　'+link(url,d.study+(d.pmid||d.article?'':'（PubMed 檢索）'))+'</div>'+
+      (d.trial?'<div><b>原研究</b>　'+esc(d.trial)+'</div>':'')+
+      (d.current?'<div><b>'+(d.trial?'現行參考':'成人打法')+'</b>　'+esc(d.current)+'</div>':'')+
+      (d.link?link(d.link,d.link.includes('ema.europa')?'歐盟仿單':d.link.includes('dailymed')?'美國仿單':id==='Oma'?'台灣仿單':'藥品資料'):'')+
+      (d.note?'<p>'+esc(d.note)+'</p>':'')+(d.protocol?'　'+link(d.protocol,'方案細節'):'')+(id==='Oma'?xolair():'')+'</div>';
+  }
+  const expand=ids=>[...new Set(ids.split(' ').flatMap(id=>(groups[id]??id).split(' ')).filter(id=>items[id]))];
+  function box(ids,scope='肺癌'){
+    const keys=expand(ids);
+    if(!keys.length)return '';
+    return '<details class="rx-panel"><summary>研究與打法 <small>成人 · '+scope+' · '+keys.length+' 項</small></summary>'+
+      '<div class="rx-inner"><p>待臨床校對。各項為獨立方案，請依適應症、器官功能與台灣仿單核對。研究療程及國外仿單不代表健保給付。</p>'+
+      keys.map(entry).join('')+
+      '<small>PO 口服 · IV 靜脈 · QD 每日一次 · BID 每日兩次 · D1 第 1 天 · q3w 每 3 週 · q21d 每 21 天</small></div></details>';
+  }
+  function search(rows,terms){
+    if(!rows.length)return '';
+    const q=terms.join(' ').toLowerCase();
+    if(/avelumab|tremelimumab|dostarlimab|乳癌|間皮瘤|肝癌|皮膚癌|胃癌|大腸|直腸|泌尿|頭頸|卵巢|黑色素|膀胱|腎癌|食道|子宮|淋巴瘤|胰臟|前列腺|攝護腺|膽道|白血病|鼻咽|骨髓瘤|mesothelioma|兒童|新生兒|早產/.test(q))return '';
+    const hits=new Set(rows);
+    const pendingUft=/uft|tegafur|9\.11/.test(q)&&/晚期|末期|轉移|cisplatin/.test(q);
+    if(pendingUft && rows.some(x=>x.section===9&&x.ordinal===88))return '<details class="rx-panel"><summary>研究與打法 · 成人肺癌</summary><div class="rx-inner">晚期 UFT ＋ cisplatin 時程待確認，不列劑量。</div></details>';
+    const section9=rows.some(x=>x.section===9);
+    const lungOnly=/肺癌|肺腺癌|nsclc|sclc|肺鱗/.test(q);
+    const asthmatic=/氣喘|哮喘|asthma/.test(q);
+    const found=new Set();
+    let key='',sub='';
+    const io={856:'I01 I07 I08 I09',857:'I09',858:'I01',859:'I07',860:'I08',896:'I10 I02 I03 I04 I05 I06 I14 I15',897:'I10',898:'NeoN',899:'NeoS',900:'I02 I03 I14',901:'I04 I05 I06 I15',902:'I11 I12'};
+    for(const row of DB.paragraphs){
+      const match=row.text.trim().match(/^([69]\.\d+(?:\.\d+)?)\./);
+      if(match){key=match[1];sub='';}
+      if(key==='6.1')sub=({4:'Tre',11:'Tri',17:'Ene',20:'Bre'})[row.ordinal]||sub;
+      if(!hits.has(row)||!rules[key]||lungOnly&&row.section!==9||asthmatic&&row.section!==6)continue;
+      if(key==='9.69' && row.ordinal!==853 && !io[row.ordinal])continue;
+      if(key==='9.11'&&row.ordinal===88)continue;
+      if(key.startsWith('9.') && !match && !/肺癌|肺腺癌|NSCLC|SCLC|小細胞肺|肺鱗|肺部|肺腫瘤/i.test(row.text) && !['9.80','9.81','9.82','9.83','9.101','9.126','9.131','9.138'].includes(key) && !io[row.ordinal])continue;
+      for(const id of expand((key==='9.69'&&io[row.ordinal])||sub||rules[key]))found.add(id);
+    }
+    const text=id=>[items[id].name,items[id].trial,items[id].current].join(' ').toLowerCase();
+    const names=Object.keys(items).flatMap(id=>text(id).match(/[a-z]{2,}(?:mab|nib|tinib|taxel|platin|trexed|fenidone|kast|adine|oside|tecan|citabine|relbine)\b/g)||[]);
+    const filter=[...new Set(names.concat(['tegafur','vinorelbine','erlotinib','etoposide','ipilimumab','gefitinib','tepotinib']))].filter(n=>q.includes(n));
+    const alias={xolair:'Oma',nucala:'Mep',fasenra:'Ben',dupixent:'Dup',tezspire:'Tez',ofev:'Nin',pirespa:'Pir',tagrisso:'T24 T04 T08'};
+    let keys=[...found].filter(id=>filter.every(n=>text(id).includes(n)));
+    for(const [name,ids] of Object.entries(alias))if(q.includes(name))keys=keys.filter(id=>ids.split(' ').includes(id));
+    if(asthmatic)keys=['Oma','Mep','Ben','Dup','Tez','Mon','Tre','Tri','Ene'].filter(id=>keys.includes(id)||(!filter.length&&rows.some(r=>r.section===6)&&/^(氣喘|哮喘|asthma)$/.test(q)));
+    if(section9 && /^肺癌$/.test(q))keys=expand(Object.entries(rules).filter(([k])=>k.startsWith('9.')).map(([,v])=>v).join(' '));
+    if(/非小細胞|nsclc/.test(q))keys=keys.filter(id=>!/(?:^| )SCLC/.test(items[id].name));
+    else if(/小細胞肺|sclc/.test(q))keys=keys.filter(id=>/(?:^| )SCLC/.test(items[id].name));
+    return box(keys.join(' '),keys.every(id=>items[id].trial)?'肺癌':keys.every(id=>!items[id].trial)?'呼吸道':'肺癌／呼吸道');
+  }
+  window.NhiDose={box,search};
+}
+)({
+ "items": {
+  "T01": {
+   "name": "EGFR · 一線",
+   "study": "IPASS",
+   "trial": "Gefitinib 250 mg PO QD",
+   "current": "Gefitinib 250 mg PO QD",
+   "link": "",
+   "pmid": "19692680"
+  },
+  "T02": {
+   "name": "EGFR · 一線",
+   "study": "EURTAC",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": "22285168"
+  },
+  "T03": {
+   "name": "EGFR · 一線",
+   "study": "LUX-Lung 3",
+   "trial": "Afatinib 40 mg PO QD",
+   "current": "Afatinib 40 mg PO QD",
+   "link": "",
+   "pmid": "23816960"
+  },
+  "T04": {
+   "name": "EGFR · 晚期一線",
+   "study": "FLAURA",
+   "trial": "Osimertinib 80 mg PO QD",
+   "current": "Osimertinib 80 mg PO QD",
+   "link": "",
+   "pmid": "29151359"
+  },
+  "T05": {
+   "name": "EGFR · 一線",
+   "study": "AENEAS",
+   "trial": "Aumolertinib 110 mg PO QD",
+   "current": "",
+   "link": "",
+   "pmid": "35580297"
+  },
+  "T06": {
+   "name": "EGFR · 一線",
+   "study": "ARCHER 1050",
+   "trial": "Dacomitinib 45 mg PO QD",
+   "current": "Dacomitinib 45 mg PO QD",
+   "link": "",
+   "pmid": "28958502"
+  },
+  "T07": {
+   "name": "EGFR · 合併治療",
+   "study": "NEJ026",
+   "trial": "Erlotinib 150 mg PO QD ＋ bevacizumab 15 mg/kg IV q3w",
+   "current": "Erlotinib 150 mg PO QD\nBevacizumab 15 mg/kg IV q3w",
+   "link": "",
+   "pmid": "30975627"
+  },
+  "T08": {
+   "name": "EGFR T790M · 二線",
+   "study": "AURA3",
+   "trial": "Osimertinib 80 mg PO QD",
+   "current": "Osimertinib 80 mg PO QD",
+   "link": "",
+   "pmid": "27959700"
+  },
+  "T09": {
+   "name": "EGFR T790M · 後線",
+   "study": "APOLLO",
+   "trial": "Aumolertinib 110 mg PO QD",
+   "current": "",
+   "link": "",
+   "pmid": "34801749"
+  },
+  "T10": {
+   "name": "EGFR exon 20 insertion · 一線",
+   "study": "PAPILLON",
+   "trial": "Amivantamab IV by weight + carboplatin AUC 5/pemetrexed 500 mg/m² IV q3w × 4; then amivantamab + pemetrexed",
+   "current": "Amivantamab IV \u003c80 kg: 1400 mg on weeks 1,2,3,4; then 1750 mg q3w from week 7 (day 43).\nAmivantamab IV ≥80 kg: 1750 mg on weeks 1,2,3,4; then 2100 mg q3w from week 7.\nSplit first dose over days 1/2 (day 1: 350 mg; day 2: remaining dose). No amivantamab on weeks 5/6.\nCarboplatin AUC 5 + pemetrexed 500 mg/m² IV q3w × 4 cycles; then pemetrexed maintenance with amivantamab.\nPremedication and infusion-reaction precautions required; IV schedule only.",
+   "link": "",
+   "pmid": "37870976",
+   "note": "首劑分兩天，實際體重分層見上方現行參考。"
+  },
+  "T11": {
+   "name": "ALK · 一線",
+   "study": "ALEX",
+   "trial": "Alectinib 600 mg PO BID",
+   "current": "Alectinib 600 mg PO BID with food",
+   "link": "",
+   "pmid": "28586279"
+  },
+  "T12": {
+   "name": "ALK · 一線",
+   "study": "ALTA-1L",
+   "trial": "Brigatinib 90 mg PO QD × 7 days then 180 mg QD",
+   "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
+   "link": "",
+   "pmid": "30280657"
+  },
+  "T13": {
+   "name": "ALK · 一線",
+   "study": "CROWN",
+   "trial": "Lorlatinib 100 mg PO QD",
+   "current": "Lorlatinib 100 mg PO QD",
+   "link": "",
+   "pmid": "33207094"
+  },
+  "T14": {
+   "name": "ALK · 一線",
+   "study": "ASCEND-4",
+   "trial": "Ceritinib 750 mg PO QD fasting (trial)",
+   "current": "Ceritinib 450 mg PO QD with food (current regimen).\nASCEND-4 used 750 mg PO QD fasting; do not label 450 mg fed as the trial dose.",
+   "link": "",
+   "pmid": "28126333",
+   "note": "研究使用空腹劑量，與現行隨餐劑量不同。"
+  },
+  "T15": {
+   "name": "ALK · 一線（給付另有限制）",
+   "study": "PROFILE 1014",
+   "trial": "Crizotinib 250 mg PO BID",
+   "current": "Crizotinib 250 mg PO BID",
+   "link": "",
+   "pmid": "25470694"
+  },
+  "T16": {
+   "name": "ALK · crizotinib 後",
+   "study": "ALTA",
+   "trial": "Brigatinib 180 mg 組先以 90 mg PO QD 導入 7 天，再 180 mg PO QD",
+   "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "T17": {
+   "name": "ALK · ALK TKI 後",
+   "study": "Lorlatinib global phase 2",
+   "trial": "Lorlatinib 100 mg PO QD",
+   "current": "Lorlatinib 100 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "T18": {
+   "name": "ROS1",
+   "study": "PROFILE 1001 (ROS1)",
+   "trial": "Crizotinib 250 mg PO BID",
+   "current": "Crizotinib 250 mg PO BID",
+   "link": "",
+   "pmid": "25264305"
+  },
+  "T19": {
+   "name": "ROS1",
+   "study": "STARTRK/ALKA integrated (ROS1)",
+   "trial": "Entrectinib 600 mg PO QD",
+   "current": "Entrectinib 600 mg PO QD",
+   "link": "",
+   "pmid": "31838015"
+  },
+  "T20": {
+   "name": "ROS1 · 後線",
+   "study": "TRIDENT-1",
+   "trial": "Repotrectinib 160 mg PO QD × 14 days then 160 mg PO BID",
+   "current": "Repotrectinib 160 mg PO QD × 14 days, then 160 mg PO BID",
+   "link": "",
+   "pmid": "38197815"
+  },
+  "T21": {
+   "name": "BRAF V600E",
+   "study": "BRF113928",
+   "trial": "Dabrafenib 150 mg PO BID + trametinib 2 mg PO QD",
+   "current": "Dabrafenib 150 mg PO BID + trametinib 2 mg PO QD.\nTake capsules/tablets fasting, at least 1 hour before or 2 hours after food.",
+   "link": "",
+   "pmid": "27283860"
+  },
+  "T22": {
+   "name": "MET exon 14 skipping",
+   "study": "VISION",
+   "trial": "Tepotinib 500 mg hydrochloride hydrate PO QD in paper (equivalent to 450 mg tepotinib active moiety)",
+   "current": "Tepotinib 450 mg PO QD with food (active-moiety dose).\nVISION describes 500 mg tepotinib hydrochloride hydrate, equivalent to 450 mg active tepotinib.",
+   "link": "",
+   "pmid": "32469185"
+  },
+  "T23": {
+   "name": "NTRK fusion · 肺癌",
+   "study": "Larotrectinib pooled (NTRK)",
+   "trial": "Adults: larotrectinib 100 mg PO BID",
+   "current": "Larotrectinib 100 mg PO BID",
+   "link": "",
+   "pmid": "29466156"
+  },
+  "T24": {
+   "name": "EGFR · 術後輔助",
+   "study": "ADAURA",
+   "trial": "Osimertinib 80 mg PO QD，至多 3 年，復發或無法耐受時提前停止。",
+   "current": "Osimertinib 80 mg PO QD，術後至多 3 年。",
+   "link": "",
+   "pmid": "32955177"
+  },
+  "L01": {
+   "name": "NSCLC · 後線",
+   "study": "INTEREST",
+   "trial": "Gefitinib 250 mg PO QD",
+   "current": "Gefitinib 250 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L02": {
+   "name": "NSCLC · 二線",
+   "study": "BR.21",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L03": {
+   "name": "NSCLC · 三線",
+   "study": "BR.21",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L04": {
+   "name": "化療後維持",
+   "study": "SATURN",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L05": {
+   "name": "NSCLC · 後線",
+   "study": "LUX-Lung 8",
+   "trial": "Afatinib 40 mg PO QD",
+   "current": "Afatinib 40 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "P1": {
+   "name": "NSCLC · 一線單用",
+   "study": "KEYNOTE-024",
+   "trial": "Pembrolizumab 200 mg IV q3w，至多 35 週期",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "27718847"
+  },
+  "A1": {
+   "name": "NSCLC · 一線單用",
+   "study": "IMpower110",
+   "trial": "Atezolizumab 1200 mg IV q3w",
+   "current": "Atezolizumab 840 mg IV q2w、1200 mg IV q3w 或 1680 mg IV q4w",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "32997907"
+  },
+  "C1": {
+   "name": "NSCLC · 一線單用",
+   "study": "EMPOWER-Lung 1",
+   "trial": "Cemiplimab 350 mg IV q3w，至多 2 年",
+   "current": "Cemiplimab 350 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/libtayo-epar-product-information_en.pdf",
+   "pmid": "33581821"
+  },
+  "PL": {
+   "name": "NSCLC · 後線單用",
+   "study": "KEYNOTE-010",
+   "trial": "Pembrolizumab 2 或 10 mg/kg IV q3w（分組研究）",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "26712084"
+  },
+  "NS": {
+   "name": "鱗狀 NSCLC · 後線",
+   "study": "CheckMate 017",
+   "trial": "Nivolumab 3 mg/kg IV q2w",
+   "current": "Nivolumab 240 mg IV q2w 或 480 mg IV q4w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "26028407"
+  },
+  "NN": {
+   "name": "非鱗狀 NSCLC · 後線",
+   "study": "CheckMate 057",
+   "trial": "Nivolumab 3 mg/kg IV q2w",
+   "current": "Nivolumab 240 mg IV q2w 或 480 mg IV q4w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "26412456"
+  },
+  "AL": {
+   "name": "NSCLC · 後線單用",
+   "study": "OAK",
+   "trial": "Atezolizumab 1200 mg IV q3w",
+   "current": "Atezolizumab 840 mg IV q2w、1200 mg IV q3w 或 1680 mg IV q4w",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "27979383"
+  },
+  "TL": {
+   "name": "NSCLC · 後線單用",
+   "study": "RATIONALE-303",
+   "trial": "Tislelizumab 200 mg IV q3w",
+   "current": "Tislelizumab 200 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "36184068"
+  },
+  "I02": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "KEYNOTE-407",
+   "trial": "Pembrolizumab 200 mg ＋ carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，均 IV D1 q3w ×4，接續 pembrolizumab 200 mg q3w，總計至多 35 週期。",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。化療仍 q3w ×4。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "30280635"
+  },
+  "I03": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "RATIONALE-307",
+   "trial": "Tislelizumab 200 mg ＋ carboplatin AUC 5 ＋ paclitaxel 175 mg/m²，均 IV D1 q3w ×4–6，接續 tislelizumab 200 mg IV q3w。",
+   "current": "Tislelizumab 200 mg IV q3w。本版健保合併化療至多 4 個療程。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549530/"
+  },
+  "I04": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "KEYNOTE-189",
+   "trial": "Pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5），均 IV D1 q3w ×4，接續 pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。Pembrolizumab 至多 35 週期。",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。Pemetrexed 仍 q3w。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "29658856"
+  },
+  "I05": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "RATIONALE-304",
+   "trial": "Tislelizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5），均 IV D1 q3w ×4–6，接續 tislelizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。",
+   "current": "Tislelizumab 200 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549519/"
+  },
+  "I06": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "IMpower150",
+   "trial": "Atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg ＋ carboplatin AUC 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×4–6。維持 atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg IV q3w。",
+   "current": "Atezolizumab 1200 mg IV q3w（合併方案）",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "29863955"
+  },
+  "I09": {
+   "name": "第三期 NSCLC · 鞏固",
+   "study": "PACIFIC",
+   "trial": "Durvalumab 10 mg/kg IV q2w",
+   "current": "PACIFIC trial: durvalumab 10 mg/kg IV q2w, up to 12 months.\n1500 mg IV q4w is a label alternative for adults ≥30 kg; not the randomized PACIFIC trial schedule.",
+   "link": "",
+   "pmid": "28885881",
+   "note": "原研究採體重計量，固定劑量方案另有體重限制。"
+  },
+  "NeoN": {
+   "name": "非鱗狀 NSCLC · 術前",
+   "study": "CheckMate 816",
+   "trial": "Nivolumab 360 mg ＋ cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "35403841"
+  },
+  "NeoS": {
+   "name": "鱗狀 NSCLC · 術前",
+   "study": "CheckMate 816",
+   "trial": "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "35403841"
+  },
+  "I11": {
+   "name": "擴散期 SCLC · 一線",
+   "study": "IMpower133",
+   "trial": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d",
+   "current": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d; guideline also lists 1680 mg q28d schedule.",
+   "link": "",
+   "pmid": "30280641"
+  },
+  "I12": {
+   "name": "擴散期 SCLC · 一線",
+   "study": "CASPIAN",
+   "trial": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
+   "current": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
+   "link": "",
+   "pmid": "31590988"
+  },
+  "I14": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "CheckMate 9LA",
+   "trial": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，免疫治療至多 2 年。前 2 週期加 carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，化療 IV D1 q3w ×2。",
+   "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "33476593",
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+  },
+  "I15": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "CheckMate 9LA",
+   "trial": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，免疫治療至多 2 年。前 2 週期加 pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5 或 6），化療 IV D1 q3w ×2。",
+   "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "33476593",
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+  },
+  "Doc": {
+   "name": "NSCLC · 後線",
+   "study": "TAX 320",
+   "trial": "Docetaxel 75 mg/m² IV q3w（75 mg/m² 組）",
+   "current": "Docetaxel 75 mg/m² IV q3w",
+   "link": "",
+   "pmid": "10856094"
+  },
+  "Gem": {
+   "name": "NSCLC · 含鉑雙藥",
+   "study": "Gemcitabine + cisplatin vs etoposide + cisplatin · 21 天組",
+   "trial": "21 天方案範例：gemcitabine 1250 mg/m² IV D1、8 ＋ cisplatin 100 mg/m² IV D1。",
+   "current": "美國標示 21 天方案，依腎功能及療程核對。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86",
+   "pmid": "",
+   "article": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86"
+  },
+  "TopPO": {
+   "name": "SCLC · 復發",
+   "study": "Oral topotecan vs best supportive care",
+   "trial": "口服：2.3mg/m²/day D1–5，每21天。",
+   "current": "",
+   "link": "",
+   "pmid": "17135646"
+  },
+  "TopIV": {
+   "name": "SCLC · 復發",
+   "study": "Topotecan vs CAV",
+   "trial": "靜脈：1.5mg/m²/day D1–5，每21天，Topotecan-CAV原研究為30分鐘輸注。口服與IV不可用相同mg數直接替換。",
+   "current": "",
+   "link": "",
+   "pmid": "10080612"
+  },
+  "VinAdv": {
+   "name": "高齡晚期 NSCLC · 單藥",
+   "study": "ELVIS",
+   "trial": "Vinorelbine 30 mg/m² IV D1、8，q3w，至多 6 週期。",
+   "current": "",
+   "link": "",
+   "pmid": "9890172"
+  },
+  "Vin": {
+   "name": "NSCLC · 術後輔助",
+   "study": "JBR.10",
+   "trial": "Cisplatin 50 mg/m² IV D1、8 ＋ vinorelbine 25 mg/m² IV D1、8、15、22，q28d ×4（修訂劑量）。",
+   "current": "",
+   "link": "",
+   "pmid": "15972865"
+  },
+  "Pem1": {
+   "name": "非鱗狀 NSCLC · 一線化療",
+   "study": "JMDB · Scagliotti",
+   "trial": "Cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w，至多 6 週期。",
+   "current": "",
+   "link": "",
+   "pmid": "18506025"
+  },
+  "Pem2": {
+   "name": "非鱗狀 NSCLC · 後線單用",
+   "study": "JMEI · Hanna",
+   "trial": "Pemetrexed 500 mg/m² IV D1 q3w。",
+   "current": "",
+   "link": "",
+   "pmid": "15117980"
+  },
+  "S1": {
+   "name": "NSCLC · 含鉑治療後",
+   "study": "EAST-LC",
+   "trial": "TS-1（tegafur/gimeracil/oteracil）依體表面積每日共 80、100 或 120 mg，分早晚兩次飯後口服。D1–28 用藥，休息 14 天，每 6 週一療程。單用，須另核對腎功能。",
+   "current": "",
+   "link": "",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469651/"
+  },
+  "UAd": {
+   "name": "肺腺癌 · 術後輔助",
+   "study": "Kato · JLCRG",
+   "trial": "UFT 以 tegafur 計 250 mg/m²/日，口服 2 年。",
+   "current": "",
+   "link": "",
+   "pmid": "15102997",
+   "note": "晚期肺癌 UFT ＋ cisplatin 的時程待確認，請勿套用術後劑量。"
+  }
+ },
+ "groups": {
+  "I01": "P1 A1 C1",
+  "I07": "PL NS AL TL",
+  "I08": "PL NN AL TL",
+  "I10": "NeoN NeoS",
+  "T23a": "T23",
+  "T23b": "T23",
+  "T23c": "T23",
+  "T23d": "T23",
+  "I13": ""
+ },
+ "rules": {}
+});</script><!--dose:end--></head>
 <body>
   <header class="top">
     <nav class="topbar">
@@ -31,8 +636,8 @@
   <main class="wrap">
     <section class="panel">
       <div class="meta-strip">
-        <span><b>資料版本：</b>第九節 115.11.23（115/12/1 生效）</span>
-        <span><b>本機資料查核：</b>2026-11-28</span>
+        <span><b>資料版本：</b>第九節 115.11.23＋11/30公告更正（115/12/1 生效）</span>
+        <span><b>本機資料查核：</b>2026-12-06</span>
         <a href="https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html" target="_blank" rel="noopener">健保署最新版規定</a>
         <a href="https://www.nhi.gov.tw/ch/lp-3258-1.html?pi=1&amp;ps=20" target="_blank" rel="noopener">修訂公告與對照</a>
       </div>
@@ -40,6 +645,7 @@
       <div class="structure"><b>免疫治療判讀方式：</b>先依第 9.69.1「單獨使用」或第 9.69.2「併用其他藥品」選擇方案，再逐案套用第 9.69.3 的共同申請條件。兩類方案的基因與 PD-L1 條件不互相套用。</div>
       <div class="progress" id="progress" aria-label="目前查詢路徑"></div>
       <p class='footnote'>115/12/1 給付修訂：非鱗狀 NSCLC 術後 osimertinib（9.80）；轉移性 NSCLC 第一線 nivolumab＋ipilimumab＋化療（9.69）。新增方案請依生效日及完整條文核對。</p>
+<section id="nhi-20261221-tracking" class="notice"><h2>給付更新與審議追蹤</h2><p><strong>116/1/1 生效｜9.69 續用</strong>：atezolizumab 評估為 iSD／SD 時可依規定申請續用，不再受「連續兩次 SD 不得續用」限制；仍須符合其他續用條件。Durvalumab 用於 NSCLC 鞏固治療的例外不變。<a href="https://www.nhi.gov.tw/ch/cp-20784-9bc2b-3258-1.html">健保署公告</a>｜<a href="https://www.nhi.gov.tw/ch/dl-104900-23c64986be5b4991943cd6b4460879b8-1.pdf">修訂對照</a></p><p><strong>尚無正式修訂｜第 85 次共擬會議第 9 案</strong>：ICI 與 larotrectinib／pemigatinib 的擇一給付限制列入議程；不得視為已通過或已生效。<a href="https://www.nhi.gov.tw/ch/dl-104642-c293c7ff353b48f5a59d94de67fe0265-1.pdf">官方議程</a></p></section>
 <div id="flow"></div>
       <div id="result" aria-live="polite"></div>
       <div class="actions">
@@ -61,7 +667,7 @@
   const state=load();
   const history=[];
   const $=id=>document.getElementById(id);
-  const FULL_TEXT=/lung-cancer-nhi-pathway/i.test(decodeURIComponent(location.pathname))?'nhi-drug-rules.html?v=115.11.23':'健保給付規定查詢.html';
+  const FULL_TEXT=/lung-cancer-nhi-pathway/i.test(decodeURIComponent(location.pathname))?'nhi-drug-rules.html?v=115.11.23＋11/30公告更正':'健保給付規定查詢.html';
   $('fullTop').href=FULL_TEXT;$('fullBottom').href=FULL_TEXT;
 
   const LABELS={
@@ -96,7 +702,7 @@
   function stop(html){return {html,done:true}}
 
   const source=(paras)=>`第九節（條文參照 ${paras}（純數字為 115.9.22 版段落編號））。請以健保署最新公告與完整原文為準。`;
-  function card(title,{indication='',conditions=[],use='',review='',warning='',paras='',ici=false,status='ok'}={}){
+  function card(title,{dose,indication='',conditions=[],use='',review='',warning='',paras='',ici=false,status='ok'}={}){
     return `<details class="therapy"><summary><span>${title}</span></summary><div class="therapy-body"><dl>
       ${indication?`<dt>給付情境</dt><dd>${indication}</dd>`:''}
       ${conditions.length?`<dt>主要條件</dt><dd><ul>${conditions.map(x=>`<li>${x}</li>`).join('')}</ul></dd>`:''}
@@ -104,7 +710,7 @@
       ${review?`<dt>申請與續用</dt><dd>${review}</dd>`:''}
       ${warning?`<dt>重要限制</dt><dd>${warning}</dd>`:''}
       <dt>條文來源</dt><dd class="source">${source(paras)}</dd>
-    </dl>${ici?commonICI():''}</div></details>`;
+    </dl>${ici?commonICI():''}${NhiDose.box(dose)}</div></details>`;
   }
   function commonICI(){return `<details class="common"><summary>免疫治療共同申請條件</summary><ul>
     <li>ECOG performance status ≤1；NYHA Functional Class I 或 II。</li><li>GOT(AST)與 GPT(ALT)皆低於 60 U/L，總膽紅素低於 1.5 mg/dL。</li>
@@ -123,29 +729,29 @@
         html+=question('postOsi','下一層','是否為已切除的 IB–IIIA 期，且具有 EGFR Exon 19 Del 或 Exon 21 L858R？','本路徑限成人非鱗狀 NSCLC。',[['yes','符合',''],['no','不符合','']]);
         if(!picked('postOsi'))return {html};
         if(state.postOsi==='no')return stop(html+no('不符合本條術後適應症。').html);
-        return stop(html+resultState('ok','可核對申請條件','本項自 115/12/1 生效；生效日前不適用。',[card('Osimertinib 單用（術後輔助）',{indication:'IB–IIIA 期非鱗狀 NSCLC，具 EGFR Exon 19 Del 或 Exon 21 L858R。',conditions:['手術切除後 26 週內開始用藥'],use:'自初次處方起至多 3 年。',review:'須事前審查，申請及續用條件依 9.80。',paras:'9.80'})]).html);
+        return stop(html+resultState('ok','可核對申請條件','本項自 115/12/1 生效；生效日前不適用。',[card('Osimertinib 單用（術後輔助）',{dose:'T24',indication:'IB–IIIA 期非鱗狀 NSCLC，具 EGFR Exon 19 Del 或 Exon 21 L858R。',conditions:['手術切除後 26 週內開始用藥'],use:'自初次處方起至多 3 年。',review:'須事前審查，申請及續用條件依 9.80。',paras:'9.80'})]).html);
       }
     }
     html+=ask('size');if(!picked('size'))return {html};html+=ask('node');if(!picked('node'))return {html};if(state.node==='n3')return stop(html+no('N3 不符合目前 nivolumab 術前輔助治療的健保條件。').html);if(state.size==='lt4'&&state.node==='n0')return stop(html+no('腫瘤小於 4 公分且為 N0，未符合「腫瘤 ≥4 公分或 N1／N2」條件。').html);html+=ask('driverResect');if(!picked('driverResect'))return {html};if(state.driverResect==='yes')return stop(html+no('具有 EGFR／ALK driver gene alteration，不符合目前 nivolumab 術前輔助治療的健保給付條件。').html);
     const chemo=state.cancer==='sq'?'含鉑化學治療（鱗狀 NSCLC 適用骨架）':'pemetrexed＋含鉑化學治療（非鱗狀 NSCLC）';
-    return stop(html+resultState('ok','可評估申請','目前選擇符合 nivolumab 術前輔助治療的初步條件。',[card(`Nivolumab＋${chemo}`,{indication:'可切除、腫瘤 ≥4 公分或淋巴結陽性 N1／N2（排除 N3）、無遠端轉移之 NSCLC 術前輔助治療。',conditions:['EGFR／ALK 無異常','健保申請目前不需檢附 PD-L1 檢測報告'],use:'與組織型相符之含鉑化療併用，至多 3 個療程。',review:'須符合免疫檢查點抑制劑事前審查規定。',warning:'本結果僅涵蓋成人路徑。',paras:'9.69.2(2)、9.69.3',ici:true})]).html)}
+    return stop(html+resultState('ok','可評估申請','目前選擇符合 nivolumab 術前輔助治療的初步條件。',[card(`Nivolumab＋${chemo}`,{dose:state.cancer==='sq'?'NeoS':'NeoN',indication:'可切除、腫瘤 ≥4 公分或淋巴結陽性 N1／N2（排除 N3）、無遠端轉移之 NSCLC 術前輔助治療。',conditions:['EGFR／ALK 無異常','健保申請目前不需檢附 PD-L1 檢測報告'],use:'與組織型相符之含鉑化療併用，至多 3 個療程。',review:'須符合免疫檢查點抑制劑事前審查規定。',warning:'本結果僅涵蓋成人路徑。',paras:'9.69.2(2)、9.69.3',ici:true})]).html)}
 
   function stage3(){const scope=state.cancer==='sq'?'EGFR／ALK':'EGFR／ALK／ROS1';let html=ask('driverStage3').replace('依組織型顯示',`本路徑檢核：${scope}`);if(!picked('driverStage3'))return {html};if(state.driverStage3==='yes')return stop(html+no(`具有 ${scope} 中的 driver alteration，不符合目前此 durvalumab 路徑。`).html);html+=ask('pdlStage3');if(!picked('pdlStage3'))return {html};if(state.pdlStage3==='no')return stop(html+no('PD-L1 未達 ≥1%（Ventana SP263），不符合目前 durvalumab 鞏固治療給付條件。').html);
-    return stop(html+resultState('warn','完成條件後可申請','可規劃健保 durvalumab 鞏固治療；病人目前若尚未治療，需先完成下列療程。',[card('Durvalumab 單用（Monotherapy）',{indication:'無法手術切除之第三期 NSCLC，根治性同步化放療後的鞏固治療。',conditions:[`${scope} 無異常`,'PD-L1 ≥1%（Ventana SP263）','完成根治性同步放射治療及至少 2 個療程含鉑化療','同步化放療後疾病未惡化'],use:'單用（Monotherapy），最長給付 12 個月。',review:'須事前審查；申請原因代碼 P015。',warning:'「接受同步化放療且治療後未惡化」是最後申請條件，不是新診斷當下即可確認的條件。',paras:'9.69.1(2)、9.69.3',ici:true})]).html)}
+    return stop(html+resultState('warn','完成條件後可申請','可規劃健保 durvalumab 鞏固治療；病人目前若尚未治療，需先完成下列療程。',[card('Durvalumab 單用（Monotherapy）',{dose:'I09',indication:'無法手術切除之第三期 NSCLC，根治性同步化放療後的鞏固治療。',conditions:[`${scope} 無異常`,'PD-L1 ≥1%（Ventana SP263）','完成根治性同步放射治療及至少 2 個療程含鉑化療','同步化放療後疾病未惡化'],use:'單用（Monotherapy），最長給付 12 個月。',review:'須事前審查；申請原因代碼 P015。',warning:'「接受同步化放療且治療後未惡化」是最後申請條件，不是新診斷當下即可確認的條件。',paras:'9.69.1(2)、9.69.3',ici:true})]).html)}
 
   function metastatic(){if(state.cancer==='sq')return immunePath('');let html=ask('hasDriver');if(!picked('hasDriver'))return {html};if(state.hasDriver==='yes'){html+=ask('gene');if(!picked('gene'))return {html};return driverPath(html)}return immunePath(html)}
-  function driverPath(html){switch(state.gene){case'egfr':return egfr(html);case'alk':return alk(html);case'ros1':return ros1(html);case'met':return stop(html+resultState('ok','可評估申請','目前有 MET exon 14 skipping 對應的標靶給付路徑。',[card('Tepotinib 單用（Monotherapy）',{indication:'MET exon 14 skipping 之轉移性 NSCLC。',conditions:['檢附病理／細胞學及 MET exon 14 skipping 檢測報告'],use:'單用；每日最多 2 錠。',review:'事前審查，每 3 個月再次申請。',warning:'Tepotinib 治療失敗後，同一適應症不得申請相關 PD-1／PD-L1 抑制劑。',paras:'現行 tepotinib 所屬完整條文'})]).html);case'braf':return braf(html);case'ntrk':return ntrk(html);default:return otherDriver(html)}}
+  function driverPath(html){switch(state.gene){case'egfr':return egfr(html);case'alk':return alk(html);case'ros1':return ros1(html);case'met':return stop(html+resultState('ok','可評估申請','目前有 MET exon 14 skipping 對應的標靶給付路徑。',[card('Tepotinib 單用（Monotherapy）',{dose:'T22',indication:'MET exon 14 skipping 之轉移性 NSCLC。',conditions:['檢附病理／細胞學及 MET exon 14 skipping 檢測報告'],use:'單用；每日最多 2 錠。',review:'事前審查，每 3 個月再次申請。',warning:'Tepotinib 治療失敗後，同一適應症不得申請相關 PD-1／PD-L1 抑制劑。',paras:'現行 tepotinib 所屬完整條文'})]).html);case'braf':return braf(html);case'ntrk':return ntrk(html);default:return otherDriver(html)}}
 
-  function egfr(html){const choices=[['first','尚未接受晚期全身治療（第一線）',''],['t790m','既往 EGFR-TKI 後惡化，評估 T790M 第二線',''],['later','其他後線情境','嚴格依給付線別判斷']];html+=question('egfrSetting','下一層','EGFR 治療情境','第一線指未曾接受局部晚期／轉移性疾病的全身治療。',choices);if(!picked('egfrSetting'))return {html};if(state.egfrSetting==='later')return stop(html+none('目前輸入不是明確的第一線或 T790M 第二線條件，系統不向後延伸給付線別。').html);if(state.egfrSetting==='t790m'){html+=question('priorEgfrTki','下一層','是否曾使用 gefitinib、erlotinib、afatinib 或 dacomitinib 後惡化？','',[['yes','是',''],['no','否','']]);if(!picked('priorEgfrTki'))return {html};if(state.priorEgfrTki==='no')return stop(html+no('未符合條文明列的既往 EGFR-TKI 治療條件。').html);html+=question('t790m','下一層','是否檢出 EGFR T790M？','',[['yes','是',''],['no','否','']]);if(!picked('t790m'))return {html};if(state.t790m==='no')return stop(html+no('未檢出 T790M，不符合 osimertinib／aumolertinib 第二線路徑。').html);return stop(html+resultState('ok','可評估申請','符合 T790M 後第二線路徑的初步條件。',[card('Osimertinib 單用（Monotherapy）',{indication:'既往指定 EGFR-TKI 後惡化且 EGFR T790M 陽性。',conditions:['健保限定第二線使用'],use:'單用。',warning:'不可延伸為第三線給付；是否個案送審由醫師判斷。',paras:'1454–1464'}),card('Aumolertinib 單用（Monotherapy）',{indication:'既往指定 EGFR-TKI 後惡化且 EGFR T790M 陽性。',conditions:['健保限定第二線使用'],use:'單用。',warning:'與 osimertinib 僅得擇一；除不耐受外不得互換。',paras:'2277–2288'})]).html)}
+  function egfr(html){const choices=[['first','尚未接受晚期全身治療（第一線）',''],['t790m','既往 EGFR-TKI 後惡化，評估 T790M 第二線',''],['later','其他後線情境','嚴格依給付線別判斷']];html+=question('egfrSetting','下一層','EGFR 治療情境','第一線指未曾接受局部晚期／轉移性疾病的全身治療。',choices);if(!picked('egfrSetting'))return {html};if(state.egfrSetting==='later')return stop(html+none('目前輸入不是明確的第一線或 T790M 第二線條件，系統不向後延伸給付線別。').html);if(state.egfrSetting==='t790m'){html+=question('priorEgfrTki','下一層','是否曾使用 gefitinib、erlotinib、afatinib 或 dacomitinib 後惡化？','',[['yes','是',''],['no','否','']]);if(!picked('priorEgfrTki'))return {html};if(state.priorEgfrTki==='no')return stop(html+no('未符合條文明列的既往 EGFR-TKI 治療條件。').html);html+=question('t790m','下一層','是否檢出 EGFR T790M？','',[['yes','是',''],['no','否','']]);if(!picked('t790m'))return {html};if(state.t790m==='no')return stop(html+no('未檢出 T790M，不符合 osimertinib／aumolertinib 第二線路徑。').html);return stop(html+resultState('ok','可評估申請','符合 T790M 後第二線路徑的初步條件。',[card('Osimertinib 單用（Monotherapy）',{dose:'T08',indication:'既往指定 EGFR-TKI 後惡化且 EGFR T790M 陽性。',conditions:['健保限定第二線使用'],use:'單用。',warning:'不可延伸為第三線給付；是否個案送審由醫師判斷。',paras:'1454–1464'}),card('Aumolertinib 單用（Monotherapy）',{dose:'T09',indication:'既往指定 EGFR-TKI 後惡化且 EGFR T790M 陽性。',conditions:['健保限定第二線使用'],use:'單用。',warning:'與 osimertinib 僅得擇一；除不耐受外不得互換。',paras:'2277–2288'})]).html)}
     html+=question('isAdenoEgfr','下一層','病理是否確認為肺腺癌？','現行多數 EGFR-TKI 第一線條文明載肺腺癌；第一層的「非鱗狀」不能直接替代此條件。',[['yes','是，肺腺癌',''],['no','否','']]);if(!picked('isAdenoEgfr'))return {html};if(state.isAdenoEgfr==='no')return stop(html+no('未確認肺腺癌，不顯示目前 EGFR-TKI 第一線給付路徑。').html);
-    html+=question('egfrType','下一層','EGFR alteration 類型','',[['classic','Exon 19 deletion／Exon 21 L858R',''],['other','其他 EGFR-TK mutation',''],['ex20','Exon 20 insertion','']]);if(!picked('egfrType'))return {html};if(state.egfrType==='ex20')return stop(html+resultState('ok','可評估申請','符合 EGFR exon 20 insertion 第一線特殊路徑的初步條件。',[card('Amivantamab＋carboplatin＋pemetrexed',{indication:'EGFR exon 20 insertion 之局部晚期或轉移性 NSCLC 第一線。',conditions:['尚未接受晚期疾病全身治療','依條文檢附基因檢測'],use:'合併治療（Combination therapy）；療程與維持方式依完整條文。',review:'須事前審查。',paras:'現行 amivantamab 所屬完整條文'})]).html);
-    if(state.egfrType==='other')return stop(html+resultState('ok','可評估申請','其他 EGFR-TK mutation 的第一線選項不得套用 Ex19 deletion／L858R 專屬條件。',[card('Gefitinib／Erlotinib／Afatinib 單用（擇一）',{indication:'具有 EGFR-TK gene mutation 之局部晚期或轉移性 NSCLC 第一線。',conditions:['Afatinib 此處適用 EGFR-TK gene mutation，不限 Ex19 deletion／L858R'],use:'單用（Monotherapy），三者擇一。',warning:'除不耐受外不得互換；不顯示 osimertinib、aumolertinib 或 dacomitinib。',paras:'211–223、288–305、545–558'})]).html);
-    html+=question('brainMet','下一層','是否有腦轉移？','此題會影響 dacomitinib 與特定合併方案。',[['yes','有',''],['no','無','']]);if(!picked('brainMet'))return {html};const cards=[card('Gefitinib／Erlotinib／Afatinib／Osimertinib／Aumolertinib（擇一）',{indication:'EGFR Exon 19 deletion 或 Exon 21 L858R 之局部晚期或轉移性 NSCLC 第一線。',conditions:['未曾接受晚期疾病全身治療'],use:'單用（Monotherapy），擇一使用。',warning:'除不耐受外不得互換。',paras:'211–223、288–305、545–558、1454–1464、2277–2288'})];if(state.brainMet==='no')cards.push(card('Dacomitinib 單用（Monotherapy）',{indication:'EGFR Exon 19 deletion／L858R 且無腦轉移（non-CNS）之局部晚期或轉移性肺腺癌第一線。',conditions:['需確認肺腺癌','無腦轉移'],use:'單用。',warning:'與其他第一線 EGFR-TKI 擇一。',paras:'1487–1493'}));if(state.brainMet==='yes')cards.push(card('Erlotinib＋bevacizumab',{indication:'EGFR Exon 21 L858R 且有無法手術切除腦轉移之第四期非鱗狀 NSCLC。',conditions:['僅 L858R；Exon 19 deletion 不適用此合併路徑'],use:'合併治療（Combination therapy）。',paras:'現行 erlotinib／bevacizumab 所屬條文'}));return stop(html+resultState('ok','可評估申請','以下為目前條件可進一步核對的第一線 EGFR 路徑；健保藥物原則擇一。',cards).html)}
+    html+=question('egfrType','下一層','EGFR alteration 類型','',[['classic','Exon 19 deletion／Exon 21 L858R',''],['other','其他 EGFR-TK mutation',''],['ex20','Exon 20 insertion','']]);if(!picked('egfrType'))return {html};if(state.egfrType==='ex20')return stop(html+resultState('ok','可評估申請','符合 EGFR exon 20 insertion 第一線特殊路徑的初步條件。',[card('Amivantamab＋carboplatin＋pemetrexed',{dose:'T10',indication:'EGFR exon 20 insertion 之局部晚期或轉移性 NSCLC 第一線。',conditions:['尚未接受晚期疾病全身治療','依條文檢附基因檢測'],use:'合併治療（Combination therapy）；療程與維持方式依完整條文。',review:'須事前審查。',paras:'現行 amivantamab 所屬完整條文'})]).html);
+    if(state.egfrType==='other')return stop(html+resultState('ok','可評估申請','其他 EGFR-TK mutation 的第一線選項不得套用 Ex19 deletion／L858R 專屬條件。',[card('Gefitinib／Erlotinib／Afatinib 單用（擇一）',{dose:'T01 T02 T03',indication:'具有 EGFR-TK gene mutation 之局部晚期或轉移性 NSCLC 第一線。',conditions:['Afatinib 此處適用 EGFR-TK gene mutation，不限 Ex19 deletion／L858R'],use:'單用（Monotherapy），三者擇一。',warning:'除不耐受外不得互換；不顯示 osimertinib、aumolertinib 或 dacomitinib。',paras:'211–223、288–305、545–558'})]).html);
+    html+=question('brainMet','下一層','是否有腦轉移？','此題會影響 dacomitinib 與特定合併方案。',[['yes','有',''],['no','無','']]);if(!picked('brainMet'))return {html};const cards=[card('Gefitinib／Erlotinib／Afatinib／Osimertinib／Aumolertinib（擇一）',{dose:'T01 T02 T03 T04 T05',indication:'EGFR Exon 19 deletion 或 Exon 21 L858R 之局部晚期或轉移性 NSCLC 第一線。',conditions:['未曾接受晚期疾病全身治療'],use:'單用（Monotherapy），擇一使用。',warning:'除不耐受外不得互換。',paras:'211–223、288–305、545–558、1454–1464、2277–2288'})];if(state.brainMet==='no')cards.push(card('Dacomitinib 單用（Monotherapy）',{dose:'T06',indication:'EGFR Exon 19 deletion／L858R 且無腦轉移（non-CNS）之局部晚期或轉移性肺腺癌第一線。',conditions:['需確認肺腺癌','無腦轉移'],use:'單用。',warning:'與其他第一線 EGFR-TKI 擇一。',paras:'1487–1493'}));if(state.brainMet==='yes')cards.push(card('Erlotinib＋bevacizumab',{dose:'T07',indication:'EGFR Exon 21 L858R 且有無法手術切除腦轉移之第四期非鱗狀 NSCLC。',conditions:['僅 L858R；Exon 19 deletion 不適用此合併路徑'],use:'合併治療（Combination therapy）。',paras:'現行 erlotinib／bevacizumab 所屬條文'}));return stop(html+resultState('ok','可評估申請','以下為目前條件可進一步核對的第一線 EGFR 路徑；健保藥物原則擇一。',cards).html)}
 
-  function alk(html){html+=question('alkSetting','下一層','ALK 治療情境','新開始治療不列 crizotinib 第一線祖父條款。',[['new','新診斷、第一線',''],['postCriz','Crizotinib 後惡化',''],['post2g','Ceritinib／alectinib／brigatinib 後惡化',''],['postLor','Lorlatinib 後惡化','']]);if(!picked('alkSetting'))return {html};if(state.alkSetting==='postLor')return stop(html+none('Lorlatinib 惡化後，目前沒有下一個相符的 ALK-TKI 健保路徑。').html);let cards=[];if(state.alkSetting==='new')cards=[card('Ceritinib／Alectinib／Brigatinib／Lorlatinib（擇一）',{indication:'ALK 陽性之晚期 NSCLC 第一線。',use:'單用（Monotherapy），擇一使用。',review:'事前審查，每 3 個月再次申請。',warning:'除嚴重不良反應或不耐受外不得互換；crizotinib 第一線僅保留 113/9/1 前已核准個案。',paras:'600–608、736–750、1466–1485'})];if(state.alkSetting==='postCriz')cards=[card('Brigatinib 單用（Monotherapy）',{indication:'ALK 陽性 NSCLC 使用 crizotinib 後惡化。',use:'單用。',review:'事前審查，每 3 個月再次申請。',paras:'1466–1485'})];if(state.alkSetting==='post2g')cards=[card('Lorlatinib 單用（Monotherapy）',{indication:'使用 ceritinib、alectinib 或 brigatinib 後惡化的 ALK 陽性 NSCLC。',use:'單用。',review:'事前審查，每 3 個月再次申請。',warning:'結果依「既往使用藥物」呈現，不自行改寫成未明載的線別。',paras:'1466–1485'})];return stop(html+resultState('ok','可評估申請','找到符合所選既往治療的 ALK 給付路徑。',cards).html)}
-  function ros1(html){html+=question('rosSetting','下一層','ROS1 治療情境','',[['new','未使用過 ROS1 標靶治療',''],['post','Crizotinib 或 entrectinib 後惡化',''],['postRepo','Repotrectinib 後惡化','']]);if(!picked('rosSetting'))return {html};if(state.rosSetting==='postRepo')return stop(html+none('Repotrectinib 惡化後，目前沒有下一個相符的 ROS1 標靶給付路徑。').html);const cards=state.rosSetting==='new'?[card('Crizotinib／Entrectinib 單用（擇一）',{indication:'ROS1 陽性之晚期 NSCLC。',use:'單用（Monotherapy），二者擇一。',review:'事前審查，每 3 個月再次申請。',warning:'除嚴重不良反應或不耐受外不得互換。',paras:'600–608、1633–1639'})]:[card('Repotrectinib 單用（Monotherapy）',{indication:'ROS1 陽性 NSCLC 使用 crizotinib 或 entrectinib 後疾病惡化。',use:'單用。',review:'事前審查並依條文追蹤影像。',warning:'條文未明載因 repotrectinib 不耐受可換回先前藥物。',paras:'2221–2226'})];return stop(html+resultState('ok','可評估申請','找到符合所選既往治療的 ROS1 給付路徑。',cards).html)}
-  function braf(html){html+=question('brafStage4','下一層','目前是否為轉移性第四期？','',[['yes','是',''],['no','否','']]);if(!picked('brafStage4'))return {html};if(state.brafStage4==='no')return stop(html+no('目前 BRAF V600E 合併標靶路徑限轉移性第四期。').html);html+=question('brafPrior','下一層','是否已接受第一線含鉑化療並疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('brafPrior'))return {html};if(state.brafPrior==='no')return stop(html+no('未符合「第一線含鉑化療後惡化」的第二線條件。').html);return stop(html+resultState('ok','可評估申請','符合 BRAF V600E 嚴格第二線路徑的初步條件。',[card('Dabrafenib＋Trametinib',{indication:'BRAF V600E、轉移性第四期 NSCLC，第一線含鉑化療後惡化。',use:'合併治療（Combination therapy），健保限定第二線。',review:'事前審查，每 3 個月再次申請。',warning:'治療失敗後，同一適應症不得申請相關免疫檢查點抑制劑。',paras:'1616–1628'})]).html)}
-  function ntrk(html){let choices=[['noChemo','不適合接受化學治療',''],['acquired','EGFR-TKI 後產生 NTRK fusion 抗藥','']];if(state.cancer==='sq')choices.splice(1,0,['postPlatinum','含鉑治療後失敗／惡化','']);else choices.splice(1,0,['adeno2','肺腺癌接受含鉑及 taxane 共二線以上後失敗／惡化','']);html+=question('ntrkSetting','下一層','NTRK fusion 對應的特殊情境','NTRK fusion 陽性本身不足以直接符合給付。',choices);if(!picked('ntrkSetting'))return {html};const map={noChemo:'不適合接受化學治療，且無合適替代療法（含免疫治療）。',postPlatinum:'鱗狀 NSCLC 接受含鉑治療後失敗或惡化。',adeno2:'肺腺癌已接受含鉑及 docetaxel／paclitaxel 共二線以上後失敗或惡化。',acquired:'EGFR 突變 NSCLC 使用至少一種 anti-EGFR TKI 後，產生後天 NTRK fusion 抗藥。'};return stop(html+resultState('ok','可評估申請','NTRK 為特殊條件路徑，須逐項核對。',[card('Larotrectinib 單用（Monotherapy）',{indication:map[state.ntrkSetting],conditions:['確認 NTRK fusion，且無已知後天抗藥突變','轉移性或手術可能造成嚴重 morbidity','依所選路徑確認 EGFR／ALK／ROS1 排除條件與既往治療'],use:'單用。',review:'事前審查，每 12 週再次申請。',warning:'不得僅因 NTRK fusion 陽性即判定符合；須完整符合對應 I–IV 路徑。',paras:'1669–1696'})]).html)}
+  function alk(html){html+=question('alkSetting','下一層','ALK 治療情境','新開始治療不列 crizotinib 第一線祖父條款。',[['new','新診斷、第一線',''],['postCriz','Crizotinib 後惡化',''],['post2g','Ceritinib／alectinib／brigatinib 後惡化',''],['postLor','Lorlatinib 後惡化','']]);if(!picked('alkSetting'))return {html};if(state.alkSetting==='postLor')return stop(html+none('Lorlatinib 惡化後，目前沒有下一個相符的 ALK-TKI 健保路徑。').html);let cards=[];if(state.alkSetting==='new')cards=[card('Ceritinib／Alectinib／Brigatinib／Lorlatinib（擇一）',{dose:'T14 T11 T12 T13',indication:'ALK 陽性之晚期 NSCLC 第一線。',use:'單用（Monotherapy），擇一使用。',review:'事前審查，每 3 個月再次申請。',warning:'除嚴重不良反應或不耐受外不得互換；crizotinib 第一線僅保留 113/9/1 前已核准個案。',paras:'600–608、736–750、1466–1485'})];if(state.alkSetting==='postCriz')cards=[card('Brigatinib 單用（Monotherapy）',{dose:'T16',indication:'ALK 陽性 NSCLC 使用 crizotinib 後惡化。',use:'單用。',review:'事前審查，每 3 個月再次申請。',paras:'1466–1485'})];if(state.alkSetting==='post2g')cards=[card('Lorlatinib 單用（Monotherapy）',{dose:'T17',indication:'使用 ceritinib、alectinib 或 brigatinib 後惡化的 ALK 陽性 NSCLC。',use:'單用。',review:'事前審查，每 3 個月再次申請。',warning:'結果依「既往使用藥物」呈現，不自行改寫成未明載的線別。',paras:'1466–1485'})];return stop(html+resultState('ok','可評估申請','找到符合所選既往治療的 ALK 給付路徑。',cards).html)}
+  function ros1(html){html+=question('rosSetting','下一層','ROS1 治療情境','',[['new','未使用過 ROS1 標靶治療',''],['post','Crizotinib 或 entrectinib 後惡化',''],['postRepo','Repotrectinib 後惡化','']]);if(!picked('rosSetting'))return {html};if(state.rosSetting==='postRepo')return stop(html+none('Repotrectinib 惡化後，目前沒有下一個相符的 ROS1 標靶給付路徑。').html);const cards=state.rosSetting==='new'?[card('Crizotinib／Entrectinib 單用（擇一）',{dose:'T18 T19',indication:'ROS1 陽性之晚期 NSCLC。',use:'單用（Monotherapy），二者擇一。',review:'事前審查，每 3 個月再次申請。',warning:'除嚴重不良反應或不耐受外不得互換。',paras:'600–608、1633–1639'})]:[card('Repotrectinib 單用（Monotherapy）',{dose:'T20',indication:'ROS1 陽性 NSCLC 使用 crizotinib 或 entrectinib 後疾病惡化。',use:'單用。',review:'事前審查並依條文追蹤影像。',warning:'條文未明載因 repotrectinib 不耐受可換回先前藥物。',paras:'2221–2226'})];return stop(html+resultState('ok','可評估申請','找到符合所選既往治療的 ROS1 給付路徑。',cards).html)}
+  function braf(html){html+=question('brafStage4','下一層','目前是否為轉移性第四期？','',[['yes','是',''],['no','否','']]);if(!picked('brafStage4'))return {html};if(state.brafStage4==='no')return stop(html+no('目前 BRAF V600E 合併標靶路徑限轉移性第四期。').html);html+=question('brafPrior','下一層','是否已接受第一線含鉑化療並疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('brafPrior'))return {html};if(state.brafPrior==='no')return stop(html+no('未符合「第一線含鉑化療後惡化」的第二線條件。').html);return stop(html+resultState('ok','可評估申請','符合 BRAF V600E 嚴格第二線路徑的初步條件。',[card('Dabrafenib＋Trametinib',{dose:'T21',indication:'BRAF V600E、轉移性第四期 NSCLC，第一線含鉑化療後惡化。',use:'合併治療（Combination therapy），健保限定第二線。',review:'事前審查，每 3 個月再次申請。',warning:'治療失敗後，同一適應症不得申請相關免疫檢查點抑制劑。',paras:'1616–1628'})]).html)}
+  function ntrk(html){let choices=[['noChemo','不適合接受化學治療',''],['acquired','EGFR-TKI 後產生 NTRK fusion 抗藥','']];if(state.cancer==='sq')choices.splice(1,0,['postPlatinum','含鉑治療後失敗／惡化','']);else choices.splice(1,0,['adeno2','肺腺癌接受含鉑及 taxane 共二線以上後失敗／惡化','']);html+=question('ntrkSetting','下一層','NTRK fusion 對應的特殊情境','NTRK fusion 陽性本身不足以直接符合給付。',choices);if(!picked('ntrkSetting'))return {html};const map={noChemo:'不適合接受化學治療，且無合適替代療法（含免疫治療）。',postPlatinum:'鱗狀 NSCLC 接受含鉑治療後失敗或惡化。',adeno2:'肺腺癌已接受含鉑及 docetaxel／paclitaxel 共二線以上後失敗或惡化。',acquired:'EGFR 突變 NSCLC 使用至少一種 anti-EGFR TKI 後，產生後天 NTRK fusion 抗藥。'};return stop(html+resultState('ok','可評估申請','NTRK 為特殊條件路徑，須逐項核對。',[card('Larotrectinib 單用（Monotherapy）',{dose:'T23',indication:map[state.ntrkSetting],conditions:['確認 NTRK fusion，且無已知後天抗藥突變','轉移性或手術可能造成嚴重 morbidity','依所選路徑確認 EGFR／ALK／ROS1 排除條件與既往治療'],use:'單用。',review:'事前審查，每 12 週再次申請。',warning:'不得僅因 NTRK fusion 陽性即判定符合；須完整符合對應 I–IV 路徑。',paras:'1669–1696'})]).html)}
   function otherDriver(html){if(state.cancer==='sq')return immunePath(html);html=geneNegativeQuestion(html,'keyNegative','EGFR／ALK／ROS1','已知其他 driver alteration 不等於已排除 EGFR／ALK／ROS1；本題只確認免疫治療明列的基因條件。');if(!picked('keyNegative'))return {html};if(state.keyNegative==='no')return stop(html+none('尚未符合非鱗狀 NSCLC 免疫治療的 EGFR／ALK／ROS1 排除條件。').html);return immunePath(html)}
 
   function immunePath(html){let lines=[['first','第一線',''],['second','第二線',''],['third','第三線',''],['later','第四線以上','']];if(state.cancer==='nonSq')lines.splice(1,0,['maintenance','第一線含鉑化療後維持治療','僅特定 SD 情境']);html+=question('line','下一層','目前治療線別／情境','系統嚴格依健保明載線別，不將第二線條件延伸至第三線。',lines);if(!picked('line'))return {html};return state.cancer==='sq'?sqImmune(html):nonSqImmune(html)}
@@ -154,24 +760,24 @@
   function pdlQuestion(html,key='pdl',includeNivolumab=false,includeTislelizumab=false){const choices=[['high22','TPS ≥50%（22C3／SP263）',''],['high142','TC ≥50% 或 IC ≥10%（SP142）',''],['mid22','TPS 1–49%（22C3／SP263）',''],['low','未達上述門檻或未檢測','']];if(includeNivolumab)choices.splice(2,0,['highNivo','TC ≥50%（nivolumab 對應條件）','']);if(includeTislelizumab)choices.splice(2,0,['highTisle','TC ≥50%（tislelizumab 對應條件）','']);html+=question(key,'下一層','PD-L1 檢測結果','請依報告使用的平台與評分方式選擇；不同評分方式不得互相代用。',choices);return html}
   function nonSqImmune(html){
     if(state.line==='later')return stop(html+none('非鱗狀 NSCLC 第四線以上目前沒有本系統建模的特殊給付路徑。').html);
-    if(state.line==='maintenance'){html+=question('maintenanceSD','下一層','完成 4 個療程含鉑化療後，最佳療效是否為疾病穩定（SD）？','此路徑不以 PR／CR 代替 SD。',[['yes','是，SD',''],['no','否','']]);if(!picked('maintenanceSD'))return {html};if(state.maintenanceSD==='no')return stop(html+no('未符合此 erlotinib 維持治療路徑明載的 SD 條件。').html);return stop(html+resultState('ok','可評估申請','符合特定第一線後維持治療路徑。',[card('Erlotinib 單用（Monotherapy）',{indication:'肺腺癌完成 4 個療程含鉑化療後為疾病穩定（SD）的維持治療。',conditions:['不要求 EGFR mutation'],use:'單用。',paras:'9.23、9.24'})]).html)}
-    if(state.line==='second'){html+=question('secondPrior','下一層','是否符合既往化療條件並已疾病惡化？','第一線含鉑化療；或年齡 ≥70 歲接受第一線化療。',[['yes','是',''],['no','否','']]);if(!picked('secondPrior'))return {html};if(state.secondPrior==='no')return stop(html+no('未符合第二線 gefitinib／erlotinib 的既往化療條件。').html);return stop(html+resultState('ok','可評估申請','非鱗狀 NSCLC 此處沒有第 9.69 節第二線免疫路徑；仍有下列特殊路徑。',[card('Gefitinib／Erlotinib 單用（擇一）',{indication:'肺腺癌第一線含鉑化療後惡化；或 ≥70 歲第一線化療後惡化。',conditions:['不要求 EGFR mutation'],use:'單用（Monotherapy），擇一。',paras:'9.23、9.24'})]).html)}
-    if(state.line==='third'){html+=question('isAdeno','下一層','是否確認為肺腺癌？','第三線條文明載肺腺癌。',[['yes','是',''],['no','否','']]);if(!picked('isAdeno'))return {html};if(state.isAdeno==='no')return stop(html+none('未確認肺腺癌，不顯示此第三線特殊路徑。').html);html+=question('thirdPrior','下一層','是否已接受第一線含鉑化療及第二線 docetaxel／paclitaxel，且疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('thirdPrior'))return {html};if(state.thirdPrior==='no')return stop(html+no('未符合第三線明載的既往治療順序。').html);html=pdlQuestion(html,'pdl3',true,true);if(!picked('pdl3'))return {html};let cards=[card('Erlotinib 單用（Monotherapy）',{indication:'肺腺癌完成指定前兩線治療並惡化後的第三線。',conditions:['不要求 EGFR mutation'],use:'單用；健保嚴格限定第三線。',paras:'9.24'})];if(state.pdl3==='high22')cards.push(card('Pembrolizumab 單用（Monotherapy）',{indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TPS ≥50%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.pdl3==='highNivo')cards.push(card('Nivolumab 單用（Monotherapy）',{indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TC ≥50%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.pdl3==='highTisle')cards.push(card('Tislelizumab 單用（Monotherapy）',{indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TC ≥50%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.pdl3==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TC ≥50% 或 IC ≥10%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','第三線的免疫藥物依 PD-L1 平台與門檻分別顯示。',cards).html)}
+    if(state.line==='maintenance'){html+=question('maintenanceSD','下一層','完成 4 個療程含鉑化療後，最佳療效是否為疾病穩定（SD）？','此路徑不以 PR／CR 代替 SD。',[['yes','是，SD',''],['no','否','']]);if(!picked('maintenanceSD'))return {html};if(state.maintenanceSD==='no')return stop(html+no('未符合此 erlotinib 維持治療路徑明載的 SD 條件。').html);return stop(html+resultState('ok','可評估申請','符合特定第一線後維持治療路徑。',[card('Erlotinib 單用（Monotherapy）',{dose:'L04',indication:'肺腺癌完成 4 個療程含鉑化療後為疾病穩定（SD）的維持治療。',conditions:['不要求 EGFR mutation'],use:'單用。',paras:'9.23、9.24'})]).html)}
+    if(state.line==='second'){html+=question('secondPrior','下一層','是否符合既往化療條件並已疾病惡化？','第一線含鉑化療；或年齡 ≥70 歲接受第一線化療。',[['yes','是',''],['no','否','']]);if(!picked('secondPrior'))return {html};if(state.secondPrior==='no')return stop(html+no('未符合第二線 gefitinib／erlotinib 的既往化療條件。').html);return stop(html+resultState('ok','可評估申請','非鱗狀 NSCLC 此處沒有第 9.69 節第二線免疫路徑；仍有下列特殊路徑。',[card('Gefitinib／Erlotinib 單用（擇一）',{dose:'L01 L02',indication:'肺腺癌第一線含鉑化療後惡化；或 ≥70 歲第一線化療後惡化。',conditions:['不要求 EGFR mutation'],use:'單用（Monotherapy），擇一。',paras:'9.23、9.24'})]).html)}
+    if(state.line==='third'){html+=question('isAdeno','下一層','是否確認為肺腺癌？','第三線條文明載肺腺癌。',[['yes','是',''],['no','否','']]);if(!picked('isAdeno'))return {html};if(state.isAdeno==='no')return stop(html+none('未確認肺腺癌，不顯示此第三線特殊路徑。').html);html+=question('thirdPrior','下一層','是否已接受第一線含鉑化療及第二線 docetaxel／paclitaxel，且疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('thirdPrior'))return {html};if(state.thirdPrior==='no')return stop(html+no('未符合第三線明載的既往治療順序。').html);html=pdlQuestion(html,'pdl3',true,true);if(!picked('pdl3'))return {html};let cards=[card('Erlotinib 單用（Monotherapy）',{dose:'L03',indication:'肺腺癌完成指定前兩線治療並惡化後的第三線。',conditions:['不要求 EGFR mutation'],use:'單用；健保嚴格限定第三線。',paras:'9.24'})];if(state.pdl3==='high22')cards.push(card('Pembrolizumab 單用（Monotherapy）',{dose:'PL',indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TPS ≥50%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.pdl3==='highNivo')cards.push(card('Nivolumab 單用（Monotherapy）',{dose:'NN',indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TC ≥50%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.pdl3==='highTisle')cards.push(card('Tislelizumab 單用（Monotherapy）',{dose:'TL',indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TC ≥50%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.pdl3==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{dose:'AL',indication:'肺腺癌第三線，EGFR／ALK／ROS1 原生型且 TC ≥50% 或 IC ≥10%。',use:'單用。',review:'事前審查；P012。',paras:'9.69.1(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','第三線的免疫藥物依 PD-L1 平台與門檻分別顯示。',cards).html)}
     html=iciUseQuestion(html,'nonSqIciUse');if(!picked('nonSqIciUse'))return {html};
-    if(state.nonSqIciUse==='mono'){html=pdlQuestion(html,'nonSqPdlMono');if(!picked('nonSqPdlMono'))return {html};let cards=[];if(state.nonSqPdlMono==='high22')cards.push(card('Pembrolizumab 或 Cemiplimab 單用（擇一）',{indication:'EGFR／ALK／ROS1 無異常且 TPS ≥50% 的轉移性非鱗狀 NSCLC 第一線。',use:'單用（Monotherapy）。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.nonSqPdlMono==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{indication:'EGFR／ALK／ROS1 無異常且 TC ≥50% 或 IC ≥10% 的轉移性非鱗狀 NSCLC 第一線。',use:'單用。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(!cards.length)return stop(html+none('PD-L1 未達目前非鱗狀 NSCLC 第一線免疫單用門檻。').html);return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.1 的單獨使用方案。',cards).html)}
-    html=pdlQuestion(html,'nonSqPdlCombo',false,true);if(!picked('nonSqPdlCombo'))return {html};let cards=[card('Pembrolizumab＋pemetrexed＋platinum',{indication:'EGFR／ALK／ROS1 無異常之轉移性非鱗狀 NSCLC 第一線。',conditions:['不需以 PD-L1 高表現作為給付門檻','Pemetrexed 限健保條文明列品項'],use:'併用化學治療。',review:'事前審查；P013。',paras:'9.69.2(2)、9.69.3',ici:true}),card('Atezolizumab＋bevacizumab＋carboplatin＋paclitaxel',{indication:'EGFR／ALK／ROS1 無異常之轉移性非鱗狀 NSCLC 第一線。',conditions:['不需檢附 PD-L1 報告'],use:'併用治療。',review:'事前審查；P013。',paras:'9.69.2(2)、9.69.3',ici:true})];cards.push(card('Nivolumab＋Ipilimumab＋pemetrexed＋含鉑化療',{indication:'轉移性非鱗狀 NSCLC 第一線、EGFR／ALK／ROS-1 均無異常。',conditions:['不需檢附 PD-L1 報告'],use:'化療併用 2 個週期；其餘依完整條文。',review:'事前審查；115/12/1 生效，生效日前不適用。',paras:'9.69.2(2)、9.69.3',ici:true}));if(state.nonSqPdlCombo==='highTisle')cards.push(card('Tislelizumab＋pemetrexed＋platinum',{indication:'EGFR／ALK／ROS1 無異常且 PD-L1 TC ≥50% 之轉移性非鱗狀 NSCLC 第一線。',conditions:['Ventana SP263','Pemetrexed 限健保條文明列品項'],use:'併用化學治療。',review:'事前審查；P013；自 115/10/1 生效。',paras:'9.69.2(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.2 的併用方案；各藥物的 PD-L1 條件分別判斷。',cards).html)
+    if(state.nonSqIciUse==='mono'){html=pdlQuestion(html,'nonSqPdlMono');if(!picked('nonSqPdlMono'))return {html};let cards=[];if(state.nonSqPdlMono==='high22')cards.push(card('Pembrolizumab 或 Cemiplimab 單用（擇一）',{dose:'P1 C1',indication:'EGFR／ALK／ROS1 無異常且 TPS ≥50% 的轉移性非鱗狀 NSCLC 第一線。',use:'單用（Monotherapy）。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.nonSqPdlMono==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{dose:'A1',indication:'EGFR／ALK／ROS1 無異常且 TC ≥50% 或 IC ≥10% 的轉移性非鱗狀 NSCLC 第一線。',use:'單用。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(!cards.length)return stop(html+none('PD-L1 未達目前非鱗狀 NSCLC 第一線免疫單用門檻。').html);return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.1 的單獨使用方案。',cards).html)}
+    html=pdlQuestion(html,'nonSqPdlCombo',false,true);if(!picked('nonSqPdlCombo'))return {html};let cards=[card('Pembrolizumab＋pemetrexed＋platinum',{dose:'I04',indication:'EGFR／ALK／ROS1 無異常之轉移性非鱗狀 NSCLC 第一線。',conditions:['不需以 PD-L1 高表現作為給付門檻','Pemetrexed 限健保條文明列品項'],use:'併用化學治療。',review:'事前審查；P013。',paras:'9.69.2(2)、9.69.3',ici:true}),card('Atezolizumab＋bevacizumab＋carboplatin＋paclitaxel',{dose:'I06',indication:'EGFR／ALK／ROS1 無異常之轉移性非鱗狀 NSCLC 第一線。',conditions:['不需檢附 PD-L1 報告'],use:'併用治療。',review:'事前審查；P013。',paras:'9.69.2(2)、9.69.3',ici:true})];cards.push(card('Nivolumab＋Ipilimumab＋pemetrexed＋含鉑化療',{dose:'I15',indication:'轉移性非鱗狀 NSCLC 第一線、EGFR／ALK／ROS-1 均無異常。',conditions:['不需檢附 PD-L1 報告','Pemetrexed 限 Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos（115/11/30 更正）'],use:'化療併用 2 個週期；其餘依完整條文。',review:'事前審查；115/12/1 生效，生效日前不適用。',paras:'9.69.2(2)、9.69.3',ici:true}));if(state.nonSqPdlCombo==='highTisle')cards.push(card('Tislelizumab＋pemetrexed＋platinum',{dose:'I05',indication:'EGFR／ALK／ROS1 無異常且 PD-L1 TC ≥50% 之轉移性非鱗狀 NSCLC 第一線。',conditions:['Ventana SP263','Pemetrexed 限健保條文明列品項'],use:'併用化學治療。',review:'事前審查；P013；自 115/10/1 生效。',paras:'9.69.2(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.2 的併用方案；各藥物的 PD-L1 條件分別判斷。',cards).html)
   }
   function sqImmune(html){
     if(state.line==='later')return stop(html+none('鱗狀 NSCLC 第四線以上目前沒有本系統建模的特殊給付路徑。').html);
-    if(state.line==='third'){html+=question('sqThirdPrior','下一層','是否已接受第一線含鉑化療及第二線 docetaxel／paclitaxel，且疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('sqThirdPrior'))return {html};if(state.sqThirdPrior==='no')return stop(html+no('未符合 erlotinib 第三線明載的既往治療順序。').html);return stop(html+resultState('ok','可評估申請','鱗狀 NSCLC 第三線沒有第 9.69 節免疫給付路徑；目前可核對 erlotinib。',[card('Erlotinib 單用（Monotherapy）',{indication:'鱗狀 NSCLC 完成指定前兩線治療並惡化後的第三線。',conditions:['不要求 EGFR mutation'],use:'單用；健保限定第三線。',paras:'9.24'})]).html)}
-    if(state.line==='second'){html+=question('sqSecondPrior','下一層','是否已接受第一線含鉑化療並疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('sqSecondPrior'))return {html};if(state.sqSecondPrior==='no')return stop(html+no('未符合鱗狀 NSCLC 第二線特殊路徑的既往治療條件。').html);html=geneNegativeQuestion(html,'sqGene2','EGFR／ALK','免疫單用第二線要求 EGFR／ALK 原生型；afatinib 第二線不要求 EGFR mutation。');if(!picked('sqGene2'))return {html};let cards=[card('Afatinib 單用（Monotherapy）',{indication:'鱗狀 NSCLC 第一線含鉑化療後惡化的第二線。',conditions:['不要求 EGFR mutation'],use:'單用；健保限定第二線。',paras:'9.24'})];if(state.sqGene2==='no')return stop(html+resultState('ok','可評估非免疫路徑','未符合免疫單用的 EGFR／ALK 排除條件；仍可核對 afatinib 第二線。',cards).html);html=pdlQuestion(html,'sqPdl2',true,true);if(!picked('sqPdl2'))return {html};if(state.sqPdl2==='high22')cards.push(card('Pembrolizumab 單用（Monotherapy）',{indication:'EGFR／ALK 原生型且 TPS ≥50% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdl2==='highNivo')cards.push(card('Nivolumab 單用（Monotherapy）',{indication:'EGFR／ALK 原生型且 TC ≥50% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdl2==='highTisle')cards.push(card('Tislelizumab 單用（Monotherapy）',{indication:'EGFR／ALK 原生型且 TC ≥50% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdl2==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{indication:'EGFR／ALK 原生型且 TC ≥50% 或 IC ≥10% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','第二線結果包含 afatinib；免疫單用選項依 PD-L1 平台顯示。',cards).html)}
+    if(state.line==='third'){html+=question('sqThirdPrior','下一層','是否已接受第一線含鉑化療及第二線 docetaxel／paclitaxel，且疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('sqThirdPrior'))return {html};if(state.sqThirdPrior==='no')return stop(html+no('未符合 erlotinib 第三線明載的既往治療順序。').html);return stop(html+resultState('ok','可評估申請','鱗狀 NSCLC 第三線沒有第 9.69 節免疫給付路徑；目前可核對 erlotinib。',[card('Erlotinib 單用（Monotherapy）',{dose:'L03',indication:'鱗狀 NSCLC 完成指定前兩線治療並惡化後的第三線。',conditions:['不要求 EGFR mutation'],use:'單用；健保限定第三線。',paras:'9.24'})]).html)}
+    if(state.line==='second'){html+=question('sqSecondPrior','下一層','是否已接受第一線含鉑化療並疾病惡化？','',[['yes','是',''],['no','否','']]);if(!picked('sqSecondPrior'))return {html};if(state.sqSecondPrior==='no')return stop(html+no('未符合鱗狀 NSCLC 第二線特殊路徑的既往治療條件。').html);html=geneNegativeQuestion(html,'sqGene2','EGFR／ALK','免疫單用第二線要求 EGFR／ALK 原生型；afatinib 第二線不要求 EGFR mutation。');if(!picked('sqGene2'))return {html};let cards=[card('Afatinib 單用（Monotherapy）',{dose:'L05',indication:'鱗狀 NSCLC 第一線含鉑化療後惡化的第二線。',conditions:['不要求 EGFR mutation'],use:'單用；健保限定第二線。',paras:'9.24'})];if(state.sqGene2==='no')return stop(html+resultState('ok','可評估非免疫路徑','未符合免疫單用的 EGFR／ALK 排除條件；仍可核對 afatinib 第二線。',cards).html);html=pdlQuestion(html,'sqPdl2',true,true);if(!picked('sqPdl2'))return {html};if(state.sqPdl2==='high22')cards.push(card('Pembrolizumab 單用（Monotherapy）',{dose:'PL',indication:'EGFR／ALK 原生型且 TPS ≥50% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdl2==='highNivo')cards.push(card('Nivolumab 單用（Monotherapy）',{dose:'NS',indication:'EGFR／ALK 原生型且 TC ≥50% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdl2==='highTisle')cards.push(card('Tislelizumab 單用（Monotherapy）',{dose:'TL',indication:'EGFR／ALK 原生型且 TC ≥50% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdl2==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{dose:'AL',indication:'EGFR／ALK 原生型且 TC ≥50% 或 IC ≥10% 的鱗狀 NSCLC 第二線。',use:'單用。',review:'事前審查；P011。',paras:'9.69.1(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','第二線結果包含 afatinib；免疫單用選項依 PD-L1 平台顯示。',cards).html)}
     html=iciUseQuestion(html,'sqIciUse');if(!picked('sqIciUse'))return {html};
-    if(state.sqIciUse==='mono'){html=geneNegativeQuestion(html,'sqGene1','EGFR／ALK','此條件來自第 9.69.1 的鱗狀 NSCLC 第一線免疫單用規定。');if(!picked('sqGene1'))return {html};if(state.sqGene1==='no')return stop(html+no('不符合目前鱗狀 NSCLC 第一線免疫單用的 EGFR／ALK 原生型條件。').html);html=pdlQuestion(html,'sqPdlMono');if(!picked('sqPdlMono'))return {html};let cards=[];if(state.sqPdlMono==='high22')cards.push(card('Pembrolizumab 或 Cemiplimab 單用（擇一）',{indication:'EGFR／ALK 原生型且 TPS ≥50% 的轉移性鱗狀 NSCLC 第一線。',use:'單用（Monotherapy）。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdlMono==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{indication:'EGFR／ALK 原生型且 TC ≥50% 或 IC ≥10% 的轉移性鱗狀 NSCLC 第一線。',use:'單用。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(!cards.length)return stop(html+none('PD-L1 未達目前鱗狀 NSCLC 第一線免疫單用門檻。').html);return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.1 的單獨使用方案。',cards).html)}
-    html=pdlQuestion(html,'sqPdlCombo');if(!picked('sqPdlCombo'))return {html};let cards=[card('Tislelizumab＋carboplatin＋paclitaxel',{indication:'轉移性鱗狀 NSCLC 第一線。',conditions:['第 9.69.2 本合併方案未明文要求 EGFR／ALK 檢測結果','不需檢附 PD-L1 報告'],use:'併用至多 4 個療程，接續 tislelizumab 單用。',review:'事前審查；P014；自 115/10/1 生效。',paras:'9.69.2(2)、9.69.3',ici:true})];cards.push(card('Nivolumab＋Ipilimumab＋carboplatin＋paclitaxel',{indication:'轉移性鱗狀 NSCLC 第一線。',conditions:['不需檢附 PD-L1 報告'],use:'化療併用 2 個週期；其餘依完整條文。',review:'事前審查；115/12/1 生效，生效日前不適用。',paras:'9.69.2(2)、9.69.3',ici:true}));if(state.sqPdlCombo==='mid22')cards.push(card('Pembrolizumab＋carboplatin＋paclitaxel',{indication:'TPS 1–49% 的轉移性鱗狀 NSCLC 第一線。',conditions:['第 9.69.2 本合併方案未明文要求 EGFR／ALK 檢測結果'],use:'併用至多 4 個療程，接續 pembrolizumab 單用。',review:'事前審查；P014。',paras:'9.69.2(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.2 的併用方案；不套用第 9.69.1 免疫單用的 EGFR／ALK 條件。',cards).html)
+    if(state.sqIciUse==='mono'){html=geneNegativeQuestion(html,'sqGene1','EGFR／ALK','此條件來自第 9.69.1 的鱗狀 NSCLC 第一線免疫單用規定。');if(!picked('sqGene1'))return {html};if(state.sqGene1==='no')return stop(html+no('不符合目前鱗狀 NSCLC 第一線免疫單用的 EGFR／ALK 原生型條件。').html);html=pdlQuestion(html,'sqPdlMono');if(!picked('sqPdlMono'))return {html};let cards=[];if(state.sqPdlMono==='high22')cards.push(card('Pembrolizumab 或 Cemiplimab 單用（擇一）',{dose:'P1 C1',indication:'EGFR／ALK 原生型且 TPS ≥50% 的轉移性鱗狀 NSCLC 第一線。',use:'單用（Monotherapy）。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(state.sqPdlMono==='high142')cards.push(card('Atezolizumab 單用（Monotherapy）',{dose:'A1',indication:'EGFR／ALK 原生型且 TC ≥50% 或 IC ≥10% 的轉移性鱗狀 NSCLC 第一線。',use:'單用。',review:'事前審查；P013。',paras:'9.69.1(2)、9.69.3',ici:true}));if(!cards.length)return stop(html+none('PD-L1 未達目前鱗狀 NSCLC 第一線免疫單用門檻。').html);return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.1 的單獨使用方案。',cards).html)}
+    html=pdlQuestion(html,'sqPdlCombo');if(!picked('sqPdlCombo'))return {html};let cards=[card('Tislelizumab＋carboplatin＋paclitaxel',{dose:'I03',indication:'轉移性鱗狀 NSCLC 第一線。',conditions:['第 9.69.2 本合併方案未明文要求 EGFR／ALK 檢測結果','不需檢附 PD-L1 報告'],use:'併用至多 4 個療程，接續 tislelizumab 單用。',review:'事前審查；P014；自 115/10/1 生效。',paras:'9.69.2(2)、9.69.3',ici:true})];cards.push(card('Nivolumab＋Ipilimumab＋carboplatin＋paclitaxel',{dose:'I14',indication:'轉移性鱗狀 NSCLC 第一線。',conditions:['不需檢附 PD-L1 報告'],use:'化療併用 2 個週期；其餘依完整條文。',review:'事前審查；115/12/1 生效，生效日前不適用。',paras:'9.69.2(2)、9.69.3',ici:true}));if(state.sqPdlCombo==='mid22')cards.push(card('Pembrolizumab＋carboplatin＋paclitaxel',{dose:'I02',indication:'TPS 1–49% 的轉移性鱗狀 NSCLC 第一線。',conditions:['第 9.69.2 本合併方案未明文要求 EGFR／ALK 檢測結果'],use:'併用至多 4 個療程，接續 pembrolizumab 單用。',review:'事前審查；P014。',paras:'9.69.2(2)、9.69.3',ici:true}));return stop(html+resultState('ok','可評估申請','本結果只顯示第 9.69.2 的併用方案；不套用第 9.69.1 免疫單用的 EGFR／ALK 條件。',cards).html)
   }
 
-  function sclc(){let html=question('sclcStage','第二層','小細胞肺癌期別','',[['limited','Limited stage',''],['extensive','Extensive stage','']]);if(!picked('sclcStage'))return {html};if(state.sclcStage==='limited')return stop(html+none('目前第九節沒有本系統建模的 Limited-stage SCLC 特殊免疫給付路徑。').html);html+=question('cnsMet','第三層','是否有腦或脊椎轉移？','',[['yes','有',''],['no','無','']]);if(!picked('cnsMet'))return {html};if(state.cnsMet==='yes')return stop(html+no('有腦或脊椎轉移，不符合目前此 SCLC 第一線免疫合併路徑。').html);return stop(html+resultState('ok','可評估申請','此路徑屬第 9.69.2 的併用方案。',[card('Atezolizumab＋carboplatin＋etoposide',{indication:'未接受化療之 extensive-stage SCLC，且無腦或脊椎轉移。',conditions:['不要求 PD-L1 檢測報告'],use:'併用化學治療，後續維持依完整條文。',review:'事前審查，每次 12 週。',paras:'9.69.2(3)、9.69.3',ici:true}),card('Durvalumab＋etoposide＋carboplatin／cisplatin',{indication:'未接受化療之 extensive-stage SCLC，且無腦或脊椎轉移。',conditions:['不要求 PD-L1 檢測報告'],use:'併用化學治療，後續維持依完整條文。',review:'事前審查，每次 12 週。',paras:'9.69.2(3)、9.69.3',ici:true})]).html)}
-  function meso(){let html=question('mesoStage','第二層','是否可手術切除？','',[['resectable','可切除',''],['unresectable','無法切除','']]);if(!picked('mesoStage'))return {html};if(state.mesoStage==='resectable')return stop(html+none('目前本系統建模的 ipilimumab＋nivolumab 路徑限無法切除疾病。').html);html+=question('mesoHist','第三層','病理組織型','',[['nonEpi','非上皮型（Non-epithelioid）',''],['epi','上皮型（Epithelioid）','']]);if(!picked('mesoHist'))return {html};if(state.mesoHist==='epi')return stop(html+no('上皮型不符合目前 ipilimumab＋nivolumab 的惡性肋膜間皮瘤給付條件。').html);html+=question('mesoPrior','第四層','是否曾接受此疾病的全身性治療？','',[['yes','曾接受',''],['no','未曾接受','第一線']]);if(!picked('mesoPrior'))return {html};if(state.mesoPrior==='yes')return stop(html+no('此方案健保限定第一線；已有全身性治療者不符合此路徑。').html);return stop(html+resultState('ok','可評估申請','此路徑屬第 9.69.2 的併用方案。',[card('Ipilimumab＋Nivolumab',{indication:'無法切除、非上皮型惡性肋膜間皮瘤第一線。',conditions:['不需檢附 PD-L1 報告'],use:'合併治療（Combination therapy）。',review:'事前審查；申請原因代碼 P111。申請時先輸入 ipilimumab 藥品代碼，再輸入 nivolumab 120 mg 藥品代碼。',warning:'已有此疾病全身性治療者不符合第一線條件。',paras:'9.69.2(4)、9.69.3',ici:true})]).html)}
+  function sclc(){let html=question('sclcStage','第二層','小細胞肺癌期別','',[['limited','Limited stage',''],['extensive','Extensive stage','']]);if(!picked('sclcStage'))return {html};if(state.sclcStage==='limited')return stop(html+none('目前第九節沒有本系統建模的 Limited-stage SCLC 特殊免疫給付路徑。').html);html+=question('cnsMet','第三層','是否有腦或脊椎轉移？','',[['yes','有',''],['no','無','']]);if(!picked('cnsMet'))return {html};if(state.cnsMet==='yes')return stop(html+no('有腦或脊椎轉移，不符合目前此 SCLC 第一線免疫合併路徑。').html);return stop(html+resultState('ok','可評估申請','此路徑屬第 9.69.2 的併用方案。',[card('Atezolizumab＋carboplatin＋etoposide',{dose:'I11',indication:'未接受化療之 extensive-stage SCLC，且無腦或脊椎轉移。',conditions:['不要求 PD-L1 檢測報告'],use:'併用化學治療，後續維持依完整條文。',review:'事前審查，每次 12 週。',paras:'9.69.2(3)、9.69.3',ici:true}),card('Durvalumab＋etoposide＋carboplatin／cisplatin',{dose:'I12',indication:'未接受化療之 extensive-stage SCLC，且無腦或脊椎轉移。',conditions:['不要求 PD-L1 檢測報告'],use:'併用化學治療，後續維持依完整條文。',review:'事前審查，每次 12 週。',paras:'9.69.2(3)、9.69.3',ici:true})]).html)}
+  function meso(){let html=question('mesoStage','第二層','是否可手術切除？','',[['resectable','可切除',''],['unresectable','無法切除','']]);if(!picked('mesoStage'))return {html};if(state.mesoStage==='resectable')return stop(html+none('目前本系統建模的 ipilimumab＋nivolumab 路徑限無法切除疾病。').html);html+=question('mesoHist','第三層','病理組織型','',[['nonEpi','非上皮型（Non-epithelioid）',''],['epi','上皮型（Epithelioid）','']]);if(!picked('mesoHist'))return {html};if(state.mesoHist==='epi')return stop(html+no('上皮型不符合目前 ipilimumab＋nivolumab 的惡性肋膜間皮瘤給付條件。').html);html+=question('mesoPrior','第四層','是否曾接受此疾病的全身性治療？','',[['yes','曾接受',''],['no','未曾接受','第一線']]);if(!picked('mesoPrior'))return {html};if(state.mesoPrior==='yes')return stop(html+no('此方案健保限定第一線；已有全身性治療者不符合此路徑。').html);return stop(html+resultState('ok','可評估申請','此路徑屬第 9.69.2 的併用方案。',[card('Ipilimumab＋Nivolumab',{dose:'I13',indication:'無法切除、非上皮型惡性肋膜間皮瘤第一線。',conditions:['不需檢附 PD-L1 報告'],use:'合併治療（Combination therapy）。',review:'事前審查；申請原因代碼 P111。申請時先輸入 ipilimumab 藥品代碼，再輸入 nivolumab 120 mg 藥品代碼。',warning:'已有此疾病全身性治療者不符合第一線條件。',paras:'9.69.2(4)、9.69.3',ici:true})]).html)}
   function build(){let html=ask('cancer');if(!picked('cancer'))return {html};if(state.cancer==='other')return stop(html+resultState('quiet','請使用完整條文查詢','本選擇式系統目前以 NSCLC、SCLC 與惡性肋膜間皮瘤為主要範圍。其他胸腔腫瘤請改用完整健保給付規定查詢。',[]).html);if(state.cancer==='sclc'){const x=sclc();return {html:html+x.html,done:x.done}}if(state.cancer==='meso'){const x=meso();return {html:html+x.html,done:x.done}}html+=ask('nsclcStage');if(!picked('nsclcStage'))return {html};const x=state.nsclcStage==='resectable'?resectable():state.nsclcStage==='stage3'?stage3():metastatic();return {html:html+x.html,done:x.done}}
 
   function render(){history.length=0;const out=build();const temp=document.createElement('div');temp.innerHTML=out.html;const result=temp.querySelector('.result-area');if(result)result.remove();$('flow').innerHTML=temp.innerHTML;$('result').innerHTML=result?result.outerHTML:'';document.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.key,b.dataset.value)));renderProgress();const has=history.some(x=>picked(x.key));$('backBtn').disabled=!has;$('mobileBack').disabled=!has}

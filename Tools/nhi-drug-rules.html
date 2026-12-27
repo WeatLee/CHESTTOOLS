@@ -1,11 +1,739 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>健保給付規定查詢</title>
 <style id="hierarchy-swap">html body .rule-major{margin:22px 0 10px;padding:15px 16px!important;background:#fff;border:1px solid #d3e2e4!important;border-left:7px solid #15324a!important;border-radius:9px;box-shadow:0 4px 14px #15324a14;font-size:1.1rem!important;font-weight:800;color:#164d61}html body .rule-major .meta{font-size:.76rem;color:#83939a}html body .rule-sub{margin:13px 0 6px;padding:12px 15px!important;background:#dceeed;border:0!important;border-left:5px solid #176b87!important;border-radius:4px;box-shadow:none;font-size:1.03rem!important;font-weight:400;color:#28434e}html body .rule-sub .meta{font-size:.76rem;color:#71848c}@media(max-width:760px){html body .rule-major{margin-top:17px;padding:12px 11px!important;font-size:1rem!important}html body .rule-sub{margin-top:11px;padding:10px!important;font-size:.98rem!important}}</style>
-<style>:root{--navy:#15324a;--blue:#176b87;--mint:#dff2ed;--paper:#f7f4ed;--ink:#1d2b33;--muted:#62727a}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif}.top{background:linear-gradient(125deg,var(--navy),#245b70);color:#fff;padding:40px max(5vw,24px) 50px}.top small{letter-spacing:.16em;color:#aadbd1}.top h1{margin:.3em 0 .2em;font:500 clamp(2rem,4vw,3.7rem) Georgia,"Noto Serif TC",serif}.top p{max-width:760px;color:#dbe9eb}.wrap{max-width:1120px;margin:-24px auto 60px;padding:0 20px}.search{display:flex;gap:10px;background:#fff;padding:13px;border-radius:16px;box-shadow:0 14px 45px #16364b22}.search input,.search select{border:1px solid #ccd8da;border-radius:10px;padding:14px;font-size:16px}.search input{flex:1}.search button{border:0;border-radius:10px;background:var(--blue);color:#fff;padding:13px 22px;font-weight:700;cursor:pointer}.hint{color:var(--muted);margin:16px 4px 26px}.grid{display:grid;grid-template-columns:2fr 1fr;gap:22px}.card{background:#fff;border-radius:16px;padding:23px;box-shadow:0 8px 28px #16364b12}.card h2{margin-top:0;font-size:1.15rem}.primary-rule{margin:18px 0 28px;border:2px solid #176b87;border-radius:13px;overflow:hidden}.primary-rule summary{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 16px;background:#176b87;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer;list-style:none}.primary-rule summary::-webkit-details-marker{display:none}.primary-rule summary::after{content:'展開完整條文 ＋';flex:none;font-size:.82rem;font-weight:500}.primary-rule[open] summary::after{content:'收合完整條文 －'}.primary-rule-body{padding:7px 16px;background:#f2faf7}.primary-rule-row{padding:10px 0;border-bottom:1px solid #cee3dd;line-height:1.75}.primary-rule-row:last-child{border-bottom:0}.result-group{margin-top:22px}.result-group h3{margin:0;padding:12px 14px;border-radius:10px;background:#15324a;color:#fff;font-size:1rem}.result-group.other h3{background:#65757c}.group-empty{padding:16px;color:var(--muted);font-size:14px}.result{padding:18px 0;border-top:1px solid #e3e9e8;line-height:1.75}.tag{display:inline-block;background:var(--mint);color:#205d58;padding:3px 9px;border-radius:20px;font-size:12px;margin-right:8px}.meta{font-size:13px;color:var(--muted)}mark{background:#ffe79a}.status{margin-bottom:12px;padding:12px;background:#f3f7f6;border-left:4px solid #5ba897}.notice{padding:12px;background:#fff5d9;border-left:4px solid #e0aa32;font-size:14px;line-height:1.6}.quick,.actions{display:flex;flex-wrap:wrap;gap:7px}.quick{margin:0 0 18px}.quick button,.actions button{border:1px solid #bdd3d4;background:#f6fbfa;color:#176b87;border-radius:20px;padding:7px 11px;cursor:pointer}.actions{margin-top:10px}.actions button.io{background:#15324a;color:#fff;border-color:#15324a}.context{margin-top:13px;padding:8px 15px;background:#f5f8f7;border-radius:10px}.context-row{padding:9px 0;border-bottom:1px solid #dde7e5;font-size:14px}.context-row.current{font-weight:700;color:#0e5f72}.modal{position:fixed;inset:0;background:#102938aa;display:none;z-index:50;padding:5vh 4vw}.modal.open{display:block}.modal-box{background:#fff;max-width:960px;height:90vh;margin:auto;border-radius:16px;padding:22px;overflow:auto;box-shadow:0 20px 80px #0005}.modal-head{position:sticky;top:-22px;background:#fff;padding:4px 0 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd}.modal-head button{border:0;background:#15324a;color:#fff;border-radius:8px;padding:9px 13px;cursor:pointer}.io-row{padding:10px 0;border-bottom:1px solid #e4e9e8;line-height:1.7}.rule-drug-heading{margin:12px -8px 4px;padding:13px 12px!important;background:#15324a!important;color:#fff!important;border:0!important;border-radius:8px;font-size:1.15rem!important;font-weight:700}.rule-drug-heading .meta{color:#c6d9e1}.rule-major{margin-top:8px;padding:11px 10px!important;background:#dceeed;border-left:5px solid #176b87!important;font-size:1.08rem!important;font-weight:700;color:#164d61}.rule-sub{margin:22px 0 7px;padding:13px 15px!important;background:#fff;border:1px solid #d3e2e4!important;border-left:6px solid #15324a!important;border-radius:8px;box-shadow:0 3px 12px #15324a12;font-size:1.04rem!important;font-weight:400;color:#28434e}.rule-sub .meta{font-size:.76rem;color:#83939a}.cancer-label{color:#145d70;font-weight:800}.rule-under-sub{padding-left:30px!important}.rule-roman{padding-left:42px!important}.rule-minor{padding-left:58px!important;font-size:.96rem!important;color:#40545d}.rule-note{padding:9px 12px!important;background:#fff5d9;color:#72591b;font-size:.94rem!important}.treatment-term{display:inline-block;padding:0 .28em;border-radius:.3em;background:#d7ede8;color:#075d61;font-weight:800}.review-term{display:inline-block;padding:0 .25em;border-bottom:2px solid #d39a26;color:#785615;font-weight:700}.result-text.rule-drug-heading{margin-top:8px}.context-row.rule-drug-heading,.io-row.rule-drug-heading{margin-top:16px}.context-row.rule-major,.io-row.rule-major{margin-top:8px}@media(max-width:760px){.grid{grid-template-columns:1fr}.search{flex-wrap:wrap}.search input{min-width:100%}.primary-rule summary{align-items:flex-start;flex-direction:column}.primary-rule summary::after{align-self:flex-end}.modal{padding:0}.modal-box{height:100vh;border-radius:0}.rule-drug-heading{font-size:1.05rem!important}.rule-major{font-size:1rem!important}.rule-sub{margin-top:17px;padding:11px 10px!important;font-size:.98rem!important}.rule-under-sub{padding-left:16px!important}.rule-roman{padding-left:25px!important}.rule-minor{padding-left:36px!important}}</style></head>
-<body><header class="top"><a style="display:inline-block;margin:0 8px 14px 0;padding:8px 13px;border:1px solid #aadbd1;border-radius:20px;color:#fff;text-decoration:none;font-weight:700" href="https://weatlee.github.io/CHESTTOOLS/">← 回 CHESTTOOLS 首頁</a><a style="display:inline-block;margin-bottom:14px;padding:8px 13px;border:1px solid #aadbd1;border-radius:20px;color:#fff;text-decoration:none;font-weight:700" href="lung-cancer-nhi-pathway.html?v=115.11.23">肺癌選擇式查詢 →</a><br><small>TAIWAN NHI · OFFLINE ARCHIVE</small><h1>健保給付規定查詢</h1><p>第六節呼吸道藥物與第九節抗癌瘤藥物。可展開條文上下文及完整 IO 給付注意事項。</p></header><main class="wrap"><form class="search" id="form"><input id="q" value="" placeholder="輸入藥名、疾病或治療情境"><select id="section"><option value="">第六＋第九節</option><option value="6">第六節</option><option value="9">第九節</option></select><button>查詢</button></form><p class="hint">例如：nivolumab、惡性肋膜間質細胞瘤、肺癌 術前輔助。多個關鍵字需出現在同一段落；英文不分大小寫。</p><div class="grid"><section class="card"><h2 id="resultTitle">查詢結果</h2><div id="queryNote"></div><div id="contextActions"></div><div id="results">請輸入藥名、疾病或治療情境。</div></section><aside class="card"><h2>內建資料版本</h2><div id="status"></div><div class="notice">公開網頁為官方資料快照；正式申報請再次核對官方原始檔與生效日期。</div><h2 style="margin-top:26px">官方來源</h2><p><a href="https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html" target="_blank">最新版藥品給付規定</a></p><p><a href="https://www.nhi.gov.tw/ch/lp-3258-1.html?pi=1&ps=20" target="_blank">法規公告與修訂對照</a></p></aside></div></main><div class="modal" id="ioModal"><div class="modal-box"><div class="modal-head"><div><b>第 9.69 節</b>　免疫檢查點抑制劑完整規定</div><button id="closeModal">關閉</button></div><div id="ioContent"></div></div></div>
-<script>window.NHI_DATA_PARTS=[];</script><script src="nhi-data-01.js?v=115.11.23"></script><script src="nhi-data-02.js?v=115.11.23"></script><script src="nhi-data-03.js?v=115.11.23"></script><script src="nhi-data-04.js?v=115.11.23"></script><script src="nhi-data-05.js?v=115.11.23"></script><script src="nhi-data-06.js?v=115.11.23"></script><script src="nhi-data-07.js?v=115.11.23"></script><script src="nhi-data-08.js?v=115.11.23"></script><script id="embedded-data" type="application/json"></script><script>
+<style>:root{--navy:#15324a;--blue:#176b87;--mint:#dff2ed;--paper:#f7f4ed;--ink:#1d2b33;--muted:#62727a}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft JhengHei","Noto Sans TC",sans-serif}.top{background:linear-gradient(125deg,var(--navy),#245b70);color:#fff;padding:40px max(5vw,24px) 50px}.top small{letter-spacing:.16em;color:#aadbd1}.top h1{margin:.3em 0 .2em;font:500 clamp(2rem,4vw,3.7rem) Georgia,"Noto Serif TC",serif}.top p{max-width:760px;color:#dbe9eb}.wrap{max-width:1120px;margin:-24px auto 60px;padding:0 20px}.search{display:flex;gap:10px;background:#fff;padding:13px;border-radius:16px;box-shadow:0 14px 45px #16364b22}.search input,.search select{border:1px solid #ccd8da;border-radius:10px;padding:14px;font-size:16px}.search input{flex:1}.search button{border:0;border-radius:10px;background:var(--blue);color:#fff;padding:13px 22px;font-weight:700;cursor:pointer}.hint{color:var(--muted);margin:16px 4px 26px}.grid{display:grid;grid-template-columns:2fr 1fr;gap:22px}.card{background:#fff;border-radius:16px;padding:23px;box-shadow:0 8px 28px #16364b12}.card h2{margin-top:0;font-size:1.15rem}.primary-rule{margin:18px 0 28px;border:2px solid #176b87;border-radius:13px;overflow:hidden}.primary-rule summary{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 16px;background:#176b87;color:#fff;font-size:1.05rem;font-weight:700;cursor:pointer;list-style:none}.primary-rule summary::-webkit-details-marker{display:none}.primary-rule summary::after{content:'展開完整條文 ＋';flex:none;font-size:.82rem;font-weight:500}.primary-rule[open] summary::after{content:'收合完整條文 －'}.primary-rule-body{padding:7px 16px;background:#f2faf7}.primary-rule-row{padding:10px 0;border-bottom:1px solid #cee3dd;line-height:1.75}.primary-rule-row:last-child{border-bottom:0}.result-group{margin-top:22px}.result-group h3{margin:0;padding:12px 14px;border-radius:10px;background:#15324a;color:#fff;font-size:1rem}.result-group.other h3{background:#65757c}.group-empty{padding:16px;color:var(--muted);font-size:14px}.result{padding:18px 0;border-top:1px solid #e3e9e8;line-height:1.75}.tag{display:inline-block;background:var(--mint);color:#205d58;padding:3px 9px;border-radius:20px;font-size:12px;margin-right:8px}.meta{font-size:13px;color:var(--muted)}mark{background:#ffe79a}.status{margin-bottom:12px;padding:12px;background:#f3f7f6;border-left:4px solid #5ba897}.notice{padding:12px;background:#fff5d9;border-left:4px solid #e0aa32;font-size:14px;line-height:1.6}.quick,.actions{display:flex;flex-wrap:wrap;gap:7px}.quick{margin:0 0 18px}.quick button,.actions button{border:1px solid #bdd3d4;background:#f6fbfa;color:#176b87;border-radius:20px;padding:7px 11px;cursor:pointer}.actions{margin-top:10px}.actions button.io{background:#15324a;color:#fff;border-color:#15324a}.context{margin-top:13px;padding:8px 15px;background:#f5f8f7;border-radius:10px}.context-row{padding:9px 0;border-bottom:1px solid #dde7e5;font-size:14px}.context-row.current{font-weight:700;color:#0e5f72}.modal{position:fixed;inset:0;background:#102938aa;display:none;z-index:50;padding:5vh 4vw}.modal.open{display:block}.modal-box{background:#fff;max-width:960px;height:90vh;margin:auto;border-radius:16px;padding:22px;overflow:auto;box-shadow:0 20px 80px #0005}.modal-head{position:sticky;top:-22px;background:#fff;padding:4px 0 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd}.modal-head button{border:0;background:#15324a;color:#fff;border-radius:8px;padding:9px 13px;cursor:pointer}.io-row{padding:10px 0;border-bottom:1px solid #e4e9e8;line-height:1.7}.rule-drug-heading{margin:12px -8px 4px;padding:13px 12px!important;background:#15324a!important;color:#fff!important;border:0!important;border-radius:8px;font-size:1.15rem!important;font-weight:700}.rule-drug-heading .meta{color:#c6d9e1}.rule-major{margin-top:8px;padding:11px 10px!important;background:#dceeed;border-left:5px solid #176b87!important;font-size:1.08rem!important;font-weight:700;color:#164d61}.rule-sub{margin:22px 0 7px;padding:13px 15px!important;background:#fff;border:1px solid #d3e2e4!important;border-left:6px solid #15324a!important;border-radius:8px;box-shadow:0 3px 12px #15324a12;font-size:1.04rem!important;font-weight:400;color:#28434e}.rule-sub .meta{font-size:.76rem;color:#83939a}.cancer-label{color:#145d70;font-weight:800}.rule-under-sub{padding-left:30px!important}.rule-roman{padding-left:42px!important}.rule-minor{padding-left:58px!important;font-size:.96rem!important;color:#40545d}.rule-note{padding:9px 12px!important;background:#fff5d9;color:#72591b;font-size:.94rem!important}.treatment-term{display:inline-block;padding:0 .28em;border-radius:.3em;background:#d7ede8;color:#075d61;font-weight:800}.review-term{display:inline-block;padding:0 .25em;border-bottom:2px solid #d39a26;color:#785615;font-weight:700}.result-text.rule-drug-heading{margin-top:8px}.context-row.rule-drug-heading,.io-row.rule-drug-heading{margin-top:16px}.context-row.rule-major,.io-row.rule-major{margin-top:8px}@media(max-width:760px){.grid{grid-template-columns:1fr}.search{flex-wrap:wrap}.search input{min-width:100%}.primary-rule summary{align-items:flex-start;flex-direction:column}.primary-rule summary::after{align-self:flex-end}.modal{padding:0}.modal-box{height:100vh;border-radius:0}.rule-drug-heading{font-size:1.05rem!important}.rule-major{font-size:1rem!important}.rule-sub{margin-top:17px;padding:11px 10px!important;font-size:.98rem!important}.rule-under-sub{padding-left:16px!important}.rule-roman{padding-left:25px!important}.rule-minor{padding-left:36px!important}}</style><!--dose:start--><style>.rx-panel.rx-panel{margin:12px 0;border:1px solid #a6cfc9;border-radius:12px;background:#fff;color:#153747;font:15px/1.65 system-ui,sans-serif;text-align:left;overflow:hidden;min-width:0;max-width:100%;box-shadow:none}
+.rx-panel.rx-panel>summary{display:list-item;cursor:pointer;background:#edf8f5;color:#105e57;padding:10px 14px;font:bold 15px/1.6 system-ui,sans-serif;list-style:revert}
+.rx-panel.rx-panel>summary:after,.rx-panel.rx-panel>summary:before{content:none}
+.rx-panel small{font:13px/1.6 system-ui,sans-serif;color:#4c6672}
+.rx-panel summary small{margin-left:10px}
+.rx-inner{padding:12px 15px;overflow-wrap:anywhere}
+.rx-inner p{margin:0 0 9px;font-size:14px}
+.rx-item{padding:12px 0;border-top:1px solid #deebe9;white-space:pre-line}
+.rx-item>strong{display:block;color:#124a5a}
+.rx-item a{display:inline-block;color:#00675e;text-decoration:underline;text-underline-offset:3px}
+.rx-scroll{overflow:auto;max-height:60vh;isolation:isolate}
+.rx-scroll table{width:max-content;border-collapse:separate;border-spacing:2px;font-size:14px}
+.rx-scroll th,.rx-scroll td{padding:7px;text-align:center;background:#eef2f5;white-space:nowrap;line-height:1.45}
+.rx-scroll th{position:sticky;left:0;background:#20495a;color:#fff;z-index:1}
+.rx-scroll thead th{top:0;left:auto;z-index:2}
+.rx-scroll thead th:first-child{left:0;z-index:3}
+.rx-scroll td.two{background:#fff1dd;color:#703e0c}
+.rx-scroll td.four{background:#e0f5ed;color:#125646}
+.rx-scroll tr:hover td{box-shadow:inset 0 0 0 1px #357e77}
+.rx-panel,.rx-scroll{contain:inline-size}
+#results,section:has(>#results),.therapy-body,.card>.body{min-width:0}
+</style><script>(function installDose({items,groups,rules}) {
+  const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  const link = (url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>';
+  // Positive = every four weeks. Negative = every two weeks. Missing = no recommendation.
+  function xolair(){
+    const kg=[25,30,40,50,60,70,80,90,125,150];
+    const upper=[100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1500];
+    const grid=[
+      [75,75,75,150,150,150,150,150,300,300],
+      [150,150,150,300,300,300,300,300,450,600],
+      [150,150,225,300,300,450,450,450,600,-375],
+      [225,225,300,450,450,450,600,600,-450,-525],
+      [225,300,450,450,600,600,-375,-375,-525,-600],
+      [300,300,450,600,600,-375,-450,-450,-600],
+      [300,-225,450,600,-375,-450,-450,-525],
+      [-225,-225,-300,-375,-450,-450,-525,-600],
+      [-225,-225,-300,-375,-450,-525,-600],
+      [-225,-300,-375,-450,-525,-600],
+      [-225,-300,-375,-450,-600],
+      [-300,-300,-450,-525,-600],
+      [-300,-375,-450,-525],
+      [-300,-375,-525,-600]
+    ];
+    const bin=(a,i,start)=>(i?'&gt;'+a[i-1]:'≥'+start)+'–'+a[i];
+    return '<strong>台灣喜瑞樂仿單 113.06.27 · 表二、三合併</strong><p>列為治療前總 IgE（IU/mL），欄為體重（kg）。每格為每次皮下注射 mg 與間隔。上限含等號，— 表示無建議劑量。超出表列範圍不得投與。</p>'+
+      '<p>本版健保 6.2.6 初次申請總 IgE 為 30–1300 IU/mL，每月最多 2 次。仿單超過 1300 的列不代表給付。可左右捲動查表。</p>'+
+      '<div class="rx-scroll" tabindex="0" role="region" aria-label="喜瑞樂成人氣喘劑量表"><table><thead><tr><th>IgE ＼ kg</th>'+
+      kg.map((x,i)=>'<th scope="col">'+bin(kg,i,20)+'</th>').join('')+'</tr></thead><tbody>'+
+      grid.map((row,i)=>'<tr><th scope="row">'+bin(upper,i,30)+'</th>'+kg.map((_,j)=>{
+        const v=row[j];return v?'<td class="'+(v<0?'two':'four')+'">'+Math.abs(v)+' mg<br>每 '+(v<0?2:4)+' 週</td>':'<td>—</td>';
+      }).join('')+'</tr>').join('')+'</tbody></table></div>';
+  }
+  function entry(id){
+    const d=items[id];
+    const url=d.article||(d.pmid?'https://pubmed.ncbi.nlm.nih.gov/'+d.pmid+'/':'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(d.study.split(' / ')[0]+' '+(d.trial?'lung cancer':d.name.split(' ·')[0].split(' ')[0])));
+    return '<div class="rx-item"><strong>'+esc(d.name)+'</strong><div>研究　'+link(url,d.study+(d.pmid||d.article?'':'（PubMed 檢索）'))+'</div>'+
+      (d.trial?'<div><b>原研究</b>　'+esc(d.trial)+'</div>':'')+
+      (d.current?'<div><b>'+(d.trial?'現行參考':'成人打法')+'</b>　'+esc(d.current)+'</div>':'')+
+      (d.link?link(d.link,d.link.includes('ema.europa')?'歐盟仿單':d.link.includes('dailymed')?'美國仿單':id==='Oma'?'台灣仿單':'藥品資料'):'')+
+      (d.note?'<p>'+esc(d.note)+'</p>':'')+(d.protocol?'　'+link(d.protocol,'方案細節'):'')+(id==='Oma'?xolair():'')+'</div>';
+  }
+  const expand=ids=>[...new Set(ids.split(' ').flatMap(id=>(groups[id]??id).split(' ')).filter(id=>items[id]))];
+  function box(ids,scope='肺癌'){
+    const keys=expand(ids);
+    if(!keys.length)return '';
+    return '<details class="rx-panel"><summary>研究與打法 <small>成人 · '+scope+' · '+keys.length+' 項</small></summary>'+
+      '<div class="rx-inner"><p>待臨床校對。各項為獨立方案，請依適應症、器官功能與台灣仿單核對。研究療程及國外仿單不代表健保給付。</p>'+
+      keys.map(entry).join('')+
+      '<small>PO 口服 · IV 靜脈 · QD 每日一次 · BID 每日兩次 · D1 第 1 天 · q3w 每 3 週 · q21d 每 21 天</small></div></details>';
+  }
+  function search(rows,terms){
+    if(!rows.length)return '';
+    const q=terms.join(' ').toLowerCase();
+    if(/avelumab|tremelimumab|dostarlimab|乳癌|間皮瘤|肝癌|皮膚癌|胃癌|大腸|直腸|泌尿|頭頸|卵巢|黑色素|膀胱|腎癌|食道|子宮|淋巴瘤|胰臟|前列腺|攝護腺|膽道|白血病|鼻咽|骨髓瘤|mesothelioma|兒童|新生兒|早產/.test(q))return '';
+    const hits=new Set(rows);
+    const pendingUft=/uft|tegafur|9\.11/.test(q)&&/晚期|末期|轉移|cisplatin/.test(q);
+    if(pendingUft && rows.some(x=>x.section===9&&x.ordinal===88))return '<details class="rx-panel"><summary>研究與打法 · 成人肺癌</summary><div class="rx-inner">晚期 UFT ＋ cisplatin 時程待確認，不列劑量。</div></details>';
+    const section9=rows.some(x=>x.section===9);
+    const lungOnly=/肺癌|肺腺癌|nsclc|sclc|肺鱗/.test(q);
+    const asthmatic=/氣喘|哮喘|asthma/.test(q);
+    const found=new Set();
+    let key='',sub='';
+    const io={856:'I01 I07 I08 I09',857:'I09',858:'I01',859:'I07',860:'I08',896:'I10 I02 I03 I04 I05 I06 I14 I15',897:'I10',898:'NeoN',899:'NeoS',900:'I02 I03 I14',901:'I04 I05 I06 I15',902:'I11 I12'};
+    for(const row of DB.paragraphs){
+      const match=row.text.trim().match(/^([69]\.\d+(?:\.\d+)?)\./);
+      if(match){key=match[1];sub='';}
+      if(key==='6.1')sub=({4:'Tre',11:'Tri',17:'Ene',20:'Bre'})[row.ordinal]||sub;
+      if(!hits.has(row)||!rules[key]||lungOnly&&row.section!==9||asthmatic&&row.section!==6)continue;
+      if(key==='9.69' && row.ordinal!==853 && !io[row.ordinal])continue;
+      if(key==='9.11'&&row.ordinal===88)continue;
+      if(key.startsWith('9.') && !match && !/肺癌|肺腺癌|NSCLC|SCLC|小細胞肺|肺鱗|肺部|肺腫瘤/i.test(row.text) && !['9.80','9.81','9.82','9.83','9.101','9.126','9.131','9.138'].includes(key) && !io[row.ordinal])continue;
+      for(const id of expand((key==='9.69'&&io[row.ordinal])||sub||rules[key]))found.add(id);
+    }
+    const text=id=>[items[id].name,items[id].trial,items[id].current].join(' ').toLowerCase();
+    const names=Object.keys(items).flatMap(id=>text(id).match(/[a-z]{2,}(?:mab|nib|tinib|taxel|platin|trexed|fenidone|kast|adine|oside|tecan|citabine|relbine)\b/g)||[]);
+    const filter=[...new Set(names.concat(['tegafur','vinorelbine','erlotinib','etoposide','ipilimumab','gefitinib','tepotinib']))].filter(n=>q.includes(n));
+    const alias={xolair:'Oma',nucala:'Mep',fasenra:'Ben',dupixent:'Dup',tezspire:'Tez',ofev:'Nin',pirespa:'Pir',tagrisso:'T24 T04 T08'};
+    let keys=[...found].filter(id=>filter.every(n=>text(id).includes(n)));
+    for(const [name,ids] of Object.entries(alias))if(q.includes(name))keys=keys.filter(id=>ids.split(' ').includes(id));
+    if(asthmatic)keys=['Oma','Mep','Ben','Dup','Tez','Mon','Tre','Tri','Ene'].filter(id=>keys.includes(id)||(!filter.length&&rows.some(r=>r.section===6)&&/^(氣喘|哮喘|asthma)$/.test(q)));
+    if(section9 && /^肺癌$/.test(q))keys=expand(Object.entries(rules).filter(([k])=>k.startsWith('9.')).map(([,v])=>v).join(' '));
+    if(/非小細胞|nsclc/.test(q))keys=keys.filter(id=>!/(?:^| )SCLC/.test(items[id].name));
+    else if(/小細胞肺|sclc/.test(q))keys=keys.filter(id=>/(?:^| )SCLC/.test(items[id].name));
+    return box(keys.join(' '),keys.every(id=>items[id].trial)?'肺癌':keys.every(id=>!items[id].trial)?'呼吸道':'肺癌／呼吸道');
+  }
+  window.NhiDose={box,search};
+}
+)({
+ "items": {
+  "T01": {
+   "name": "EGFR · 一線",
+   "study": "IPASS",
+   "trial": "Gefitinib 250 mg PO QD",
+   "current": "Gefitinib 250 mg PO QD",
+   "link": "",
+   "pmid": "19692680"
+  },
+  "T02": {
+   "name": "EGFR · 一線",
+   "study": "EURTAC",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": "22285168"
+  },
+  "T03": {
+   "name": "EGFR · 一線",
+   "study": "LUX-Lung 3",
+   "trial": "Afatinib 40 mg PO QD",
+   "current": "Afatinib 40 mg PO QD",
+   "link": "",
+   "pmid": "23816960"
+  },
+  "T04": {
+   "name": "EGFR · 晚期一線",
+   "study": "FLAURA",
+   "trial": "Osimertinib 80 mg PO QD",
+   "current": "Osimertinib 80 mg PO QD",
+   "link": "",
+   "pmid": "29151359"
+  },
+  "T05": {
+   "name": "EGFR · 一線",
+   "study": "AENEAS",
+   "trial": "Aumolertinib 110 mg PO QD",
+   "current": "",
+   "link": "",
+   "pmid": "35580297"
+  },
+  "T06": {
+   "name": "EGFR · 一線",
+   "study": "ARCHER 1050",
+   "trial": "Dacomitinib 45 mg PO QD",
+   "current": "Dacomitinib 45 mg PO QD",
+   "link": "",
+   "pmid": "28958502"
+  },
+  "T07": {
+   "name": "EGFR · 合併治療",
+   "study": "NEJ026",
+   "trial": "Erlotinib 150 mg PO QD ＋ bevacizumab 15 mg/kg IV q3w",
+   "current": "Erlotinib 150 mg PO QD\nBevacizumab 15 mg/kg IV q3w",
+   "link": "",
+   "pmid": "30975627"
+  },
+  "T08": {
+   "name": "EGFR T790M · 二線",
+   "study": "AURA3",
+   "trial": "Osimertinib 80 mg PO QD",
+   "current": "Osimertinib 80 mg PO QD",
+   "link": "",
+   "pmid": "27959700"
+  },
+  "T09": {
+   "name": "EGFR T790M · 後線",
+   "study": "APOLLO",
+   "trial": "Aumolertinib 110 mg PO QD",
+   "current": "",
+   "link": "",
+   "pmid": "34801749"
+  },
+  "T10": {
+   "name": "EGFR exon 20 insertion · 一線",
+   "study": "PAPILLON",
+   "trial": "Amivantamab IV by weight + carboplatin AUC 5/pemetrexed 500 mg/m² IV q3w × 4; then amivantamab + pemetrexed",
+   "current": "Amivantamab IV \u003c80 kg: 1400 mg on weeks 1,2,3,4; then 1750 mg q3w from week 7 (day 43).\nAmivantamab IV ≥80 kg: 1750 mg on weeks 1,2,3,4; then 2100 mg q3w from week 7.\nSplit first dose over days 1/2 (day 1: 350 mg; day 2: remaining dose). No amivantamab on weeks 5/6.\nCarboplatin AUC 5 + pemetrexed 500 mg/m² IV q3w × 4 cycles; then pemetrexed maintenance with amivantamab.\nPremedication and infusion-reaction precautions required; IV schedule only.",
+   "link": "",
+   "pmid": "37870976",
+   "note": "首劑分兩天，實際體重分層見上方現行參考。"
+  },
+  "T11": {
+   "name": "ALK · 一線",
+   "study": "ALEX",
+   "trial": "Alectinib 600 mg PO BID",
+   "current": "Alectinib 600 mg PO BID with food",
+   "link": "",
+   "pmid": "28586279"
+  },
+  "T12": {
+   "name": "ALK · 一線",
+   "study": "ALTA-1L",
+   "trial": "Brigatinib 90 mg PO QD × 7 days then 180 mg QD",
+   "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
+   "link": "",
+   "pmid": "30280657"
+  },
+  "T13": {
+   "name": "ALK · 一線",
+   "study": "CROWN",
+   "trial": "Lorlatinib 100 mg PO QD",
+   "current": "Lorlatinib 100 mg PO QD",
+   "link": "",
+   "pmid": "33207094"
+  },
+  "T14": {
+   "name": "ALK · 一線",
+   "study": "ASCEND-4",
+   "trial": "Ceritinib 750 mg PO QD fasting (trial)",
+   "current": "Ceritinib 450 mg PO QD with food (current regimen).\nASCEND-4 used 750 mg PO QD fasting; do not label 450 mg fed as the trial dose.",
+   "link": "",
+   "pmid": "28126333",
+   "note": "研究使用空腹劑量，與現行隨餐劑量不同。"
+  },
+  "T15": {
+   "name": "ALK · 一線（給付另有限制）",
+   "study": "PROFILE 1014",
+   "trial": "Crizotinib 250 mg PO BID",
+   "current": "Crizotinib 250 mg PO BID",
+   "link": "",
+   "pmid": "25470694"
+  },
+  "T16": {
+   "name": "ALK · crizotinib 後",
+   "study": "ALTA",
+   "trial": "Brigatinib 180 mg 組先以 90 mg PO QD 導入 7 天，再 180 mg PO QD",
+   "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "T17": {
+   "name": "ALK · ALK TKI 後",
+   "study": "Lorlatinib global phase 2",
+   "trial": "Lorlatinib 100 mg PO QD",
+   "current": "Lorlatinib 100 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "T18": {
+   "name": "ROS1",
+   "study": "PROFILE 1001 (ROS1)",
+   "trial": "Crizotinib 250 mg PO BID",
+   "current": "Crizotinib 250 mg PO BID",
+   "link": "",
+   "pmid": "25264305"
+  },
+  "T19": {
+   "name": "ROS1",
+   "study": "STARTRK/ALKA integrated (ROS1)",
+   "trial": "Entrectinib 600 mg PO QD",
+   "current": "Entrectinib 600 mg PO QD",
+   "link": "",
+   "pmid": "31838015"
+  },
+  "T20": {
+   "name": "ROS1 · 後線",
+   "study": "TRIDENT-1",
+   "trial": "Repotrectinib 160 mg PO QD × 14 days then 160 mg PO BID",
+   "current": "Repotrectinib 160 mg PO QD × 14 days, then 160 mg PO BID",
+   "link": "",
+   "pmid": "38197815"
+  },
+  "T21": {
+   "name": "BRAF V600E",
+   "study": "BRF113928",
+   "trial": "Dabrafenib 150 mg PO BID + trametinib 2 mg PO QD",
+   "current": "Dabrafenib 150 mg PO BID + trametinib 2 mg PO QD.\nTake capsules/tablets fasting, at least 1 hour before or 2 hours after food.",
+   "link": "",
+   "pmid": "27283860"
+  },
+  "T22": {
+   "name": "MET exon 14 skipping",
+   "study": "VISION",
+   "trial": "Tepotinib 500 mg hydrochloride hydrate PO QD in paper (equivalent to 450 mg tepotinib active moiety)",
+   "current": "Tepotinib 450 mg PO QD with food (active-moiety dose).\nVISION describes 500 mg tepotinib hydrochloride hydrate, equivalent to 450 mg active tepotinib.",
+   "link": "",
+   "pmid": "32469185"
+  },
+  "T23": {
+   "name": "NTRK fusion · 肺癌",
+   "study": "Larotrectinib pooled (NTRK)",
+   "trial": "Adults: larotrectinib 100 mg PO BID",
+   "current": "Larotrectinib 100 mg PO BID",
+   "link": "",
+   "pmid": "29466156"
+  },
+  "T24": {
+   "name": "EGFR · 術後輔助",
+   "study": "ADAURA",
+   "trial": "Osimertinib 80 mg PO QD，至多 3 年，復發或無法耐受時提前停止。",
+   "current": "Osimertinib 80 mg PO QD，術後至多 3 年。",
+   "link": "",
+   "pmid": "32955177"
+  },
+  "L01": {
+   "name": "NSCLC · 後線",
+   "study": "INTEREST",
+   "trial": "Gefitinib 250 mg PO QD",
+   "current": "Gefitinib 250 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L02": {
+   "name": "NSCLC · 二線",
+   "study": "BR.21",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L03": {
+   "name": "NSCLC · 三線",
+   "study": "BR.21",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L04": {
+   "name": "化療後維持",
+   "study": "SATURN",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L05": {
+   "name": "NSCLC · 後線",
+   "study": "LUX-Lung 8",
+   "trial": "Afatinib 40 mg PO QD",
+   "current": "Afatinib 40 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "P1": {
+   "name": "NSCLC · 一線單用",
+   "study": "KEYNOTE-024",
+   "trial": "Pembrolizumab 200 mg IV q3w，至多 35 週期",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "27718847"
+  },
+  "A1": {
+   "name": "NSCLC · 一線單用",
+   "study": "IMpower110",
+   "trial": "Atezolizumab 1200 mg IV q3w",
+   "current": "Atezolizumab 840 mg IV q2w、1200 mg IV q3w 或 1680 mg IV q4w",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "32997907"
+  },
+  "C1": {
+   "name": "NSCLC · 一線單用",
+   "study": "EMPOWER-Lung 1",
+   "trial": "Cemiplimab 350 mg IV q3w，至多 2 年",
+   "current": "Cemiplimab 350 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/libtayo-epar-product-information_en.pdf",
+   "pmid": "33581821"
+  },
+  "PL": {
+   "name": "NSCLC · 後線單用",
+   "study": "KEYNOTE-010",
+   "trial": "Pembrolizumab 2 或 10 mg/kg IV q3w（分組研究）",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "26712084"
+  },
+  "NS": {
+   "name": "鱗狀 NSCLC · 後線",
+   "study": "CheckMate 017",
+   "trial": "Nivolumab 3 mg/kg IV q2w",
+   "current": "Nivolumab 240 mg IV q2w 或 480 mg IV q4w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "26028407"
+  },
+  "NN": {
+   "name": "非鱗狀 NSCLC · 後線",
+   "study": "CheckMate 057",
+   "trial": "Nivolumab 3 mg/kg IV q2w",
+   "current": "Nivolumab 240 mg IV q2w 或 480 mg IV q4w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "26412456"
+  },
+  "AL": {
+   "name": "NSCLC · 後線單用",
+   "study": "OAK",
+   "trial": "Atezolizumab 1200 mg IV q3w",
+   "current": "Atezolizumab 840 mg IV q2w、1200 mg IV q3w 或 1680 mg IV q4w",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "27979383"
+  },
+  "TL": {
+   "name": "NSCLC · 後線單用",
+   "study": "RATIONALE-303",
+   "trial": "Tislelizumab 200 mg IV q3w",
+   "current": "Tislelizumab 200 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "36184068"
+  },
+  "I02": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "KEYNOTE-407",
+   "trial": "Pembrolizumab 200 mg ＋ carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，均 IV D1 q3w ×4，接續 pembrolizumab 200 mg q3w，總計至多 35 週期。",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。化療仍 q3w ×4。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "30280635"
+  },
+  "I03": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "RATIONALE-307",
+   "trial": "Tislelizumab 200 mg ＋ carboplatin AUC 5 ＋ paclitaxel 175 mg/m²，均 IV D1 q3w ×4–6，接續 tislelizumab 200 mg IV q3w。",
+   "current": "Tislelizumab 200 mg IV q3w。本版健保合併化療至多 4 個療程。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549530/"
+  },
+  "I04": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "KEYNOTE-189",
+   "trial": "Pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5），均 IV D1 q3w ×4，接續 pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。Pembrolizumab 至多 35 週期。",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。Pemetrexed 仍 q3w。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "29658856"
+  },
+  "I05": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "RATIONALE-304",
+   "trial": "Tislelizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5），均 IV D1 q3w ×4–6，接續 tislelizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。",
+   "current": "Tislelizumab 200 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549519/"
+  },
+  "I06": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "IMpower150",
+   "trial": "Atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg ＋ carboplatin AUC 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×4–6。維持 atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg IV q3w。",
+   "current": "Atezolizumab 1200 mg IV q3w（合併方案）",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "29863955"
+  },
+  "I09": {
+   "name": "第三期 NSCLC · 鞏固",
+   "study": "PACIFIC",
+   "trial": "Durvalumab 10 mg/kg IV q2w",
+   "current": "PACIFIC trial: durvalumab 10 mg/kg IV q2w, up to 12 months.\n1500 mg IV q4w is a label alternative for adults ≥30 kg; not the randomized PACIFIC trial schedule.",
+   "link": "",
+   "pmid": "28885881",
+   "note": "原研究採體重計量，固定劑量方案另有體重限制。"
+  },
+  "NeoN": {
+   "name": "非鱗狀 NSCLC · 術前",
+   "study": "CheckMate 816",
+   "trial": "Nivolumab 360 mg ＋ cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "35403841"
+  },
+  "NeoS": {
+   "name": "鱗狀 NSCLC · 術前",
+   "study": "CheckMate 816",
+   "trial": "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "35403841"
+  },
+  "I11": {
+   "name": "擴散期 SCLC · 一線",
+   "study": "IMpower133",
+   "trial": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d",
+   "current": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d; guideline also lists 1680 mg q28d schedule.",
+   "link": "",
+   "pmid": "30280641"
+  },
+  "I12": {
+   "name": "擴散期 SCLC · 一線",
+   "study": "CASPIAN",
+   "trial": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
+   "current": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
+   "link": "",
+   "pmid": "31590988"
+  },
+  "I14": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "CheckMate 9LA",
+   "trial": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，免疫治療至多 2 年。前 2 週期加 carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，化療 IV D1 q3w ×2。",
+   "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "33476593",
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+  },
+  "I15": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "CheckMate 9LA",
+   "trial": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，免疫治療至多 2 年。前 2 週期加 pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5 或 6），化療 IV D1 q3w ×2。",
+   "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "33476593",
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+  },
+  "Doc": {
+   "name": "NSCLC · 後線",
+   "study": "TAX 320",
+   "trial": "Docetaxel 75 mg/m² IV q3w（75 mg/m² 組）",
+   "current": "Docetaxel 75 mg/m² IV q3w",
+   "link": "",
+   "pmid": "10856094"
+  },
+  "Gem": {
+   "name": "NSCLC · 含鉑雙藥",
+   "study": "Gemcitabine + cisplatin vs etoposide + cisplatin · 21 天組",
+   "trial": "21 天方案範例：gemcitabine 1250 mg/m² IV D1、8 ＋ cisplatin 100 mg/m² IV D1。",
+   "current": "美國標示 21 天方案，依腎功能及療程核對。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86",
+   "pmid": "",
+   "article": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86"
+  },
+  "TopPO": {
+   "name": "SCLC · 復發",
+   "study": "Oral topotecan vs best supportive care",
+   "trial": "口服：2.3mg/m²/day D1–5，每21天。",
+   "current": "",
+   "link": "",
+   "pmid": "17135646"
+  },
+  "TopIV": {
+   "name": "SCLC · 復發",
+   "study": "Topotecan vs CAV",
+   "trial": "靜脈：1.5mg/m²/day D1–5，每21天，Topotecan-CAV原研究為30分鐘輸注。口服與IV不可用相同mg數直接替換。",
+   "current": "",
+   "link": "",
+   "pmid": "10080612"
+  },
+  "VinAdv": {
+   "name": "高齡晚期 NSCLC · 單藥",
+   "study": "ELVIS",
+   "trial": "Vinorelbine 30 mg/m² IV D1、8，q3w，至多 6 週期。",
+   "current": "",
+   "link": "",
+   "pmid": "9890172"
+  },
+  "Vin": {
+   "name": "NSCLC · 術後輔助",
+   "study": "JBR.10",
+   "trial": "Cisplatin 50 mg/m² IV D1、8 ＋ vinorelbine 25 mg/m² IV D1、8、15、22，q28d ×4（修訂劑量）。",
+   "current": "",
+   "link": "",
+   "pmid": "15972865"
+  },
+  "Oma": {
+   "name": "Omalizumab · 過敏性氣喘",
+   "study": "INNOVATE",
+   "current": "依治療前總 IgE 和體重，每 2 或 4 週皮下注射。治療期間勿用新測的總 IgE 重算。停藥未滿 1 年沿用原始 IgE，滿 1 年須重測。體重明顯改變需重查。",
+   "link": "https://www.csh.org.tw/into/pharm/DESC/XOLA.pdf#page=3",
+   "pmid": "15679715"
+  },
+  "Mep": {
+   "name": "Mepolizumab · 嗜酸性氣喘",
+   "study": "MENSA",
+   "current": "100 mg 皮下注射，每 4 週一次。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/nucala-epar-product-information_en.pdf",
+   "pmid": "25199059"
+  },
+  "Ben": {
+   "name": "Benralizumab · 嗜酸性氣喘",
+   "study": "SIROCCO / CALIMA",
+   "current": "30 mg 皮下注射，第 0、4、8 週各一次，之後每 8 週一次（下一次為第 16 週）。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/fasenra-epar-product-information_en.pdf",
+   "pmid": "27609408"
+  },
+  "Dup": {
+   "name": "Dupilumab · 氣喘",
+   "study": "QUEST / VENTURE",
+   "current": "依健保 6.2.9 分流，皆為皮下注射。\n口服類固醇依賴、合併中重度異位性皮膚炎或慢性鼻竇炎合併鼻息肉：起始 600 mg（300 mg ×2），第 2 週起每 2 週 300 mg。\n其餘符合者：起始 400 mg（200 mg ×2），第 2 週起每 2 週 200 mg。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/dupixent-epar-product-information_en.pdf",
+   "pmid": "29782217"
+  },
+  "Tez": {
+   "name": "Tezepelumab · 嚴重氣喘",
+   "study": "NAVIGATOR",
+   "current": "210 mg 皮下注射，每 4 週一次。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tezspire-epar-product-information_en.pdf",
+   "pmid": "33979488"
+  },
+  "Nin": {
+   "name": "Nintedanib · IPF／進行性纖維化 ILD／SSc-ILD",
+   "study": "INPULSIS / INBUILD / SENSCIS",
+   "current": "150 mg 隨餐口服，每日 2 次，約間隔 12 小時。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/ofev-epar-product-information_en.pdf"
+  },
+  "Pir": {
+   "name": "Pirfenidone · IPF",
+   "study": "Taniguchi et al. Japan IPF phase III",
+   "current": "台灣 Pirespa 200 mg 錠，飯後口服，每日 3 次。第 1–2 週每次 200 mg，第 3–4 週每次 400 mg，第 5 週起每次 600 mg（每日 1800 mg），依耐受度調整。",
+   "link": "https://www.csh.org.tw/DrugQuery/DrugSingle.aspx?ItemCode=PIRE"
+  },
+  "Tre": {
+   "name": "Trelegy Ellipta · COPD／氣喘",
+   "study": "IMPACT / CAPTAIN",
+   "current": "每日同一時間吸入 1 次，每次 1 吸。COPD 限 92/55/22 μg，氣喘依核准品規核對。吸後漱口。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/trelegy-ellipta-epar-product-information_en.pdf"
+  },
+  "Tri": {
+   "name": "Trimbow · COPD／氣喘",
+   "study": "TRILOGY / TRIMARAN / TRIGGER",
+   "current": "早晚各 2 吸，吸後漱口。COPD 依本版條文限 100/6/12.5 μg/dose。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/trimbow-epar-product-information_en.pdf"
+  },
+  "Ene": {
+   "name": "Enerzair Breezhaler · 氣喘",
+   "study": "IRIDIUM",
+   "current": "每日一次，以專用裝置吸入 1 粒膠囊內的藥粉，勿吞服膠囊，吸後漱口。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/enerzair-breezhaler-epar-product-information_en.pdf"
+  },
+  "Bre": {
+   "name": "Breztri Aerosphere · COPD",
+   "study": "ETHOS",
+   "current": "早晚各 2 吸，吸後漱口。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=715433dc-cb2b-43ea-b6df-c5b4177adc6c"
+  },
+  "Mon": {
+   "name": "Montelukast · 氣喘",
+   "study": "Reiss montelukast chronic asthma 1998",
+   "current": "10 mg 每晚口服一次，非急救藥物。留意嚴重神經精神不良反應。",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=482dcc92-b47f-4ea6-854a-f5ac2aea7842"
+  },
+  "Lor": {
+   "name": "Loratadine syrup · 過敏性鼻炎",
+   "study": "Loratadine allergic rhinitis placebo controlled",
+   "current": "10 mg 每日口服一次，依實際濃度換算體積。",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=19afd658-8c67-af44-e063-6394a90abada&type=display"
+  },
+  "Pem1": {
+   "name": "非鱗狀 NSCLC · 一線化療",
+   "study": "JMDB · Scagliotti",
+   "trial": "Cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w，至多 6 週期。",
+   "current": "",
+   "link": "",
+   "pmid": "18506025"
+  },
+  "Pem2": {
+   "name": "非鱗狀 NSCLC · 後線單用",
+   "study": "JMEI · Hanna",
+   "trial": "Pemetrexed 500 mg/m² IV D1 q3w。",
+   "current": "",
+   "link": "",
+   "pmid": "15117980"
+  },
+  "S1": {
+   "name": "NSCLC · 含鉑治療後",
+   "study": "EAST-LC",
+   "trial": "TS-1（tegafur/gimeracil/oteracil）依體表面積每日共 80、100 或 120 mg，分早晚兩次飯後口服。D1–28 用藥，休息 14 天，每 6 週一療程。單用，須另核對腎功能。",
+   "current": "",
+   "link": "",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469651/"
+  },
+  "UAd": {
+   "name": "肺腺癌 · 術後輔助",
+   "study": "Kato · JLCRG",
+   "trial": "UFT 以 tegafur 計 250 mg/m²/日，口服 2 年。",
+   "current": "",
+   "link": "",
+   "pmid": "15102997",
+   "note": "晚期肺癌 UFT ＋ cisplatin 的時程待確認，請勿套用術後劑量。"
+  }
+ },
+ "groups": {
+  "I01": "P1 A1 C1",
+  "I07": "PL NS AL TL",
+  "I08": "PL NN AL TL",
+  "I10": "NeoN NeoS",
+  "T23a": "T23",
+  "T23b": "T23",
+  "T23c": "T23",
+  "T23d": "T23",
+  "I13": ""
+ },
+ "rules": {
+  "6.1": "Tre Tri Ene Bre",
+  "6.2.2": "Lor",
+  "6.2.4": "Mon",
+  "6.2.6": "Oma",
+  "6.2.7": "Nin Pir",
+  "6.2.8": "Mep Ben",
+  "6.2.9": "Dup",
+  "6.2.10": "Tez",
+  "9.2": "I02 I03 I04 I05 I06 I11 I12 I14 I15 NeoS T10",
+  "9.3": "Doc",
+  "9.4": "Gem",
+  "9.5.1": "I02 I03 I06 I14 NeoS",
+  "9.5": "I02 I03 I06 I14 NeoS",
+  "9.9": "VinAdv Vin",
+  "9.11": "UAd",
+  "9.46": "S1",
+  "9.16.1": "TopIV",
+  "9.16.2": "TopPO",
+  "9.16": "TopIV TopPO",
+  "9.24": "T01 L01",
+  "9.26": "Pem1 Pem2 I04 I05 NeoN I15 T10",
+  "9.29": "T02 T07 L02 L03 L04",
+  "9.37": "T07 I06",
+  "9.45": "T03 L05",
+  "9.50": "T15 T18",
+  "9.59": "T14",
+  "9.60": "T11",
+  "9.69": "I01 I02 I03 I04 I05 I06 I07 NN I09 I10 I11 I12 I14 I15",
+  "9.80": "T24 T04 T08",
+  "9.81": "T13 T17",
+  "9.82": "T12 T16",
+  "9.83": "T06",
+  "9.91": "T21",
+  "9.93": "T19",
+  "9.95": "T23",
+  "9.101": "T22",
+  "9.126": "T10",
+  "9.131": "T20",
+  "9.138": "T05 T09"
+ }
+});</script><!--dose:end--></head>
+<body><header class="top"><a style="display:inline-block;margin:0 8px 14px 0;padding:8px 13px;border:1px solid #aadbd1;border-radius:20px;color:#fff;text-decoration:none;font-weight:700" href="https://weatlee.github.io/CHESTTOOLS/">← 回 CHESTTOOLS 首頁</a><a style="display:inline-block;margin-bottom:14px;padding:8px 13px;border:1px solid #aadbd1;border-radius:20px;color:#fff;text-decoration:none;font-weight:700" href="lung-cancer-nhi-pathway.html?v=2a33094b927ffbd9">肺癌選擇式查詢 →</a><br><small>TAIWAN NHI · OFFLINE ARCHIVE</small><h1>健保給付規定查詢</h1><p>第六節呼吸道藥物與第九節抗癌瘤藥物。可展開條文上下文及完整 IO 給付注意事項。</p></header><main class="wrap"><form class="search" id="form"><input id="q" value="" placeholder="輸入藥名、疾病或治療情境"><select id="section"><option value="">第六＋第九節</option><option value="6">第六節</option><option value="9">第九節</option></select><button>查詢</button></form><p class="hint">例如：nivolumab、惡性肋膜間質細胞瘤、肺癌 術前輔助。多個關鍵字需出現在同一段落；英文不分大小寫。</p><div class="grid"><section class="card"><h2 id="resultTitle">查詢結果</h2><div id="queryNote"></div><div id="contextActions"></div><div id="results">請輸入藥名、疾病或治療情境。</div></section><aside class="card"><h2>內建資料版本</h2><div id="status"></div><div class="notice">公開網頁為官方資料快照；正式申報請再次核對官方原始檔與生效日期。</div><h2 style="margin-top:26px">官方來源</h2><p><a href="https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html" target="_blank">最新版藥品給付規定</a></p><p><a href="https://www.nhi.gov.tw/ch/lp-3258-1.html?pi=1&ps=20" target="_blank">法規公告與修訂對照</a></p><p><a href="https://www.nhi.gov.tw/ch/cp-20749-4435c-3258-1.html">11/30 第 9.69 條更正公告</a>｜<a href="https://www.nhi.gov.tw/ch/dl-104307-6ede59713d2d49fbb0e1acdffd2853fb-1.pdf">修訂對照</a>；依 115.11.23 全文加公告補正。</p><section id="nhi-pending-1160101"><h2>即將生效：116/1/1 第九節修訂</h2><p>截至 2026/12/20 尚未生效；下列為公告摘要，未替換上方搜尋使用的分節全文。116/1/1 起申報請核對公告及修訂對照。</p><ul><li><strong>9.69 免疫檢查點抑制劑續用</strong>（2026-12-15 公告）：atezolizumab 納入評估為 iSD／SD 時可申請續用的藥品，從連續兩次 SD 不得續用的名單移除；durvalumab 與 tremelimumab 原限制及 durvalumab 用於 NSCLC 鞏固治療的例外不變。 <a href="https://www.nhi.gov.tw/ch/cp-20784-9bc2b-3258-1.html">官方公告</a>｜<a href="https://www.nhi.gov.tw/ch/dl-104900-23c64986be5b4991943cd6b4460879b8-1.pdf">修訂對照</a></li><li><strong>9.20、9.105、9.120、9.121：DLBCL</strong>（2026-12-15 公告）：Polatuzumab vedotin 新增與 R-CHP 併用的一線給付，限符合高風險等條件的成人，rituximab 不含 Mabthera。與 glofitamab、epcoritamab 的擇一／不得互換及接受本藥後不給付移植的規定，對 polatuzumab 改限第三線情境。 <a href="https://www.nhi.gov.tw/ch/cp-20785-9d0f4-3258-1.html">官方公告</a>｜<a href="https://www.nhi.gov.tw/ch/dl-104903-058868fc3650415e9730d9e21f16ba3a-1.pdf">修訂對照</a></li><li><strong>9.67 Ponatinib（Iclusig）</strong>（2026-12-11 公告）：新增新診斷 Ph+ ALL 成人併用化療；既往指定 TKI 失敗／不耐受或 T315I 的 Ph+ ALL 限單用。CML 條款移除加速期或急性期的限定；移除原 3 個月事前審查及再申請條款，停藥及基因檢測規定仍保留。 <a href="https://www.nhi.gov.tw/ch/cp-20773-4ed89-3258-1.html">官方公告</a>｜<a href="https://www.nhi.gov.tw/ch/dl-104664-b262087ec64e42f895ed81ba7eea4c5b-1.pdf">修訂對照</a></li></ul></section><section id="nhi-20261221-tracking"><h2>政策追蹤（2026/12/21 查核）</h2><p>12/17 第 85 次藥品共擬會議第 9 案討論 ICI 與 larotrectinib／pemigatinib 的擇一給付限制。截至查核日未在官方紀錄索引找到該次會議紀錄；議程不是給付公告，現行限制不變。<a href="https://www.nhi.gov.tw/ch/dl-104642-c293c7ff353b48f5a59d94de67fe0265-1.pdf">官方議程</a>｜<a href="https://www.nhi.gov.tw/ch/lp-4141-1.html">紀錄索引</a></p></section></aside></div></main><div class="modal" id="ioModal"><div class="modal-box"><div class="modal-head"><div><b>第 9.69 節</b>　免疫檢查點抑制劑完整規定</div><button id="closeModal">關閉</button></div><div id="ioContent"></div></div></div>
+<script>window.NHI_DATA_PARTS=[];</script><script src="nhi-data-01.js?v=2a33094b927ffbd9"></script><script src="nhi-data-02.js?v=2a33094b927ffbd9"></script><script src="nhi-data-03.js?v=2a33094b927ffbd9"></script><script src="nhi-data-04.js?v=2a33094b927ffbd9"></script><script src="nhi-data-05.js?v=2a33094b927ffbd9"></script><script src="nhi-data-06.js?v=2a33094b927ffbd9"></script><script src="nhi-data-07.js?v=2a33094b927ffbd9"></script><script src="nhi-data-08.js?v=2a33094b927ffbd9"></script><script src="nhi-data-09.js?v=2a33094b927ffbd9"></script><script id="embedded-data" type="application/json"></script><script>
 const DB=window.NHI_DATA_PARTS?JSON.parse(window.NHI_DATA_PARTS.join('')):JSON.parse(document.getElementById('embedded-data').textContent),$=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const ALIASES=[['惡性肋膜間質細胞瘤','惡性肋膜間皮瘤'],['肋膜間質細胞瘤','肋膜間皮瘤'],['惡性胸膜間皮瘤','惡性肋膜間皮瘤'],['胸膜間皮瘤','肋膜間皮瘤'],['mesothilioma','惡性肋膜間皮瘤'],['mesothelioma','惡性肋膜間皮瘤']];
-function normalizeQuery(value){let normalized=value;for(const [common,official] of ALIASES)normalized=normalized.replace(new RegExp(rx(common),'gi'),official);return normalized}
+function normalizeQuery(value){const drugs={asthma:'氣喘','喜瑞樂':'Omalizumab','uft':'Uracil-Tegafur','keytruda':'pembrolizumab','opdivo':'nivolumab','tecentriq':'atezolizumab','imfinzi':'durvalumab','yervoy':'ipilimumab','libtayo':'cemiplimab','tevimbra':'tislelizumab'};let normalized=Object.hasOwn(drugs,value.toLowerCase())?drugs[value.toLowerCase()]:value;for(const [common,official] of ALIASES)normalized=normalized.replace(new RegExp(rx(common),'gi'),official);return normalized}
 const PULMONARY_RX=/肺癌|肺腺癌|肺鱗狀細胞癌|肺腫瘤|非小細胞|小細胞肺|NSCLC|SCLC|間皮瘤|mesothelioma|mesothilioma|肋膜|胸膜/i;
 function sectionRows(section){return DB.paragraphs.filter(x=>x.section===section)}
 function isRuleHeading(row){return new RegExp('^'+row.section+'\\.\\d+\\.').test(row.text.trim())}
@@ -22,7 +750,7 @@ function primaryRuleBlocks(terms,section){return DB.paragraphs.filter(x=>(!secti
 function renderPrimaryRules(blocks,terms){const desktop=window.matchMedia('(min-width:761px)').matches;return blocks.map(block=>`<details class="primary-rule" ${desktop?'open':''}><summary><span>主要給付規定 · ${highlighted(block.heading.text,terms)}<br><small>第 ${block.rows[0].ordinal}–${block.rows.at(-1).ordinal} 段</small></span></summary><div class="primary-rule-body">${block.rows.map((x,i)=>`<div class="primary-rule-row ${rowDisplayClass(block.rows,i)}"><span class="meta">#${x.ordinal}</span> ${formattedRuleText(x,terms)}</div>`).join('')}</div></details>`).join('')}
 function renderRow(x,terms){return `<article class="result"><span class="tag">第${x.section}節</span><span class="meta">第 ${x.ordinal} 段 · ${esc(x.update_label)}</span><div class="result-text ${ruleLevelClass(x)}">${formattedRuleText(x,terms)}</div><div class="actions"><button onclick="toggleContext(${x.section},${x.ordinal},this)">顯示完整所屬條文</button></div><div class="context" hidden></div></article>`}
 function renderGroup(title,rows,terms,css=''){return `<section class="result-group ${css}"><h3>${title} · ${rows.length} 筆</h3>${rows.length?rows.map(x=>renderRow(x,terms)).join(''):'<div class="group-empty">本次查詢沒有此類結果。</div>'}</section>`}
-function run(){const original=$('q').value.trim();$('queryNote').innerHTML='';$('contextActions').innerHTML='';if(!original){$('resultTitle').textContent='查詢結果';$('results').textContent='請輸入藥名、疾病或治療情境。';return}const query=normalizeQuery(original),terms=query.split(/\s+/).filter(Boolean),sec=$('section').value;let rows=DB.paragraphs.filter(x=>(!sec||String(x.section)===sec)&&terms.every(t=>x.text.toLocaleLowerCase().includes(t.toLocaleLowerCase()))).slice(0,100),blocks=primaryRuleBlocks(terms,sec),primaryKeys=new Set(blocks.flatMap(b=>b.rows.map(x=>`${x.section}:${x.ordinal}`))),related=rows.filter(x=>!primaryKeys.has(`${x.section}:${x.ordinal}`));if(query!==original)$('queryNote').innerHTML=`<div class="notice">已將「${esc(original)}」對應為官方條文用語「${esc(query)}」。</div>`;$('resultTitle').textContent=blocks.length?`主要條文 ${blocks.length} 組 · 其他提及 ${related.length} 筆`:`查詢結果 · ${rows.length} 筆`;const ioRelated=/nivolumab|pembrolizumab|atezolizumab|avelumab|ipilimumab|durvalumab|tremelimumab|cemiplimab|dostarlimab|tislelizumab|免疫檢查點|間皮瘤/i.test(query);if(ioRelated&&rows.some(x=>x.section===9))$('contextActions').innerHTML='<div class="actions"><button class="io" onclick="showIO()">查看完整第 9.69 節 IO 給付規定</button></div>';const pulmonary=ranked(related.filter(isPulmonary)),other=ranked(related.filter(x=>!isPulmonary(x))),primaryHtml=renderPrimaryRules(blocks,terms),relatedHtml=related.length?renderGroup('其他提及：肺癌／胸腔腫瘤相關',pulmonary,terms)+renderGroup('其他提及：其他癌別',other,terms,'other'):'';$('results').innerHTML=blocks.length||rows.length?primaryHtml+relatedHtml:'找不到同時包含所有關鍵字的段落；請減少關鍵字後重試。'}
+function run(){const original=$('q').value.trim();$('queryNote').innerHTML='';$('contextActions').innerHTML='';if(!original){$('resultTitle').textContent='查詢結果';$('results').textContent='請輸入藥名、疾病或治療情境。';return}const query=normalizeQuery(original),terms=query.split(/\s+/).filter(Boolean),sec=$('section').value;let rows=DB.paragraphs.filter(x=>(!sec||String(x.section)===sec)&&terms.every(t=>x.text.toLocaleLowerCase().includes(t.toLocaleLowerCase()))).slice(0,100),blocks=primaryRuleBlocks(terms,sec),primaryKeys=new Set(blocks.flatMap(b=>b.rows.map(x=>`${x.section}:${x.ordinal}`))),related=rows.filter(x=>!primaryKeys.has(`${x.section}:${x.ordinal}`));if(query!==original)$('queryNote').innerHTML=`<div class="notice">已將「${esc(original)}」對應為官方條文用語「${esc(query)}」。</div>`;$('resultTitle').textContent=blocks.length?`主要條文 ${blocks.length} 組 · 其他提及 ${related.length} 筆`:`查詢結果 · ${rows.length} 筆`;const ioRelated=/nivolumab|pembrolizumab|atezolizumab|avelumab|ipilimumab|durvalumab|tremelimumab|cemiplimab|dostarlimab|tislelizumab|免疫檢查點|間皮瘤/i.test(query);if(ioRelated&&rows.some(x=>x.section===9))$('contextActions').innerHTML='<div class="actions"><button class="io" onclick="showIO()">查看完整第 9.69 節 IO 給付規定</button></div>';const pulmonary=ranked(related.filter(isPulmonary)),other=ranked(related.filter(x=>!isPulmonary(x))),primaryHtml=renderPrimaryRules(blocks,terms),relatedHtml=related.length?renderGroup('其他提及：肺癌／胸腔腫瘤相關',pulmonary,terms)+renderGroup('其他提及：其他癌別',other,terms,'other'):'';$('results').innerHTML=blocks.length||rows.length?NhiDose.search(rows,terms)+primaryHtml+relatedHtml:'找不到同時包含所有關鍵字的段落；請減少關鍵字後重試。'}
 function toggleContext(section,ordinal,button){const box=button.closest('.result').querySelector('.context');if(!box.hidden){box.hidden=true;button.textContent='顯示完整所屬條文';return}const current=DB.paragraphs.find(x=>x.section===section&&x.ordinal===ordinal),rows=ruleBlock(current);box.innerHTML=rows.map((x,i)=>`<div class="context-row ${x.ordinal===ordinal?'current':''} ${rowDisplayClass(rows,i)}"><span class="meta">#${x.ordinal}</span> ${formattedRuleText(x)}</div>`).join('');box.hidden=false;button.textContent='收合完整所屬條文'}
 function showIO(){const sectionRows=DB.paragraphs.filter(x=>x.section===9),start=sectionRows.findIndex(x=>/^9\.69\./.test(x.text));let end=sectionRows.findIndex((x,i)=>i>start&&/^9\.(?:7[0-9]|[89][0-9])\./.test(x.text));if(end<0)end=Math.min(sectionRows.length,start+500);const rows=sectionRows.slice(start,end);$('ioContent').innerHTML=rows.map((x,i)=>`<div class="io-row ${rowDisplayClass(rows,i)}"><span class="meta">#${x.ordinal}</span> ${formattedRuleText(x)}</div>`).join('');$('ioModal').classList.add('open');document.body.style.overflow='hidden'}
 $('form').addEventListener('submit',e=>{e.preventDefault();run()});$('closeModal').onclick=()=>{$('ioModal').classList.remove('open');document.body.style.overflow=''};$('ioModal').onclick=e=>{if(e.target===$('ioModal'))$('closeModal').click()};document.addEventListener('keydown',e=>{if(e.key==='Escape')$('closeModal').click()});$('status').innerHTML=DB.versions.map(v=>`<div class="status"><b>第${v.section}節</b>　${esc(v.update_label)}<br><span class="meta">生效：${v.effective_date?esc(v.effective_date):'未記錄，請核對官方公告'}</span><br><span class="meta">收錄：${esc(v.retrieved_at)}</span></div>`).join('');run();

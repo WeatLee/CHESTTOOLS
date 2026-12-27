@@ -69,7 +69,612 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
 
 .warn{grid-column:2;color:#b3261e;font-weight:650;font-size:14px}
 .body b{color:#8a2a1f}
-</style></head>
+</style><!--dose:start--><style>.rx-panel.rx-panel{margin:12px 0;border:1px solid #a6cfc9;border-radius:12px;background:#fff;color:#153747;font:15px/1.65 system-ui,sans-serif;text-align:left;overflow:hidden;min-width:0;max-width:100%;box-shadow:none}
+.rx-panel.rx-panel>summary{display:list-item;cursor:pointer;background:#edf8f5;color:#105e57;padding:10px 14px;font:bold 15px/1.6 system-ui,sans-serif;list-style:revert}
+.rx-panel.rx-panel>summary:after,.rx-panel.rx-panel>summary:before{content:none}
+.rx-panel small{font:13px/1.6 system-ui,sans-serif;color:#4c6672}
+.rx-panel summary small{margin-left:10px}
+.rx-inner{padding:12px 15px;overflow-wrap:anywhere}
+.rx-inner p{margin:0 0 9px;font-size:14px}
+.rx-item{padding:12px 0;border-top:1px solid #deebe9;white-space:pre-line}
+.rx-item>strong{display:block;color:#124a5a}
+.rx-item a{display:inline-block;color:#00675e;text-decoration:underline;text-underline-offset:3px}
+.rx-scroll{overflow:auto;max-height:60vh;isolation:isolate}
+.rx-scroll table{width:max-content;border-collapse:separate;border-spacing:2px;font-size:14px}
+.rx-scroll th,.rx-scroll td{padding:7px;text-align:center;background:#eef2f5;white-space:nowrap;line-height:1.45}
+.rx-scroll th{position:sticky;left:0;background:#20495a;color:#fff;z-index:1}
+.rx-scroll thead th{top:0;left:auto;z-index:2}
+.rx-scroll thead th:first-child{left:0;z-index:3}
+.rx-scroll td.two{background:#fff1dd;color:#703e0c}
+.rx-scroll td.four{background:#e0f5ed;color:#125646}
+.rx-scroll tr:hover td{box-shadow:inset 0 0 0 1px #357e77}
+.rx-panel,.rx-scroll{contain:inline-size}
+#results,section:has(>#results),.therapy-body,.card>.body{min-width:0}
+</style><script>(function installDose({items,groups,rules}) {
+  const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  const link = (url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>';
+  // Positive = every four weeks. Negative = every two weeks. Missing = no recommendation.
+  function xolair(){
+    const kg=[25,30,40,50,60,70,80,90,125,150];
+    const upper=[100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1500];
+    const grid=[
+      [75,75,75,150,150,150,150,150,300,300],
+      [150,150,150,300,300,300,300,300,450,600],
+      [150,150,225,300,300,450,450,450,600,-375],
+      [225,225,300,450,450,450,600,600,-450,-525],
+      [225,300,450,450,600,600,-375,-375,-525,-600],
+      [300,300,450,600,600,-375,-450,-450,-600],
+      [300,-225,450,600,-375,-450,-450,-525],
+      [-225,-225,-300,-375,-450,-450,-525,-600],
+      [-225,-225,-300,-375,-450,-525,-600],
+      [-225,-300,-375,-450,-525,-600],
+      [-225,-300,-375,-450,-600],
+      [-300,-300,-450,-525,-600],
+      [-300,-375,-450,-525],
+      [-300,-375,-525,-600]
+    ];
+    const bin=(a,i,start)=>(i?'&gt;'+a[i-1]:'≥'+start)+'–'+a[i];
+    return '<strong>台灣喜瑞樂仿單 113.06.27 · 表二、三合併</strong><p>列為治療前總 IgE（IU/mL），欄為體重（kg）。每格為每次皮下注射 mg 與間隔。上限含等號，— 表示無建議劑量。超出表列範圍不得投與。</p>'+
+      '<p>本版健保 6.2.6 初次申請總 IgE 為 30–1300 IU/mL，每月最多 2 次。仿單超過 1300 的列不代表給付。可左右捲動查表。</p>'+
+      '<div class="rx-scroll" tabindex="0" role="region" aria-label="喜瑞樂成人氣喘劑量表"><table><thead><tr><th>IgE ＼ kg</th>'+
+      kg.map((x,i)=>'<th scope="col">'+bin(kg,i,20)+'</th>').join('')+'</tr></thead><tbody>'+
+      grid.map((row,i)=>'<tr><th scope="row">'+bin(upper,i,30)+'</th>'+kg.map((_,j)=>{
+        const v=row[j];return v?'<td class="'+(v<0?'two':'four')+'">'+Math.abs(v)+' mg<br>每 '+(v<0?2:4)+' 週</td>':'<td>—</td>';
+      }).join('')+'</tr>').join('')+'</tbody></table></div>';
+  }
+  function entry(id){
+    const d=items[id];
+    const url=d.article||(d.pmid?'https://pubmed.ncbi.nlm.nih.gov/'+d.pmid+'/':'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(d.study.split(' / ')[0]+' '+(d.trial?'lung cancer':d.name.split(' ·')[0].split(' ')[0])));
+    return '<div class="rx-item"><strong>'+esc(d.name)+'</strong><div>研究　'+link(url,d.study+(d.pmid||d.article?'':'（PubMed 檢索）'))+'</div>'+
+      (d.trial?'<div><b>原研究</b>　'+esc(d.trial)+'</div>':'')+
+      (d.current?'<div><b>'+(d.trial?'現行參考':'成人打法')+'</b>　'+esc(d.current)+'</div>':'')+
+      (d.link?link(d.link,d.link.includes('ema.europa')?'歐盟仿單':d.link.includes('dailymed')?'美國仿單':id==='Oma'?'台灣仿單':'藥品資料'):'')+
+      (d.note?'<p>'+esc(d.note)+'</p>':'')+(d.protocol?'　'+link(d.protocol,'方案細節'):'')+(id==='Oma'?xolair():'')+'</div>';
+  }
+  const expand=ids=>[...new Set(ids.split(' ').flatMap(id=>(groups[id]??id).split(' ')).filter(id=>items[id]))];
+  function box(ids,scope='肺癌'){
+    const keys=expand(ids);
+    if(!keys.length)return '';
+    return '<details class="rx-panel"><summary>研究與打法 <small>成人 · '+scope+' · '+keys.length+' 項</small></summary>'+
+      '<div class="rx-inner"><p>待臨床校對。各項為獨立方案，請依適應症、器官功能與台灣仿單核對。研究療程及國外仿單不代表健保給付。</p>'+
+      keys.map(entry).join('')+
+      '<small>PO 口服 · IV 靜脈 · QD 每日一次 · BID 每日兩次 · D1 第 1 天 · q3w 每 3 週 · q21d 每 21 天</small></div></details>';
+  }
+  function search(rows,terms){
+    if(!rows.length)return '';
+    const q=terms.join(' ').toLowerCase();
+    if(/avelumab|tremelimumab|dostarlimab|乳癌|間皮瘤|肝癌|皮膚癌|胃癌|大腸|直腸|泌尿|頭頸|卵巢|黑色素|膀胱|腎癌|食道|子宮|淋巴瘤|胰臟|前列腺|攝護腺|膽道|白血病|鼻咽|骨髓瘤|mesothelioma|兒童|新生兒|早產/.test(q))return '';
+    const hits=new Set(rows);
+    const pendingUft=/uft|tegafur|9\.11/.test(q)&&/晚期|末期|轉移|cisplatin/.test(q);
+    if(pendingUft && rows.some(x=>x.section===9&&x.ordinal===88))return '<details class="rx-panel"><summary>研究與打法 · 成人肺癌</summary><div class="rx-inner">晚期 UFT ＋ cisplatin 時程待確認，不列劑量。</div></details>';
+    const section9=rows.some(x=>x.section===9);
+    const lungOnly=/肺癌|肺腺癌|nsclc|sclc|肺鱗/.test(q);
+    const asthmatic=/氣喘|哮喘|asthma/.test(q);
+    const found=new Set();
+    let key='',sub='';
+    const io={856:'I01 I07 I08 I09',857:'I09',858:'I01',859:'I07',860:'I08',896:'I10 I02 I03 I04 I05 I06 I14 I15',897:'I10',898:'NeoN',899:'NeoS',900:'I02 I03 I14',901:'I04 I05 I06 I15',902:'I11 I12'};
+    for(const row of DB.paragraphs){
+      const match=row.text.trim().match(/^([69]\.\d+(?:\.\d+)?)\./);
+      if(match){key=match[1];sub='';}
+      if(key==='6.1')sub=({4:'Tre',11:'Tri',17:'Ene',20:'Bre'})[row.ordinal]||sub;
+      if(!hits.has(row)||!rules[key]||lungOnly&&row.section!==9||asthmatic&&row.section!==6)continue;
+      if(key==='9.69' && row.ordinal!==853 && !io[row.ordinal])continue;
+      if(key==='9.11'&&row.ordinal===88)continue;
+      if(key.startsWith('9.') && !match && !/肺癌|肺腺癌|NSCLC|SCLC|小細胞肺|肺鱗|肺部|肺腫瘤/i.test(row.text) && !['9.80','9.81','9.82','9.83','9.101','9.126','9.131','9.138'].includes(key) && !io[row.ordinal])continue;
+      for(const id of expand((key==='9.69'&&io[row.ordinal])||sub||rules[key]))found.add(id);
+    }
+    const text=id=>[items[id].name,items[id].trial,items[id].current].join(' ').toLowerCase();
+    const names=Object.keys(items).flatMap(id=>text(id).match(/[a-z]{2,}(?:mab|nib|tinib|taxel|platin|trexed|fenidone|kast|adine|oside|tecan|citabine|relbine)\b/g)||[]);
+    const filter=[...new Set(names.concat(['tegafur','vinorelbine','erlotinib','etoposide','ipilimumab','gefitinib','tepotinib']))].filter(n=>q.includes(n));
+    const alias={xolair:'Oma',nucala:'Mep',fasenra:'Ben',dupixent:'Dup',tezspire:'Tez',ofev:'Nin',pirespa:'Pir',tagrisso:'T24 T04 T08'};
+    let keys=[...found].filter(id=>filter.every(n=>text(id).includes(n)));
+    for(const [name,ids] of Object.entries(alias))if(q.includes(name))keys=keys.filter(id=>ids.split(' ').includes(id));
+    if(asthmatic)keys=['Oma','Mep','Ben','Dup','Tez','Mon','Tre','Tri','Ene'].filter(id=>keys.includes(id)||(!filter.length&&rows.some(r=>r.section===6)&&/^(氣喘|哮喘|asthma)$/.test(q)));
+    if(section9 && /^肺癌$/.test(q))keys=expand(Object.entries(rules).filter(([k])=>k.startsWith('9.')).map(([,v])=>v).join(' '));
+    if(/非小細胞|nsclc/.test(q))keys=keys.filter(id=>!/(?:^| )SCLC/.test(items[id].name));
+    else if(/小細胞肺|sclc/.test(q))keys=keys.filter(id=>/(?:^| )SCLC/.test(items[id].name));
+    return box(keys.join(' '),keys.every(id=>items[id].trial)?'肺癌':keys.every(id=>!items[id].trial)?'呼吸道':'肺癌／呼吸道');
+  }
+  window.NhiDose={box,search};
+}
+)({
+ "items": {
+  "T01": {
+   "name": "EGFR · 一線",
+   "study": "IPASS",
+   "trial": "Gefitinib 250 mg PO QD",
+   "current": "Gefitinib 250 mg PO QD",
+   "link": "",
+   "pmid": "19692680"
+  },
+  "T02": {
+   "name": "EGFR · 一線",
+   "study": "EURTAC",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": "22285168"
+  },
+  "T03": {
+   "name": "EGFR · 一線",
+   "study": "LUX-Lung 3",
+   "trial": "Afatinib 40 mg PO QD",
+   "current": "Afatinib 40 mg PO QD",
+   "link": "",
+   "pmid": "23816960"
+  },
+  "T04": {
+   "name": "EGFR · 晚期一線",
+   "study": "FLAURA",
+   "trial": "Osimertinib 80 mg PO QD",
+   "current": "Osimertinib 80 mg PO QD",
+   "link": "",
+   "pmid": "29151359"
+  },
+  "T05": {
+   "name": "EGFR · 一線",
+   "study": "AENEAS",
+   "trial": "Aumolertinib 110 mg PO QD",
+   "current": "",
+   "link": "",
+   "pmid": "35580297"
+  },
+  "T06": {
+   "name": "EGFR · 一線",
+   "study": "ARCHER 1050",
+   "trial": "Dacomitinib 45 mg PO QD",
+   "current": "Dacomitinib 45 mg PO QD",
+   "link": "",
+   "pmid": "28958502"
+  },
+  "T07": {
+   "name": "EGFR · 合併治療",
+   "study": "NEJ026",
+   "trial": "Erlotinib 150 mg PO QD ＋ bevacizumab 15 mg/kg IV q3w",
+   "current": "Erlotinib 150 mg PO QD\nBevacizumab 15 mg/kg IV q3w",
+   "link": "",
+   "pmid": "30975627"
+  },
+  "T08": {
+   "name": "EGFR T790M · 二線",
+   "study": "AURA3",
+   "trial": "Osimertinib 80 mg PO QD",
+   "current": "Osimertinib 80 mg PO QD",
+   "link": "",
+   "pmid": "27959700"
+  },
+  "T09": {
+   "name": "EGFR T790M · 後線",
+   "study": "APOLLO",
+   "trial": "Aumolertinib 110 mg PO QD",
+   "current": "",
+   "link": "",
+   "pmid": "34801749"
+  },
+  "T10": {
+   "name": "EGFR exon 20 insertion · 一線",
+   "study": "PAPILLON",
+   "trial": "Amivantamab IV by weight + carboplatin AUC 5/pemetrexed 500 mg/m² IV q3w × 4; then amivantamab + pemetrexed",
+   "current": "Amivantamab IV \u003c80 kg: 1400 mg on weeks 1,2,3,4; then 1750 mg q3w from week 7 (day 43).\nAmivantamab IV ≥80 kg: 1750 mg on weeks 1,2,3,4; then 2100 mg q3w from week 7.\nSplit first dose over days 1/2 (day 1: 350 mg; day 2: remaining dose). No amivantamab on weeks 5/6.\nCarboplatin AUC 5 + pemetrexed 500 mg/m² IV q3w × 4 cycles; then pemetrexed maintenance with amivantamab.\nPremedication and infusion-reaction precautions required; IV schedule only.",
+   "link": "",
+   "pmid": "37870976",
+   "note": "首劑分兩天，實際體重分層見上方現行參考。"
+  },
+  "T11": {
+   "name": "ALK · 一線",
+   "study": "ALEX",
+   "trial": "Alectinib 600 mg PO BID",
+   "current": "Alectinib 600 mg PO BID with food",
+   "link": "",
+   "pmid": "28586279"
+  },
+  "T12": {
+   "name": "ALK · 一線",
+   "study": "ALTA-1L",
+   "trial": "Brigatinib 90 mg PO QD × 7 days then 180 mg QD",
+   "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
+   "link": "",
+   "pmid": "30280657"
+  },
+  "T13": {
+   "name": "ALK · 一線",
+   "study": "CROWN",
+   "trial": "Lorlatinib 100 mg PO QD",
+   "current": "Lorlatinib 100 mg PO QD",
+   "link": "",
+   "pmid": "33207094"
+  },
+  "T14": {
+   "name": "ALK · 一線",
+   "study": "ASCEND-4",
+   "trial": "Ceritinib 750 mg PO QD fasting (trial)",
+   "current": "Ceritinib 450 mg PO QD with food (current regimen).\nASCEND-4 used 750 mg PO QD fasting; do not label 450 mg fed as the trial dose.",
+   "link": "",
+   "pmid": "28126333",
+   "note": "研究使用空腹劑量，與現行隨餐劑量不同。"
+  },
+  "T15": {
+   "name": "ALK · 一線（給付另有限制）",
+   "study": "PROFILE 1014",
+   "trial": "Crizotinib 250 mg PO BID",
+   "current": "Crizotinib 250 mg PO BID",
+   "link": "",
+   "pmid": "25470694"
+  },
+  "T16": {
+   "name": "ALK · crizotinib 後",
+   "study": "ALTA",
+   "trial": "Brigatinib 180 mg 組先以 90 mg PO QD 導入 7 天，再 180 mg PO QD",
+   "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "T17": {
+   "name": "ALK · ALK TKI 後",
+   "study": "Lorlatinib global phase 2",
+   "trial": "Lorlatinib 100 mg PO QD",
+   "current": "Lorlatinib 100 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "T18": {
+   "name": "ROS1",
+   "study": "PROFILE 1001 (ROS1)",
+   "trial": "Crizotinib 250 mg PO BID",
+   "current": "Crizotinib 250 mg PO BID",
+   "link": "",
+   "pmid": "25264305"
+  },
+  "T19": {
+   "name": "ROS1",
+   "study": "STARTRK/ALKA integrated (ROS1)",
+   "trial": "Entrectinib 600 mg PO QD",
+   "current": "Entrectinib 600 mg PO QD",
+   "link": "",
+   "pmid": "31838015"
+  },
+  "T20": {
+   "name": "ROS1 · 後線",
+   "study": "TRIDENT-1",
+   "trial": "Repotrectinib 160 mg PO QD × 14 days then 160 mg PO BID",
+   "current": "Repotrectinib 160 mg PO QD × 14 days, then 160 mg PO BID",
+   "link": "",
+   "pmid": "38197815"
+  },
+  "T21": {
+   "name": "BRAF V600E",
+   "study": "BRF113928",
+   "trial": "Dabrafenib 150 mg PO BID + trametinib 2 mg PO QD",
+   "current": "Dabrafenib 150 mg PO BID + trametinib 2 mg PO QD.\nTake capsules/tablets fasting, at least 1 hour before or 2 hours after food.",
+   "link": "",
+   "pmid": "27283860"
+  },
+  "T22": {
+   "name": "MET exon 14 skipping",
+   "study": "VISION",
+   "trial": "Tepotinib 500 mg hydrochloride hydrate PO QD in paper (equivalent to 450 mg tepotinib active moiety)",
+   "current": "Tepotinib 450 mg PO QD with food (active-moiety dose).\nVISION describes 500 mg tepotinib hydrochloride hydrate, equivalent to 450 mg active tepotinib.",
+   "link": "",
+   "pmid": "32469185"
+  },
+  "T23": {
+   "name": "NTRK fusion · 肺癌",
+   "study": "Larotrectinib pooled (NTRK)",
+   "trial": "Adults: larotrectinib 100 mg PO BID",
+   "current": "Larotrectinib 100 mg PO BID",
+   "link": "",
+   "pmid": "29466156"
+  },
+  "T24": {
+   "name": "EGFR · 術後輔助",
+   "study": "ADAURA",
+   "trial": "Osimertinib 80 mg PO QD，至多 3 年，復發或無法耐受時提前停止。",
+   "current": "Osimertinib 80 mg PO QD，術後至多 3 年。",
+   "link": "",
+   "pmid": "32955177"
+  },
+  "L01": {
+   "name": "NSCLC · 後線",
+   "study": "INTEREST",
+   "trial": "Gefitinib 250 mg PO QD",
+   "current": "Gefitinib 250 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L02": {
+   "name": "NSCLC · 二線",
+   "study": "BR.21",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L03": {
+   "name": "NSCLC · 三線",
+   "study": "BR.21",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L04": {
+   "name": "化療後維持",
+   "study": "SATURN",
+   "trial": "Erlotinib 150 mg PO QD",
+   "current": "Erlotinib 150 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "L05": {
+   "name": "NSCLC · 後線",
+   "study": "LUX-Lung 8",
+   "trial": "Afatinib 40 mg PO QD",
+   "current": "Afatinib 40 mg PO QD",
+   "link": "",
+   "pmid": ""
+  },
+  "P1": {
+   "name": "NSCLC · 一線單用",
+   "study": "KEYNOTE-024",
+   "trial": "Pembrolizumab 200 mg IV q3w，至多 35 週期",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "27718847"
+  },
+  "A1": {
+   "name": "NSCLC · 一線單用",
+   "study": "IMpower110",
+   "trial": "Atezolizumab 1200 mg IV q3w",
+   "current": "Atezolizumab 840 mg IV q2w、1200 mg IV q3w 或 1680 mg IV q4w",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "32997907"
+  },
+  "C1": {
+   "name": "NSCLC · 一線單用",
+   "study": "EMPOWER-Lung 1",
+   "trial": "Cemiplimab 350 mg IV q3w，至多 2 年",
+   "current": "Cemiplimab 350 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/libtayo-epar-product-information_en.pdf",
+   "pmid": "33581821"
+  },
+  "PL": {
+   "name": "NSCLC · 後線單用",
+   "study": "KEYNOTE-010",
+   "trial": "Pembrolizumab 2 或 10 mg/kg IV q3w（分組研究）",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "26712084"
+  },
+  "NS": {
+   "name": "鱗狀 NSCLC · 後線",
+   "study": "CheckMate 017",
+   "trial": "Nivolumab 3 mg/kg IV q2w",
+   "current": "Nivolumab 240 mg IV q2w 或 480 mg IV q4w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "26028407"
+  },
+  "NN": {
+   "name": "非鱗狀 NSCLC · 後線",
+   "study": "CheckMate 057",
+   "trial": "Nivolumab 3 mg/kg IV q2w",
+   "current": "Nivolumab 240 mg IV q2w 或 480 mg IV q4w",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "26412456"
+  },
+  "AL": {
+   "name": "NSCLC · 後線單用",
+   "study": "OAK",
+   "trial": "Atezolizumab 1200 mg IV q3w",
+   "current": "Atezolizumab 840 mg IV q2w、1200 mg IV q3w 或 1680 mg IV q4w",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "27979383"
+  },
+  "TL": {
+   "name": "NSCLC · 後線單用",
+   "study": "RATIONALE-303",
+   "trial": "Tislelizumab 200 mg IV q3w",
+   "current": "Tislelizumab 200 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "36184068"
+  },
+  "I02": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "KEYNOTE-407",
+   "trial": "Pembrolizumab 200 mg ＋ carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，均 IV D1 q3w ×4，接續 pembrolizumab 200 mg q3w，總計至多 35 週期。",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。化療仍 q3w ×4。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "30280635"
+  },
+  "I03": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "RATIONALE-307",
+   "trial": "Tislelizumab 200 mg ＋ carboplatin AUC 5 ＋ paclitaxel 175 mg/m²，均 IV D1 q3w ×4–6，接續 tislelizumab 200 mg IV q3w。",
+   "current": "Tislelizumab 200 mg IV q3w。本版健保合併化療至多 4 個療程。",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549530/"
+  },
+  "I04": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "KEYNOTE-189",
+   "trial": "Pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5），均 IV D1 q3w ×4，接續 pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。Pembrolizumab 至多 35 週期。",
+   "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。Pemetrexed 仍 q3w。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
+   "pmid": "29658856"
+  },
+  "I05": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "RATIONALE-304",
+   "trial": "Tislelizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5），均 IV D1 q3w ×4–6，接續 tislelizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。",
+   "current": "Tislelizumab 200 mg IV q3w",
+   "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549519/"
+  },
+  "I06": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "IMpower150",
+   "trial": "Atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg ＋ carboplatin AUC 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×4–6。維持 atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg IV q3w。",
+   "current": "Atezolizumab 1200 mg IV q3w（合併方案）",
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "29863955"
+  },
+  "I09": {
+   "name": "第三期 NSCLC · 鞏固",
+   "study": "PACIFIC",
+   "trial": "Durvalumab 10 mg/kg IV q2w",
+   "current": "PACIFIC trial: durvalumab 10 mg/kg IV q2w, up to 12 months.\n1500 mg IV q4w is a label alternative for adults ≥30 kg; not the randomized PACIFIC trial schedule.",
+   "link": "",
+   "pmid": "28885881",
+   "note": "原研究採體重計量，固定劑量方案另有體重限制。"
+  },
+  "NeoN": {
+   "name": "非鱗狀 NSCLC · 術前",
+   "study": "CheckMate 816",
+   "trial": "Nivolumab 360 mg ＋ cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "35403841"
+  },
+  "NeoS": {
+   "name": "鱗狀 NSCLC · 術前",
+   "study": "CheckMate 816",
+   "trial": "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "35403841"
+  },
+  "I11": {
+   "name": "擴散期 SCLC · 一線",
+   "study": "IMpower133",
+   "trial": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d",
+   "current": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d; guideline also lists 1680 mg q28d schedule.",
+   "link": "",
+   "pmid": "30280641"
+  },
+  "I12": {
+   "name": "擴散期 SCLC · 一線",
+   "study": "CASPIAN",
+   "trial": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
+   "current": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
+   "link": "",
+   "pmid": "31590988"
+  },
+  "I14": {
+   "name": "鱗狀 NSCLC · 一線",
+   "study": "CheckMate 9LA",
+   "trial": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，免疫治療至多 2 年。前 2 週期加 carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，化療 IV D1 q3w ×2。",
+   "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "33476593",
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+  },
+  "I15": {
+   "name": "非鱗狀 NSCLC · 一線",
+   "study": "CheckMate 9LA",
+   "trial": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，免疫治療至多 2 年。前 2 週期加 pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5 或 6），化療 IV D1 q3w ×2。",
+   "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
+   "pmid": "33476593",
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+  },
+  "Doc": {
+   "name": "NSCLC · 後線",
+   "study": "TAX 320",
+   "trial": "Docetaxel 75 mg/m² IV q3w（75 mg/m² 組）",
+   "current": "Docetaxel 75 mg/m² IV q3w",
+   "link": "",
+   "pmid": "10856094"
+  },
+  "Gem": {
+   "name": "NSCLC · 含鉑雙藥",
+   "study": "Gemcitabine + cisplatin vs etoposide + cisplatin · 21 天組",
+   "trial": "21 天方案範例：gemcitabine 1250 mg/m² IV D1、8 ＋ cisplatin 100 mg/m² IV D1。",
+   "current": "美國標示 21 天方案，依腎功能及療程核對。",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86",
+   "pmid": "",
+   "article": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86"
+  },
+  "TopPO": {
+   "name": "SCLC · 復發",
+   "study": "Oral topotecan vs best supportive care",
+   "trial": "口服：2.3mg/m²/day D1–5，每21天。",
+   "current": "",
+   "link": "",
+   "pmid": "17135646"
+  },
+  "TopIV": {
+   "name": "SCLC · 復發",
+   "study": "Topotecan vs CAV",
+   "trial": "靜脈：1.5mg/m²/day D1–5，每21天，Topotecan-CAV原研究為30分鐘輸注。口服與IV不可用相同mg數直接替換。",
+   "current": "",
+   "link": "",
+   "pmid": "10080612"
+  },
+  "VinAdv": {
+   "name": "高齡晚期 NSCLC · 單藥",
+   "study": "ELVIS",
+   "trial": "Vinorelbine 30 mg/m² IV D1、8，q3w，至多 6 週期。",
+   "current": "",
+   "link": "",
+   "pmid": "9890172"
+  },
+  "Vin": {
+   "name": "NSCLC · 術後輔助",
+   "study": "JBR.10",
+   "trial": "Cisplatin 50 mg/m² IV D1、8 ＋ vinorelbine 25 mg/m² IV D1、8、15、22，q28d ×4（修訂劑量）。",
+   "current": "",
+   "link": "",
+   "pmid": "15972865"
+  },
+  "Pem1": {
+   "name": "非鱗狀 NSCLC · 一線化療",
+   "study": "JMDB · Scagliotti",
+   "trial": "Cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w，至多 6 週期。",
+   "current": "",
+   "link": "",
+   "pmid": "18506025"
+  },
+  "Pem2": {
+   "name": "非鱗狀 NSCLC · 後線單用",
+   "study": "JMEI · Hanna",
+   "trial": "Pemetrexed 500 mg/m² IV D1 q3w。",
+   "current": "",
+   "link": "",
+   "pmid": "15117980"
+  },
+  "S1": {
+   "name": "NSCLC · 含鉑治療後",
+   "study": "EAST-LC",
+   "trial": "TS-1（tegafur/gimeracil/oteracil）依體表面積每日共 80、100 或 120 mg，分早晚兩次飯後口服。D1–28 用藥，休息 14 天，每 6 週一療程。單用，須另核對腎功能。",
+   "current": "",
+   "link": "",
+   "pmid": "",
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469651/"
+  },
+  "UAd": {
+   "name": "肺腺癌 · 術後輔助",
+   "study": "Kato · JLCRG",
+   "trial": "UFT 以 tegafur 計 250 mg/m²/日，口服 2 年。",
+   "current": "",
+   "link": "",
+   "pmid": "15102997",
+   "note": "晚期肺癌 UFT ＋ cisplatin 的時程待確認，請勿套用術後劑量。"
+  }
+ },
+ "groups": {
+  "I01": "P1 A1 C1",
+  "I07": "PL NS AL TL",
+  "I08": "PL NN AL TL",
+  "I10": "NeoN NeoS",
+  "T23a": "T23",
+  "T23b": "T23",
+  "T23c": "T23",
+  "T23d": "T23",
+  "I13": ""
+ },
+ "rules": {}
+});</script><!--dose:end--></head>
 <body>
 <header><small>NHI QUICK FINDER · pending-clinical-review</small><h1>健保特殊藥物快找</h1><p>肺癌與惡性間皮瘤的免疫、標靶藥物。點幾個條件，看目前可能適用的健保給付；化療不在範圍。<span id="ver"></span></p></header>
 <main><div class="layout">
@@ -80,7 +685,7 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
 <div id="cards"></div>
 </section></div></main>
 <footer>卡片上的「一行重點」與「條文」逐字取自健保署第九節（僅刪除修訂日期與項次）；標籤、待確認、紅字提示與排序是本頁加註，<b>尚待使用者校對</b>，不代表臨床建議或已驗證；請以健保署最新公告與完整條文為準。只有「確定不符合」的藥才會隱藏，條件未答的卡片會保留並標「待確認」。<br>資料來源：<span id="src"></span></footer>
-<script>const DATA={"version":"0.1","updated":"2026/10/28","source":"健保署第九節 115.9.22（115/10/1 生效）；整理自 ../nhi-drug-rules 資料庫 versions id=3；草稿待使用者校對","status":"pending-clinical-review","fullTextBase":"nhi-drug-rules.html","ioCommon":["每位病人每個適應症限給付一種免疫檢查點抑制劑且不得互換，治療期間亦不可合併申報該適應症之標靶藥物（atezolizumab與bevacizumab併用於晚期肝細胞癌第一線用藥及非鱗狀非小細胞肺癌第一線用藥除外），無效後或給付時程期滿後則不再給付該適應症相關之標靶藥物。（enfortumab vedotin用於局部晚期或轉移性泌尿道上皮癌第三線用藥及cetuximab用於頭頸部鱗狀細胞癌(不含鼻咽癌) 除外 ）。","給付時程期限：自初次處方用藥日起算2年（pembrolizumab用於早期三陰性乳癌依前述給付時程期限至多使用17個療程、durvalumab用於鞏固治療自初次處方用藥日起算1年、nivolumab用於非小細胞肺癌術前輔助治療至多使用3個療程）。"],"cards":[{"id":"T01","kind":"targeted","title":"Gefitinib · 一線","brief":"具有EGFR-TK基因突變之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","need":"EGFR-TK 突變"},"line":["1"],"pdl1":null,"flags":[],"conditions":["用於第一線用藥：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，及EGFR-TK基因突變檢測報告。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與erlotinib及afatinib不得併用。","本藥品於第一線使用時，與osimertinib、dacomitinib、bevacizumab併用erlotinib之治療組合及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。","如需更換使用osimertinib或aumolertinib，必須符合osimertinib或aumolertinib第一線使用於具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之限制。","如需更換使用dacomitinib，必須符合dacomitinib第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性肺腺癌之限制。","如需更換使用bevacizumab併用erlotinib之治療組合，必須符合bevacizumab第一線使用於具有EGFR Exon 21 L858R突變且腦轉移之無法手術切除的轉移性（第Ⅳ期）非鱗狀非小細胞肺癌肺腺癌之限制。"],"notes":[],"src":"9.24-1(1)","q":"gefitinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T02","kind":"targeted","title":"Erlotinib · 一線","brief":"適用於具有EGFR-TK突變之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","need":"EGFR-TK 突變"},"line":["1"],"pdl1":null,"flags":[],"conditions":["每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。","本藥品於第一線使用時，與osimertinib、dacomitinib及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。","如需更換使用osimertinib或aumolertinib，必須符合osimertinib或aumolertinib第一線使用於具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之限制。","如需更換使用dacomitinib，必須符合dacomitinib第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性肺腺癌之限制。"],"notes":[],"src":"9.29-1(1)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T03","kind":"targeted","title":"Afatinib · 一線","brief":"具有EGFR-TK基因突變之局部晚期或轉移性(即第ⅢB、ⅢC期或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","need":"EGFR-TK 突變"},"line":["1"],"pdl1":null,"flags":[],"conditions":["用於具有EGFR-TK基因突變之局部晚期或轉移性肺腺癌之第一線治療：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，及EGFR-TK基因突變檢測報告。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","使用本藥品後，除因耐受性不良，否則不得轉換類似藥理機轉之其他酪胺酸激酶阻斷劑（tyrosine kinase inhibitor, TKI）。","本藥品與gefitinib及erlotinib不得併用。","本藥品於第一線使用時，與osimertinib、dacomitinib、bevacizumab併用erlotinib之治療組合及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。","如需更換使用osimertinib或aumolertinib，必須符合osimertinib或aumolertinib第一線使用於具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之限制。","如需更換使用dacomitinib，必須符合dacomitinib第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性肺腺癌之限制。","如需更換使用bevacizumab併用erlotinib之治療組合，必須符合bevacizumab第一線使用於具有EGFR Exon 21 L858R突變且腦轉移之無法手術切除的轉移性（第Ⅳ期）非鱗狀非小細胞肺癌肺腺癌之限制。"],"notes":[],"src":"9.45-1(1)","q":"afatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T04","kind":"targeted","title":"Osimertinib · 一線","brief":"具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之第一線治療。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex19del","l858r"],"need":"EGFR Exon 19 Del 或 Exon 21 L858R"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","用於第一線治療用藥：與gefitinib、erlotinib、afatinib、dacomitinib及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。如需更換使用本藥品，必須符合本藥品具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患。","每日限用1粒。"],"notes":[],"src":"9.80-1(1)","q":"osimertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T05","kind":"targeted","title":"Aumolertinib · 一線","brief":"具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病人之第一線治療。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex19del","l858r"],"need":"EGFR Exon 19 Del 或 Exon 21 L858R"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","用於第一線治療用藥：與gefitinib、erlotinib、afatinib、dacomitinib及osimertinib僅得擇一使用，除因耐受性不良，不得互換。如需更換使用本藥品，必須符合本藥品具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患。","每日限給付2粒。"],"notes":[],"src":"9.138-1(1)","q":"aumolertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T06","kind":"targeted","title":"Dacomitinib · 一線","brief":"限單獨使用具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移 (non-CNS)之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex19del","l858r"],"need":"EGFR Exon 19 Del 或 Exon 21 L858R"},"line":["1"],"pdl1":null,"flags":[],"conditions":["病歷應留存確實患有肺腺癌之病理或細胞檢查報告，及EGFR-TK基因突變檢測報告。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib、erlotinib、afatinib、osimertinib及aumolertinib，僅得擇一使用，除因耐受性不良，不得互換。如需更換使用本藥品，必須符合本藥品第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)肺腺癌之限制。","每日限用1粒。"],"notes":[],"src":"9.83-1","q":"dacomitinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","warn":"需無腦轉移","bold":["無腦轉移 (non-CNS)","無腦轉移(non-CNS)"]},{"id":"T07","kind":"targeted","title":"Bevacizumab ＋ Erlotinib · 一線","brief":"Bevacizumab與 erlotinib併用，作為無法手術切除的轉移性(第Ⅳ期)且帶有表皮生長因子受體(EGFR) Exon 21 L858R 活化性突變之腦轉移非鱗狀非小細胞肺癌病患的第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"egfr","sub":["l858r"],"need":"EGFR Exon 21 L858R 突變"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["Erlotinib與bevacizumab(除Zirabev以外)併用，作為無法手術切除的轉移性（第Ⅳ期）且帶有表皮生長因子受體(EGFR) Exon 21 L858R活性化突變之腦轉移非鱗狀非小細胞肺癌病患的第一線治療。","須經事前審查核准後使用：","每次申請之療程以 12 週為限。","初次申請時需檢附表皮生長因子受體(EGFR) Exon 21 L858R 活化性突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請必須提出客觀證據（如：影像學）證實無惡化，才可繼續使用。","Bevacizumab併用erlotinib於第一線治療時，該治療組合與gefitinib、afatinib 僅得擇一使用，除因耐受性不良，不得互換。","使用劑量：限7.5mg/kg，每三週1次。"],"notes":[],"combo":"bevacizumab","src":"9.37-5、9.29-2","q":"bevacizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","warn":"需腦轉移","bold":["腦轉移"]},{"id":"T08","kind":"targeted","title":"Osimertinib · 二線 T790M","brief":"先前已使用過EGFR標靶藥物gefitinib、erlotinib、afatinib或dacomitinib治療失敗，且具有EGFR T790M基因突變之局部侵犯性或轉移性之非小細胞肺癌之第二線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"egfr","sub":["t790m"],"need":"EGFR T790M 突變"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","用於第二線治療用藥：須符合本藥品具有EGFR T790M基因突變，及檢附曾經接受gefitinib、erlotinib、afatinib或dacomitinib治療之證明，以及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。與aumolertinib擇一使用，除因耐受不良，不得互換。","每日限用1粒。"],"notes":[],"src":"9.80-1(2)","q":"osimertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T09","kind":"targeted","title":"Aumolertinib · 二線 T790M","brief":"先前已接受過EGFR標靶藥物 gefitinib、erlotinib、afatinib 、dacomitinib治療失敗，且具有EGFR T790M基因突變之局部侵犯性或轉移性之非小細胞肺癌之第二線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"egfr","sub":["t790m"],"need":"EGFR T790M 突變"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","每日限給付2粒。"],"notes":[],"src":"9.138-1(2)","q":"aumolertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T10","kind":"targeted","title":"Amivantamab ＋ Carboplatin ＋ Pemetrexed · 一線","brief":"與carboplatin 及pemetrexed 併用，適用於罹患帶有表皮生長因子受體(EGFR) exon 20 插入突變之局部晚期或轉移性非小細胞肺癌(NSCLC)的成人病人，作為第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex20ins"],"need":"EGFR exon 20 插入突變"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["需經事前審查核准後使用：","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及檢具表皮生長因子受體(EGFR) exon 20插入突變分析檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時需檢附療效評估資料，若病情惡化即不得再次申請。"],"notes":[],"combo":"carboplatin、pemetrexed","src":"9.126-1","q":"amivantamab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T11","kind":"targeted","title":"Alectinib · 一線","brief":"適用於ALK陽性之晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用:","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告及ALK突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Alectinib與ceritinib、crizotinib、brigatinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限1200mg。"],"notes":[],"src":"9.60","q":"alectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T12","kind":"targeted","title":"Brigatinib · 一線","brief":"適用於ALK陽性的晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["需經事前審查核准後使用：","每次申請事前審查之療程以3個月為限，每3個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Brigatinib與alectinib、ceritinib、crizotinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限180mg。"],"notes":[],"src":"9.82-1","q":"brigatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T13","kind":"targeted","title":"Lorlatinib · 一線","brief":"適用於ALK陽性的晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Lorlatinib與alectinib、ceritinib、crizotinib、brigatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。"],"notes":[],"src":"9.81-1","q":"lorlatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T14","kind":"targeted","title":"Ceritinib · 一線","brief":"適用於ALK陽性之晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告及ALK突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Ceritinib與crizotinib、alectinib、brigatinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限450mg。"],"notes":[],"src":"9.59","q":"ceritinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T15","kind":"targeted","title":"Crizotinib · 一線","brief":"適用於ALK陽性之晚期非小細胞肺癌第一線治療，且於113年9月1日前經審核同意用藥，後續評估符合續用申請條件者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["僅續用","需事前審查"],"conditions":["須經事前審查核准後使用:","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告，或ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","Crizotinib與ceritinib、alectinib、brigatinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限500mg。"],"notes":[],"src":"9.50","q":"crizotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T16","kind":"targeted","title":"Brigatinib · crizotinib 惡化後","brief":"適用於在crizotinib治療中惡化之ALK陽性的晚期非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["需經事前審查核准後使用。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。","每日最大劑量限180mg。"],"notes":[],"src":"9.82-2","q":"brigatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T17","kind":"targeted","title":"Lorlatinib · ALK 抑制劑惡化後","brief":"適用於在ceritinib、alectinib或brigatinib治療中惡化之ALK陽性的晚期非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用。","每次申請事前審查之療程以三個月為限，每三個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。"],"notes":[],"src":"9.81-2","q":"lorlatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T18","kind":"targeted","title":"Crizotinib · ROS-1","brief":"單獨使用於ROS-1陽性之晚期非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ros1","need":"ROS-1 陽性"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用:","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告，或ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","Crizotinib與entrectinib用於ROS-1陽性之晚期非小細胞肺癌時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限500mg。"],"notes":[],"src":"9.50","q":"crizotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T19","kind":"targeted","title":"Entrectinib · ROS-1","brief":"單獨使用於ROS-1陽性之局部晚期或轉移性非小細胞肺癌的成人病人。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ros1","need":"ROS-1 陽性"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，以及符合診斷之ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以三個月為限，每三個月需再次申請，再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每隔8週需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","Entrectinib與crizotinib用於ROS-1陽性之晚期非小細胞肺癌時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限600mg。"],"notes":[],"src":"9.93","q":"entrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T20","kind":"targeted","title":"Repotrectinib · crizotinib 或 entrectinib 惡化後","brief":"單獨給付於在crizotinib或entrectinib治療中惡化之ROS1陽性之局部晚期或轉移性非小細胞肺癌的成人病人。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ros1","need":"ROS-1 陽性"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，以及符合診斷之ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查以3個月為限，再次申請時需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每隔8週需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","每日最大劑量限320mg。"],"notes":[],"src":"9.131","q":"repotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T21","kind":"targeted","title":"Dabrafenib ＋ Trametinib · BRAF V600E","brief":"Dabrafenib與trametinib併用於治療BRAF V600E突變之轉移性(第IV期)非小細胞肺癌成人病人：","hist":"nsclc","stage":["iv"],"gene":{"type":"braf","need":"BRAF V600E 突變"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["作為先前已接受過第一線含鉑化學治療，但仍惡化的轉移性(第IV期)非小細胞肺癌成人病人第二線治療，使用本品無效後則不再給付該適應症相關之免疫檢查點PD-1、PD-L1抑制劑。","須經事前審查核准後使用:","初次申請時需檢附確實患有非小細胞肺癌之病理或細胞檢查報告以及 BRAF V600E 突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。"],"notes":[],"combo":"trametinib（與 dabrafenib 併用）","src":"9.91-4","q":"dabrafenib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T22","kind":"targeted","title":"Tepotinib · MET exon 14 skipping","brief":"適用於治療轉移性非小細胞肺癌的成人病人，其腫瘤帶有導致間質上皮轉化因子外顯子14 跳讀式突變(MET exon 14 skipping mutation)。","hist":"nsclc","stage":["iv"],"gene":{"type":"met","need":"MET exon 14 skipping 突變"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用:","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告,以及符合診斷之間質上皮轉化因子外顯子14跳讀式突變(MET exon 14 skipping mutation)檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。","使用本品無效後則不再給付該適應症相關之免疫檢查點PD-1、PD-L1抑制劑。","每日最多處方2粒。"],"notes":[],"src":"9.101","q":"tepotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23a","kind":"targeted","title":"Larotrectinib · NTRK（不適合化療）","brief":"不適合接受化學治療之晚期非小細胞肺癌成人患者，非鱗狀癌者需為EGFR/ALK/ROS-1 腫瘤基因原生型、鱗狀癌者需為EGFR/ALK 腫瘤基因原生型。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)I","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23b","kind":"targeted","title":"Larotrectinib · NTRK（鱗狀含鉑失敗後）","brief":"先前已使用過platinum 類化學治療失敗後，又有疾病惡化，且EGFR/ALK 腫瘤基因為原生型之晚期鱗狀非小細胞肺癌患者。","hist":"sq","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)II","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23c","kind":"targeted","title":"Larotrectinib · NTRK（肺腺癌二線化療以上失敗後）","brief":"先前已使用過platinum 類及docetaxel /paclitaxel 類二線(含)以上化學治療均失敗，又有疾病惡化，且EGFR/ALK/ROS-1 腫瘤基因為原生型之晚期非小細胞肺腺癌患者。","hist":"adeno","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":["3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)III","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23d","kind":"targeted","title":"Larotrectinib · NTRK（EGFR 突變 TKI 抗性）","brief":"先前曾接受過至少一線anti-EGFR TKI 治療失敗，且因NTRK 基因融合對anti-EGFR TKI 產生抗性之局部侵犯性或轉移性之EGFR 突變非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)IV","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I01","kind":"io","mode":"mono","title":"單用 · 轉移性 NSCLC 一線","brief":"非小細胞肺癌第一線用藥：轉移性非小細胞肺癌成人病人，非鱗狀癌者需為EGFR/ALK/ROS-1腫瘤基因原生型、鱗狀癌者需為EGFR/ALK腫瘤基因原生型。","hist":"nsclc","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk"]}},"line":["1"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]},{"drug":"Atezolizumab","metric":"TC≥50% 或 IC≥10%","assay":"Ventana SP142","b":["ge50"],"alt":"IC≥10%"},{"drug":"Cemiplimab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P013","q":"pembrolizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I02","kind":"io","mode":"combo","title":"Pembrolizumab ＋ Carboplatin ＋ Paclitaxel · 鱗狀一線","brief":"轉移性鱗狀非小細胞肺癌第一線用藥：限pembrolizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用pembrolizumab治療，或限tislelizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用tislelizumab治療。","hist":"sq","stage":["iv"],"gene":{"type":"any"},"line":["1"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS 1–49%","assay":"Dako 22C3 或 Ventana SP263","b":["1_49"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"carboplatin、paclitaxel（至多 4 療程）","src":"9.69-2(2)、表 P014","q":"pembrolizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I03","kind":"io","mode":"combo","title":"Tislelizumab ＋ Carboplatin ＋ Paclitaxel · 鱗狀一線","brief":"轉移性鱗狀非小細胞肺癌第一線用藥：限pembrolizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用pembrolizumab治療，或限tislelizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用tislelizumab治療。","hist":"sq","stage":["iv"],"gene":{"type":"any"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"carboplatin、paclitaxel（至多 4 療程）","src":"9.69-2(2)、表 P014","q":"tislelizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I04","kind":"io","mode":"combo","title":"Pembrolizumab ＋ Pemetrexed ＋ 含鉑 · 非鱗狀一線","brief":"轉移性非鱗狀非小細胞肺癌第一線：限pembrolizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限tislelizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限atezolizumab與bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)及carboplatin、paclitaxel併用，做為轉移性且不具有EGFR/ALK/ROS-1腫瘤基因異常的非鱗狀非小細胞肺癌第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"pemetrexed（限 Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos）及含鉑類化療","src":"9.69-2(2)、表 P013","q":"pembrolizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I05","kind":"io","mode":"combo","title":"Tislelizumab ＋ Pemetrexed ＋ 含鉑 · 非鱗狀一線","brief":"轉移性非鱗狀非小細胞肺癌第一線：限pembrolizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限tislelizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限atezolizumab與bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)及carboplatin、paclitaxel併用，做為轉移性且不具有EGFR/ALK/ROS-1腫瘤基因異常的非鱗狀非小細胞肺癌第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["1"],"pdl1":[{"drug":"Tislelizumab","metric":"TC≥50%","assay":"Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"pemetrexed（限 Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos）及含鉑類化療","src":"9.69-2(2)、表 P013","q":"tislelizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I06","kind":"io","mode":"combo","title":"Atezolizumab ＋ Bevacizumab ＋ Carboplatin ＋ Paclitaxel · 非鱗狀一線","brief":"轉移性非鱗狀非小細胞肺癌第一線：限pembrolizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限tislelizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限atezolizumab與bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)及carboplatin、paclitaxel併用，做為轉移性且不具有EGFR/ALK/ROS-1腫瘤基因異常的非鱗狀非小細胞肺癌第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["Bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)與atezolizumab及carboplatin、paclitaxel併用於轉移性非鱗狀非小細胞肺癌第一線治療，患者需符合免疫檢查點抑制劑之藥品給付規定。"],"notes":[],"combo":"bevacizumab（限 Alymsys、Avastin、Abevmy、Vegzelma、Mvasi）、carboplatin、paclitaxel","src":"9.69-2(2)、9.37-7、表 P013","q":"atezolizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I07","kind":"io","mode":"mono","title":"單用 · 鱗狀 NSCLC 二線","brief":"鱗狀非小細胞肺癌第二線用藥：先前已使用過platinum類化學治療失敗後，又有疾病惡化，且EGFR/ALK腫瘤基因為原生型之晚期鱗狀非小細胞肺癌成人病人。","hist":"sq","stage":["la","iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk"],"sq":["egfr","alk"]}},"line":["2"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]},{"drug":"Nivolumab","metric":"TC≥50%","assay":"Dako 28-8 或 Ventana SP263","b":["ge50"]},{"drug":"Atezolizumab","metric":"TC≥50% 或 IC≥10%","assay":"Ventana SP142","b":["ge50"],"alt":"IC≥10%"},{"drug":"Tislelizumab","metric":"TC≥50%","assay":"Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P011","q":"nivolumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","bold":["已使用過platinum類化學治療失敗後"]},{"id":"I08","kind":"io","mode":"mono","title":"單用 · 肺腺癌三線","brief":"肺腺癌第三線用藥：先前已使用過platinum類及docetaxel/paclitaxel類二線(含)以上化學治療均失敗，又有疾病惡化，且EGFR/ALK/ROS-1腫瘤基因為原生型之晚期非小細胞肺腺癌成人病人。","hist":"adeno","stage":["la","iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["3p"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]},{"drug":"Nivolumab","metric":"TC≥50%","assay":"Dako 28-8 或 Ventana SP263","b":["ge50"]},{"drug":"Atezolizumab","metric":"TC≥50% 或 IC≥10%","assay":"Ventana SP142","b":["ge50"],"alt":"IC≥10%"},{"drug":"Tislelizumab","metric":"TC≥50%","assay":"Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P012","q":"nivolumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","bold":["先前已使用過platinum類及docetaxel/paclitaxel類二線(含)以上化學治療均失敗"]},{"id":"I09","kind":"io","mode":"mono","title":"Durvalumab · 鞏固治療","brief":"鞏固治療：限durvalumab用於第三期局部晚期、無法手術切除且腫瘤表現PD-L1≥1%之非小細胞肺癌成人病人，非鱗狀癌者需為EGFR/ALK/ROS-1腫瘤基因原生型、鱗狀癌者需為EGFR/ALK腫瘤基因原生型，病人須於接受根治性同步放射治療合併至少2個週期含鉑化療後無惡化(無PD)，且至多使用12個月。","hist":"nsclc","stage":["iii"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk"]}},"line":null,"pdl1":[{"drug":"Durvalumab","metric":"PD-L1≥1%","assay":"Ventana SP263","b":["1_49","ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P015","q":"durvalumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I10","kind":"io","mode":"combo","title":"Nivolumab ＋ 含鉑化療 · 術前輔助","brief":"非小細胞肺癌術前輔助治療：限用於可切除（腫瘤≧4公分或淋巴結陽性N1/N2(排除N3)，且無疾病轉移M0）之不具EGFR或ALK 腫瘤基因異常成人病人，且至多3個療程，並依下列條件使用： 非鱗狀非小細胞肺癌：限nivolumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑化療併用。 鱗狀細胞非小細胞肺癌：限nivolumab與含鉑化療併用。","hist":"nsclc","stage":["resectable"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk"],"sq":["egfr","alk"]}},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"非鱗狀：pemetrexed（限 Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos）及含鉑化療；鱗狀：含鉑化療","src":"9.69-2(2)、表 P016","q":"nivolumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","lineTag":"術前輔助（選一線時也保留）"},{"id":"I11","kind":"io","mode":"combo","title":"Atezolizumab ＋ Carboplatin ＋ Etoposide · 小細胞肺癌擴散期一線","brief":"小細胞肺癌：限atezolizumab與carboplatin及etoposide併用，或durvalumab與etoposide及carboplatin或cisplatin兩者之一併用，適用於先前未曾接受化療，且無腦部或無脊髓轉移之擴散期(extensive stage)小細胞肺癌成人患者。","hist":"sclc","stage":["iv"],"gene":{"type":"na"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"carboplatin、etoposide","src":"9.69-2(3)、表 P021","q":"atezolizumab","stageFixed":true,"stageTag":"限擴散期（extensive stage）","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","lineFixed":true,"lineTag":"限一線","warn":"需無腦部或無脊髓轉移","bold":["無腦部或無脊髓轉移"]},{"id":"I12","kind":"io","mode":"combo","title":"Durvalumab ＋ Etoposide ＋ Carboplatin 或 Cisplatin · 小細胞肺癌擴散期一線","brief":"小細胞肺癌：限atezolizumab與carboplatin及etoposide併用，或durvalumab與etoposide及carboplatin或cisplatin兩者之一併用，適用於先前未曾接受化療，且無腦部或無脊髓轉移之擴散期(extensive stage)小細胞肺癌成人患者。","hist":"sclc","stage":["iv"],"gene":{"type":"na"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"etoposide，及 carboplatin 或 cisplatin 兩者之一","src":"9.69-2(3)、表 P021","q":"durvalumab","stageFixed":true,"stageTag":"限擴散期（extensive stage）","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","lineFixed":true,"lineTag":"限一線","warn":"需無腦部或無脊髓轉移","bold":["無腦部或無脊髓轉移"]},{"id":"I13","kind":"io","mode":"combo","title":"Ipilimumab ＋ Nivolumab · 惡性肋膜間皮瘤一線","brief":"惡性肋膜間皮瘤：限ipilimumab與nivolumab併用於無法切除之惡性肋膜間皮瘤且病理組織顯示為非上皮型(Non-epithelioid)成人病人的第一線治療。","hist":"mpm_nonepi","stage":["la","iv"],"gene":{"type":"na"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-2(4)、表 P111","q":"ipilimumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","stageTag":"限無法切除"},{"id":"L01","kind":"legacy","title":"Gefitinib · 二線以後","brief":"先前已使用過第一線含鉑化學治療，或70歲以上接受過第一線化學治療，但仍局部惡化或轉移之肺腺癌。","hist":"adeno","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["2","3p"],"pdl1":null,"flags":[],"conditions":["用於第二線以上用藥：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，並附曾經接受第一線含鉑化學治療，或70歲(含)以上接受過第一線化學治療之證明，及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與erlotinib及afatinib不得併用。"],"notes":[],"src":"9.24-1(2)","q":"gefitinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L02","kind":"legacy","title":"Erlotinib · 二線","brief":"先前已使用過platinum類第一線化學治療，或70歲以上接受過第一線化學治療，但仍局部惡化或轉移之腺性非小細胞肺癌之第二線用藥。","hist":"adeno","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["2"],"pdl1":null,"flags":[],"conditions":["用於第二線用藥：病歷應留存確實患有非小細胞肺癌之病理或細胞檢查報告，並附曾經接受platinum類第一線化學治療，或70歲(含)以上接受過第一線化學治療之證明，及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。","備註1：非小細胞肺癌病患的第二線治療用藥之定義為：病患需先經第一線含鉑化學治療，或70歲(含)以上接受過第一線化學治療後，因疾病惡化，此時所給予之治療即為第二線用藥。"],"notes":[],"src":"9.29-1(3)、3(2)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L03","kind":"legacy","title":"Erlotinib · 三線","brief":"先前已使用過platinum類及docetaxel或paclitaxel化學治療後，但仍局部惡化或轉移之非小細胞肺癌之第三線用藥。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["3p"],"pdl1":null,"flags":[],"conditions":["用於第三線用藥：病歷應留存確實患有非小細胞肺癌之病理或細胞檢查報告，並附曾經接受第一線及第二線化學藥物如platinum(cisplatin或carboplatin)與taxane(paclitaxel或docetaxel)治療之證明，及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。","備註2：非小細胞肺癌病患的第三線治療用藥之定義為：病患需先經第一線化學藥物治療後，因疾病惡化，再經第二線不同的化學藥物治療之後，若疾病再度惡化，此時所給予之治療即為第三線用藥。"],"notes":[],"src":"9.29-1(4)、3(3)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L04","kind":"legacy","title":"Erlotinib · 化療後維持療法","brief":"已接受4個週期platinum類第一線化學療法後，腫瘤範圍穩定(stable disease，不含partial response或complete response)之局部晚期或轉移性肺腺癌的維持療法。","hist":"adeno","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["1"],"pdl1":null,"flags":[],"conditions":["用於已接受platinum類第一線化學療法後，病情穩定之維持療法：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，並附已接受4個週期platinum類第一線化學療法後，腫瘤範圍穩定(stable disease，不含partial response或complete response)之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像）。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。"],"notes":[],"src":"9.29-1(2)、3(1)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L05","kind":"legacy","title":"Afatinib · 鱗狀 NSCLC 二線","brief":"先前已使用過第一線含鉑化學治療，但仍惡化的局部晚期或轉移性之鱗狀組織非小細胞肺癌之第二線治療。","hist":"sq","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["2"],"pdl1":null,"flags":[],"conditions":["用於局部晚期或轉移性之鱗狀組織非小細胞肺癌之第二線治療：病歷應留存曾經接受含鉑類化學治療之證明，及目前又有疾病惡化之影像診斷證明(如胸部X光、電腦斷層或其他可作為評估的影像)，此影像證明以可測量(measurable)的病灶為優先，如沒有可以測量的病灶，則可評估(evaluable)的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","使用本藥品後，除因耐受性不良，否則不得轉換類似藥理機轉之其他酪胺酸激酶阻斷劑（tyrosine kinase inhibitor, TKI）。","本藥品與gefitinib及erlotinib不得併用。"],"notes":[],"src":"9.45-1(2)","q":"afatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"}],"textVersion":"115.9.22"};</script>
+<script>const DATA={"version":"0.2","updated":"2026/12/27","source":"原卡 115.9.22，補入 115.11.23 及 11/30 公告更正的 9.69、9.80 新療程。研究及成人劑量待校對。","status":"pending-clinical-review","fullTextBase":"nhi-drug-rules.html","ioCommon":["每位病人每個適應症限給付一種免疫檢查點抑制劑且不得互換，治療期間亦不可合併申報該適應症之標靶藥物（atezolizumab與bevacizumab併用於晚期肝細胞癌第一線用藥及非鱗狀非小細胞肺癌第一線用藥除外），無效後或給付時程期滿後則不再給付該適應症相關之標靶藥物。（enfortumab vedotin用於局部晚期或轉移性泌尿道上皮癌第三線用藥及cetuximab用於頭頸部鱗狀細胞癌(不含鼻咽癌) 除外 ）。","給付時程期限：自初次處方用藥日起算2年（pembrolizumab用於早期三陰性乳癌依前述給付時程期限至多使用17個療程、durvalumab用於鞏固治療自初次處方用藥日起算1年、nivolumab用於非小細胞肺癌術前輔助治療至多使用3個療程）。"],"cards":[{"id":"T01","kind":"targeted","title":"Gefitinib · 一線","brief":"具有EGFR-TK基因突變之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","need":"EGFR-TK 突變"},"line":["1"],"pdl1":null,"flags":[],"conditions":["用於第一線用藥：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，及EGFR-TK基因突變檢測報告。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與erlotinib及afatinib不得併用。","本藥品於第一線使用時，與osimertinib、dacomitinib、bevacizumab併用erlotinib之治療組合及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。","如需更換使用osimertinib或aumolertinib，必須符合osimertinib或aumolertinib第一線使用於具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之限制。","如需更換使用dacomitinib，必須符合dacomitinib第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性肺腺癌之限制。","如需更換使用bevacizumab併用erlotinib之治療組合，必須符合bevacizumab第一線使用於具有EGFR Exon 21 L858R突變且腦轉移之無法手術切除的轉移性（第Ⅳ期）非鱗狀非小細胞肺癌肺腺癌之限制。"],"notes":[],"src":"9.24-1(1)","q":"gefitinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T02","kind":"targeted","title":"Erlotinib · 一線","brief":"適用於具有EGFR-TK突變之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","need":"EGFR-TK 突變"},"line":["1"],"pdl1":null,"flags":[],"conditions":["每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。","本藥品於第一線使用時，與osimertinib、dacomitinib及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。","如需更換使用osimertinib或aumolertinib，必須符合osimertinib或aumolertinib第一線使用於具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之限制。","如需更換使用dacomitinib，必須符合dacomitinib第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性肺腺癌之限制。"],"notes":[],"src":"9.29-1(1)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T03","kind":"targeted","title":"Afatinib · 一線","brief":"具有EGFR-TK基因突變之局部晚期或轉移性(即第ⅢB、ⅢC期或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","need":"EGFR-TK 突變"},"line":["1"],"pdl1":null,"flags":[],"conditions":["用於具有EGFR-TK基因突變之局部晚期或轉移性肺腺癌之第一線治療：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，及EGFR-TK基因突變檢測報告。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","使用本藥品後，除因耐受性不良，否則不得轉換類似藥理機轉之其他酪胺酸激酶阻斷劑（tyrosine kinase inhibitor, TKI）。","本藥品與gefitinib及erlotinib不得併用。","本藥品於第一線使用時，與osimertinib、dacomitinib、bevacizumab併用erlotinib之治療組合及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。","如需更換使用osimertinib或aumolertinib，必須符合osimertinib或aumolertinib第一線使用於具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之限制。","如需更換使用dacomitinib，必須符合dacomitinib第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性肺腺癌之限制。","如需更換使用bevacizumab併用erlotinib之治療組合，必須符合bevacizumab第一線使用於具有EGFR Exon 21 L858R突變且腦轉移之無法手術切除的轉移性（第Ⅳ期）非鱗狀非小細胞肺癌肺腺癌之限制。"],"notes":[],"src":"9.45-1(1)","q":"afatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T04","kind":"targeted","title":"Osimertinib · 一線","brief":"具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患之第一線治療。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex19del","l858r"],"need":"EGFR Exon 19 Del 或 Exon 21 L858R"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","用於第一線治療用藥：與gefitinib、erlotinib、afatinib、dacomitinib及aumolertinib僅得擇一使用，除因耐受性不良，不得互換。如需更換使用本藥品，必須符合本藥品具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患。","每日限用1粒。"],"notes":[],"src":"9.80-1(1)","q":"osimertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T05","kind":"targeted","title":"Aumolertinib · 一線","brief":"具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病人之第一線治療。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex19del","l858r"],"need":"EGFR Exon 19 Del 或 Exon 21 L858R"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","用於第一線治療用藥：與gefitinib、erlotinib、afatinib、dacomitinib及osimertinib僅得擇一使用，除因耐受性不良，不得互換。如需更換使用本藥品，必須符合本藥品具有EGFR Exon 19 Del或Exon 21 L858R基因突變之局部侵犯性或轉移性（即為IIIB、IIIC期或第Ⅳ期）肺腺癌病患。","每日限給付2粒。"],"notes":[],"src":"9.138-1(1)","q":"aumolertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T06","kind":"targeted","title":"Dacomitinib · 一線","brief":"限單獨使用具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移 (non-CNS)之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)之肺腺癌病患之第一線治療，需檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","hist":"adeno","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex19del","l858r"],"need":"EGFR Exon 19 Del 或 Exon 21 L858R"},"line":["1"],"pdl1":null,"flags":[],"conditions":["病歷應留存確實患有肺腺癌之病理或細胞檢查報告，及EGFR-TK基因突變檢測報告。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib、erlotinib、afatinib、osimertinib及aumolertinib，僅得擇一使用，除因耐受性不良，不得互換。如需更換使用本藥品，必須符合本藥品第一線使用於具有EGFR-TK Exon 19 Del或Exon 21 L858R點突變，且無腦轉移(non-CNS)之局部侵犯性或轉移性(即第ⅢB、ⅢC或第Ⅳ期)肺腺癌之限制。","每日限用1粒。"],"notes":[],"src":"9.83-1","q":"dacomitinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","warn":"需無腦轉移","bold":["無腦轉移 (non-CNS)","無腦轉移(non-CNS)"]},{"id":"T07","kind":"targeted","title":"Bevacizumab ＋ Erlotinib · 一線","brief":"Bevacizumab與 erlotinib併用，作為無法手術切除的轉移性(第Ⅳ期)且帶有表皮生長因子受體(EGFR) Exon 21 L858R 活化性突變之腦轉移非鱗狀非小細胞肺癌病患的第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"egfr","sub":["l858r"],"need":"EGFR Exon 21 L858R 突變"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["Erlotinib與bevacizumab(除Zirabev以外)併用，作為無法手術切除的轉移性（第Ⅳ期）且帶有表皮生長因子受體(EGFR) Exon 21 L858R活性化突變之腦轉移非鱗狀非小細胞肺癌病患的第一線治療。","須經事前審查核准後使用：","每次申請之療程以 12 週為限。","初次申請時需檢附表皮生長因子受體(EGFR) Exon 21 L858R 活化性突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請必須提出客觀證據（如：影像學）證實無惡化，才可繼續使用。","Bevacizumab併用erlotinib於第一線治療時，該治療組合與gefitinib、afatinib 僅得擇一使用，除因耐受性不良，不得互換。","使用劑量：限7.5mg/kg，每三週1次。"],"notes":[],"combo":"bevacizumab","src":"9.37-5、9.29-2","q":"bevacizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","warn":"需腦轉移","bold":["腦轉移"]},{"id":"T08","kind":"targeted","title":"Osimertinib · 二線 T790M","brief":"先前已使用過EGFR標靶藥物gefitinib、erlotinib、afatinib或dacomitinib治療失敗，且具有EGFR T790M基因突變之局部侵犯性或轉移性之非小細胞肺癌之第二線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"egfr","sub":["t790m"],"need":"EGFR T790M 突變"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","用於第二線治療用藥：須符合本藥品具有EGFR T790M基因突變，及檢附曾經接受gefitinib、erlotinib、afatinib或dacomitinib治療之證明，以及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。與aumolertinib擇一使用，除因耐受不良，不得互換。","每日限用1粒。"],"notes":[],"src":"9.80-1(2)","q":"osimertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T09","kind":"targeted","title":"Aumolertinib · 二線 T790M","brief":"先前已接受過EGFR標靶藥物 gefitinib、erlotinib、afatinib 、dacomitinib治療失敗，且具有EGFR T790M基因突變之局部侵犯性或轉移性之非小細胞肺癌之第二線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"egfr","sub":["t790m"],"need":"EGFR T790M 突變"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。","每日限給付2粒。"],"notes":[],"src":"9.138-1(2)","q":"aumolertinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T10","kind":"targeted","title":"Amivantamab ＋ Carboplatin ＋ Pemetrexed · 一線","brief":"與carboplatin 及pemetrexed 併用，適用於罹患帶有表皮生長因子受體(EGFR) exon 20 插入突變之局部晚期或轉移性非小細胞肺癌(NSCLC)的成人病人，作為第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"egfr","sub":["ex20ins"],"need":"EGFR exon 20 插入突變"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["需經事前審查核准後使用：","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及檢具表皮生長因子受體(EGFR) exon 20插入突變分析檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時需檢附療效評估資料，若病情惡化即不得再次申請。"],"notes":[],"combo":"carboplatin、pemetrexed","src":"9.126-1","q":"amivantamab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T11","kind":"targeted","title":"Alectinib · 一線","brief":"適用於ALK陽性之晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用:","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告及ALK突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Alectinib與ceritinib、crizotinib、brigatinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限1200mg。"],"notes":[],"src":"9.60","q":"alectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T12","kind":"targeted","title":"Brigatinib · 一線","brief":"適用於ALK陽性的晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["需經事前審查核准後使用：","每次申請事前審查之療程以3個月為限，每3個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Brigatinib與alectinib、ceritinib、crizotinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限180mg。"],"notes":[],"src":"9.82-1","q":"brigatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T13","kind":"targeted","title":"Lorlatinib · 一線","brief":"適用於ALK陽性的晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Lorlatinib與alectinib、ceritinib、crizotinib、brigatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。"],"notes":[],"src":"9.81-1","q":"lorlatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T14","kind":"targeted","title":"Ceritinib · 一線","brief":"適用於ALK陽性之晚期非小細胞肺癌第一線治療。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告及ALK突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像（如胸部X光或電腦斷層），若病情惡化即不得再次申請。","Ceritinib與crizotinib、alectinib、brigatinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限450mg。"],"notes":[],"src":"9.59","q":"ceritinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T15","kind":"targeted","title":"Crizotinib · 一線","brief":"適用於ALK陽性之晚期非小細胞肺癌第一線治療，且於113年9月1日前經審核同意用藥，後續評估符合續用申請條件者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["1"],"pdl1":null,"flags":["僅續用","需事前審查"],"conditions":["須經事前審查核准後使用:","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告，或ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","Crizotinib與ceritinib、alectinib、brigatinib、lorlatinib用於ALK陽性之晚期非小細胞肺癌第一線治療時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限500mg。"],"notes":[],"src":"9.50","q":"crizotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T16","kind":"targeted","title":"Brigatinib · crizotinib 惡化後","brief":"適用於在crizotinib治療中惡化之ALK陽性的晚期非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["需經事前審查核准後使用。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。","每日最大劑量限180mg。"],"notes":[],"src":"9.82-2","q":"brigatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T17","kind":"targeted","title":"Lorlatinib · ALK 抑制劑惡化後","brief":"適用於在ceritinib、alectinib或brigatinib治療中惡化之ALK陽性的晚期非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"alk","need":"ALK 陽性"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用。","每次申請事前審查之療程以三個月為限，每三個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。"],"notes":[],"src":"9.81-2","q":"lorlatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T18","kind":"targeted","title":"Crizotinib · ROS-1","brief":"單獨使用於ROS-1陽性之晚期非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ros1","need":"ROS-1 陽性"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用:","每次申請事前審查之療程以三個月為限，每三個月需再次申請。","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，及ALK突變檢測報告，或ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","再次申請時需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每3個月需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","Crizotinib與entrectinib用於ROS-1陽性之晚期非小細胞肺癌時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限500mg。"],"notes":[],"src":"9.50","q":"crizotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T19","kind":"targeted","title":"Entrectinib · ROS-1","brief":"單獨使用於ROS-1陽性之局部晚期或轉移性非小細胞肺癌的成人病人。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ros1","need":"ROS-1 陽性"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，以及符合診斷之ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以三個月為限，每三個月需再次申請，再次申請時並需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每隔8週需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","Entrectinib與crizotinib用於ROS-1陽性之晚期非小細胞肺癌時，僅得擇一使用，除因病人使用後，發生嚴重不良反應或耐受不良之情形外，不得互換。","每日最大劑量限600mg。"],"notes":[],"src":"9.93","q":"entrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T20","kind":"targeted","title":"Repotrectinib · crizotinib 或 entrectinib 惡化後","brief":"單獨給付於在crizotinib或entrectinib治療中惡化之ROS1陽性之局部晚期或轉移性非小細胞肺癌的成人病人。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ros1","need":"ROS-1 陽性"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用：","需檢具確實患有非小細胞肺癌之病理或細胞檢查報告，以及符合診斷之ROS-1突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查以3個月為限，再次申請時需附上治療後相關臨床資料，如給藥4週後，需追蹤胸部X光或電腦斷層等影像檢查評估療效，往後每4週做胸部X光檢查，每隔8週需追蹤其作為評估藥效的影像(如胸部X光或電腦斷層)，若病情惡化即不得再次申請。","每日最大劑量限320mg。"],"notes":[],"src":"9.131","q":"repotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T21","kind":"targeted","title":"Dabrafenib ＋ Trametinib · BRAF V600E","brief":"Dabrafenib與trametinib併用於治療BRAF V600E突變之轉移性(第IV期)非小細胞肺癌成人病人：","hist":"nsclc","stage":["iv"],"gene":{"type":"braf","need":"BRAF V600E 突變"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["作為先前已接受過第一線含鉑化學治療，但仍惡化的轉移性(第IV期)非小細胞肺癌成人病人第二線治療，使用本品無效後則不再給付該適應症相關之免疫檢查點PD-1、PD-L1抑制劑。","須經事前審查核准後使用:","初次申請時需檢附確實患有非小細胞肺癌之病理或細胞檢查報告以及 BRAF V600E 突變檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。"],"notes":[],"combo":"trametinib（與 dabrafenib 併用）","src":"9.91-4","q":"dabrafenib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T22","kind":"targeted","title":"Tepotinib · MET exon 14 skipping","brief":"適用於治療轉移性非小細胞肺癌的成人病人，其腫瘤帶有導致間質上皮轉化因子外顯子14 跳讀式突變(MET exon 14 skipping mutation)。","hist":"nsclc","stage":["iv"],"gene":{"type":"met","need":"MET exon 14 skipping 突變"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["須經事前審查核准後使用:","初次申請時需檢具確實患有非小細胞肺癌之病理或細胞檢查報告,以及符合診斷之間質上皮轉化因子外顯子14跳讀式突變(MET exon 14 skipping mutation)檢測報告，且需符合全民健康保險藥品給付規定之通則十二。","每次申請事前審查之療程以3個月為限，每3個月需再次申請，再次申請時並需附上治療後相關臨床資料，若病情惡化即不得再次申請。","使用本品無效後則不再給付該適應症相關之免疫檢查點PD-1、PD-L1抑制劑。","每日最多處方2粒。"],"notes":[],"src":"9.101","q":"tepotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23a","kind":"targeted","title":"Larotrectinib · NTRK（不適合化療）","brief":"不適合接受化學治療之晚期非小細胞肺癌成人患者，非鱗狀癌者需為EGFR/ALK/ROS-1 腫瘤基因原生型、鱗狀癌者需為EGFR/ALK 腫瘤基因原生型。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)I","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23b","kind":"targeted","title":"Larotrectinib · NTRK（鱗狀含鉑失敗後）","brief":"先前已使用過platinum 類化學治療失敗後，又有疾病惡化，且EGFR/ALK 腫瘤基因為原生型之晚期鱗狀非小細胞肺癌患者。","hist":"sq","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":["2"],"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)II","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23c","kind":"targeted","title":"Larotrectinib · NTRK（肺腺癌二線化療以上失敗後）","brief":"先前已使用過platinum 類及docetaxel /paclitaxel 類二線(含)以上化學治療均失敗，又有疾病惡化，且EGFR/ALK/ROS-1 腫瘤基因為原生型之晚期非小細胞肺腺癌患者。","hist":"adeno","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":["3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)III","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T23d","kind":"targeted","title":"Larotrectinib · NTRK（EGFR 突變 TKI 抗性）","brief":"先前曾接受過至少一線anti-EGFR TKI 治療失敗，且因NTRK 基因融合對anti-EGFR TKI 產生抗性之局部侵犯性或轉移性之EGFR 突變非小細胞肺癌患者。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"ntrk","need":"NTRK 基因融合"},"line":["2","3p"],"pdl1":null,"flags":["需事前審查"],"conditions":["適用於有NTRK基因融合的實體腫瘤成人和兒童病人，並應符合以下條件：","具NTRK基因融合且無已知的後天阻抗性突變(acquired resistance mutation)。","為轉移性實體腫瘤，或手術切除極可能造成嚴重病症(severe morbidity)。","沒有合適的替代治療選項(包含免疫檢查點抑制劑)。","需經事前審查核准後使用：","每次申請之療程以12週為限。","初次申請時需檢附NTRK基因融合檢測報告。NTRK 1/2/3檢測需符合全民健康保險藥品給付規定之通則十二。","再次申請時需檢附療效評估資料證實無疾病進展，才可繼續使用。"],"notes":[],"src":"9.95-3(1)IV","q":"larotrectinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I01","kind":"io","mode":"mono","title":"單用 · 轉移性 NSCLC 一線","brief":"非小細胞肺癌第一線用藥：轉移性非小細胞肺癌成人病人，非鱗狀癌者需為EGFR/ALK/ROS-1腫瘤基因原生型、鱗狀癌者需為EGFR/ALK腫瘤基因原生型。","hist":"nsclc","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk"]}},"line":["1"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]},{"drug":"Atezolizumab","metric":"TC≥50% 或 IC≥10%","assay":"Ventana SP142","b":["ge50"],"alt":"IC≥10%"},{"drug":"Cemiplimab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P013","q":"pembrolizumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I02","kind":"io","mode":"combo","title":"Pembrolizumab ＋ Carboplatin ＋ Paclitaxel · 鱗狀一線","brief":"轉移性鱗狀非小細胞肺癌第一線用藥：限pembrolizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用pembrolizumab治療，或限tislelizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用tislelizumab治療，或限ipilimumab與nivolumab及2個週期carboplatin及paclitaxel併用。","hist":"sq","stage":["iv"],"gene":{"type":"any"},"line":["1"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS 1–49%","assay":"Dako 22C3 或 Ventana SP263","b":["1_49"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"carboplatin、paclitaxel（至多 4 療程）","src":"9.69-2(2)、表 P014","q":"pembrolizumab","textSource":"第九節 115.11.23＋11/30公告更正"},{"id":"I03","kind":"io","mode":"combo","title":"Tislelizumab ＋ Carboplatin ＋ Paclitaxel · 鱗狀一線","brief":"轉移性鱗狀非小細胞肺癌第一線用藥：限pembrolizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用pembrolizumab治療，或限tislelizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用tislelizumab治療，或限ipilimumab與nivolumab及2個週期carboplatin及paclitaxel併用。","hist":"sq","stage":["iv"],"gene":{"type":"any"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"carboplatin、paclitaxel（至多 4 療程）","src":"9.69-2(2)、表 P014","q":"tislelizumab","textSource":"第九節 115.11.23＋11/30公告更正"},{"id":"I04","kind":"io","mode":"combo","title":"Pembrolizumab ＋ Pemetrexed ＋ 含鉑 · 非鱗狀一線","brief":"轉移性非鱗狀非小細胞肺癌第一線：限pembrolizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限tislelizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限atezolizumab與bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)及carboplatin、paclitaxel併用，或限ipilimumab與nivolumab及2個週期pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，做為轉移性且不具有EGFR/ALK/ROS-1腫瘤基因異常的非鱗狀非小細胞肺癌第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"pemetrexed（限 Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos）及含鉑類化療","src":"9.69-2(2)、表 P013","q":"pembrolizumab","textSource":"第九節 115.11.23＋11/30公告更正"},{"id":"I05","kind":"io","mode":"combo","title":"Tislelizumab ＋ Pemetrexed ＋ 含鉑 · 非鱗狀一線","brief":"轉移性非鱗狀非小細胞肺癌第一線：限pembrolizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限tislelizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限atezolizumab與bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)及carboplatin、paclitaxel併用，或限ipilimumab與nivolumab及2個週期pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，做為轉移性且不具有EGFR/ALK/ROS-1腫瘤基因異常的非鱗狀非小細胞肺癌第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["1"],"pdl1":[{"drug":"Tislelizumab","metric":"TC≥50%","assay":"Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"pemetrexed（限 Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos）及含鉑類化療","src":"9.69-2(2)、表 P013","q":"tislelizumab","textSource":"第九節 115.11.23＋11/30公告更正"},{"id":"I06","kind":"io","mode":"combo","title":"Atezolizumab ＋ Bevacizumab ＋ Carboplatin ＋ Paclitaxel · 非鱗狀一線","brief":"轉移性非鱗狀非小細胞肺癌第一線：限pembrolizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限tislelizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限atezolizumab與bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)及carboplatin、paclitaxel併用，或限ipilimumab與nivolumab及2個週期pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，做為轉移性且不具有EGFR/ALK/ROS-1腫瘤基因異常的非鱗狀非小細胞肺癌第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":["Bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)與atezolizumab及carboplatin、paclitaxel併用於轉移性非鱗狀非小細胞肺癌第一線治療，患者需符合免疫檢查點抑制劑之藥品給付規定。"],"notes":[],"combo":"bevacizumab（限 Alymsys、Avastin、Abevmy、Vegzelma、Mvasi）、carboplatin、paclitaxel","src":"9.69-2(2)、9.37-7、表 P013","q":"atezolizumab","textSource":"第九節 115.11.23＋11/30公告更正"},{"id":"I07","kind":"io","mode":"mono","title":"單用 · 鱗狀 NSCLC 二線","brief":"鱗狀非小細胞肺癌第二線用藥：先前已使用過platinum類化學治療失敗後，又有疾病惡化，且EGFR/ALK腫瘤基因為原生型之晚期鱗狀非小細胞肺癌成人病人。","hist":"sq","stage":["la","iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk"],"sq":["egfr","alk"]}},"line":["2"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]},{"drug":"Nivolumab","metric":"TC≥50%","assay":"Dako 28-8 或 Ventana SP263","b":["ge50"]},{"drug":"Atezolizumab","metric":"TC≥50% 或 IC≥10%","assay":"Ventana SP142","b":["ge50"],"alt":"IC≥10%"},{"drug":"Tislelizumab","metric":"TC≥50%","assay":"Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P011","q":"nivolumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","bold":["已使用過platinum類化學治療失敗後"]},{"id":"I08","kind":"io","mode":"mono","title":"單用 · 肺腺癌三線","brief":"肺腺癌第三線用藥：先前已使用過platinum類及docetaxel/paclitaxel類二線(含)以上化學治療均失敗，又有疾病惡化，且EGFR/ALK/ROS-1腫瘤基因為原生型之晚期非小細胞肺腺癌成人病人。","hist":"adeno","stage":["la","iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["3p"],"pdl1":[{"drug":"Pembrolizumab","metric":"TPS≥50%","assay":"Dako 22C3 或 Ventana SP263","b":["ge50"]},{"drug":"Nivolumab","metric":"TC≥50%","assay":"Dako 28-8 或 Ventana SP263","b":["ge50"]},{"drug":"Atezolizumab","metric":"TC≥50% 或 IC≥10%","assay":"Ventana SP142","b":["ge50"],"alt":"IC≥10%"},{"drug":"Tislelizumab","metric":"TC≥50%","assay":"Ventana SP263","b":["ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P012","q":"nivolumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","bold":["先前已使用過platinum類及docetaxel/paclitaxel類二線(含)以上化學治療均失敗"]},{"id":"I09","kind":"io","mode":"mono","title":"Durvalumab · 鞏固治療","brief":"鞏固治療：限durvalumab用於第三期局部晚期、無法手術切除且腫瘤表現PD-L1≥1%之非小細胞肺癌成人病人，非鱗狀癌者需為EGFR/ALK/ROS-1腫瘤基因原生型、鱗狀癌者需為EGFR/ALK腫瘤基因原生型，病人須於接受根治性同步放射治療合併至少2個週期含鉑化療後無惡化(無PD)，且至多使用12個月。","hist":"nsclc","stage":["iii"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk"]}},"line":null,"pdl1":[{"drug":"Durvalumab","metric":"PD-L1≥1%","assay":"Ventana SP263","b":["1_49","ge50"]}],"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-1(2)、表 P015","q":"durvalumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"I10","kind":"io","mode":"combo","title":"Nivolumab ＋ 含鉑化療 · 術前輔助","brief":"非小細胞肺癌術前輔助治療：限用於可切除（腫瘤≧4公分或淋巴結陽性N1/N2(排除N3)，且無疾病轉移M0）之不具EGFR或ALK 腫瘤基因異常成人病人，且至多3個療程，並依下列條件使用： 非鱗狀非小細胞肺癌：限nivolumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑化療併用。 鱗狀細胞非小細胞肺癌：限nivolumab與含鉑化療併用。","hist":"nsclc","stage":["resectable"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk"],"sq":["egfr","alk"]}},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"非鱗狀：pemetrexed（限 Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos）及含鉑化療；鱗狀：含鉑化療","src":"9.69-2(2)、表 P016","q":"nivolumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","lineTag":"術前輔助（選一線時也保留）"},{"id":"I11","kind":"io","mode":"combo","title":"Atezolizumab ＋ Carboplatin ＋ Etoposide · 小細胞肺癌擴散期一線","brief":"小細胞肺癌：限atezolizumab與carboplatin及etoposide併用，或durvalumab與etoposide及carboplatin或cisplatin兩者之一併用，適用於先前未曾接受化療，且無腦部或無脊髓轉移之擴散期(extensive stage)小細胞肺癌成人患者。","hist":"sclc","stage":["iv"],"gene":{"type":"na"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"carboplatin、etoposide","src":"9.69-2(3)、表 P021","q":"atezolizumab","stageFixed":true,"stageTag":"限擴散期（extensive stage）","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","lineFixed":true,"lineTag":"限一線","warn":"需無腦部或無脊髓轉移","bold":["無腦部或無脊髓轉移"]},{"id":"I12","kind":"io","mode":"combo","title":"Durvalumab ＋ Etoposide ＋ Carboplatin 或 Cisplatin · 小細胞肺癌擴散期一線","brief":"小細胞肺癌：限atezolizumab與carboplatin及etoposide併用，或durvalumab與etoposide及carboplatin或cisplatin兩者之一併用，適用於先前未曾接受化療，且無腦部或無脊髓轉移之擴散期(extensive stage)小細胞肺癌成人患者。","hist":"sclc","stage":["iv"],"gene":{"type":"na"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"combo":"etoposide，及 carboplatin 或 cisplatin 兩者之一","src":"9.69-2(3)、表 P021","q":"durvalumab","stageFixed":true,"stageTag":"限擴散期（extensive stage）","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","lineFixed":true,"lineTag":"限一線","warn":"需無腦部或無脊髓轉移","bold":["無腦部或無脊髓轉移"]},{"id":"I13","kind":"io","mode":"combo","title":"Ipilimumab ＋ Nivolumab · 惡性肋膜間皮瘤一線","brief":"惡性肋膜間皮瘤：限ipilimumab與nivolumab併用於無法切除之惡性肋膜間皮瘤且病理組織顯示為非上皮型(Non-epithelioid)成人病人的第一線治療。","hist":"mpm_nonepi","stage":["la","iv"],"gene":{"type":"na"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":[],"src":"9.69-2(4)、表 P111","q":"ipilimumab","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）","stageTag":"限無法切除"},{"id":"L01","kind":"legacy","title":"Gefitinib · 二線以後","brief":"先前已使用過第一線含鉑化學治療，或70歲以上接受過第一線化學治療，但仍局部惡化或轉移之肺腺癌。","hist":"adeno","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["2","3p"],"pdl1":null,"flags":[],"conditions":["用於第二線以上用藥：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，並附曾經接受第一線含鉑化學治療，或70歲(含)以上接受過第一線化學治療之證明，及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與erlotinib及afatinib不得併用。"],"notes":[],"src":"9.24-1(2)","q":"gefitinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L02","kind":"legacy","title":"Erlotinib · 二線","brief":"先前已使用過platinum類第一線化學治療，或70歲以上接受過第一線化學治療，但仍局部惡化或轉移之腺性非小細胞肺癌之第二線用藥。","hist":"adeno","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["2"],"pdl1":null,"flags":[],"conditions":["用於第二線用藥：病歷應留存確實患有非小細胞肺癌之病理或細胞檢查報告，並附曾經接受platinum類第一線化學治療，或70歲(含)以上接受過第一線化學治療之證明，及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。","備註1：非小細胞肺癌病患的第二線治療用藥之定義為：病患需先經第一線含鉑化學治療，或70歲(含)以上接受過第一線化學治療後，因疾病惡化，此時所給予之治療即為第二線用藥。"],"notes":[],"src":"9.29-1(3)、3(2)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L03","kind":"legacy","title":"Erlotinib · 三線","brief":"先前已使用過platinum類及docetaxel或paclitaxel化學治療後，但仍局部惡化或轉移之非小細胞肺癌之第三線用藥。","hist":"nsclc","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["3p"],"pdl1":null,"flags":[],"conditions":["用於第三線用藥：病歷應留存確實患有非小細胞肺癌之病理或細胞檢查報告，並附曾經接受第一線及第二線化學藥物如platinum(cisplatin或carboplatin)與taxane(paclitaxel或docetaxel)治療之證明，及目前又有疾病惡化之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像），此影像證明以可測量（measurable）的病灶為優先，如沒有可以測量的病灶，則可評估（evaluable）的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。","備註2：非小細胞肺癌病患的第三線治療用藥之定義為：病患需先經第一線化學藥物治療後，因疾病惡化，再經第二線不同的化學藥物治療之後，若疾病再度惡化，此時所給予之治療即為第三線用藥。"],"notes":[],"src":"9.29-1(4)、3(3)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L04","kind":"legacy","title":"Erlotinib · 化療後維持療法","brief":"已接受4個週期platinum類第一線化學療法後，腫瘤範圍穩定(stable disease，不含partial response或complete response)之局部晚期或轉移性肺腺癌的維持療法。","hist":"adeno","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["1"],"pdl1":null,"flags":[],"conditions":["用於已接受platinum類第一線化學療法後，病情穩定之維持療法：病歷應留存確實患有肺腺癌之病理或細胞檢查報告，並附已接受4個週期platinum類第一線化學療法後，腫瘤範圍穩定(stable disease，不含partial response或complete response)之影像診斷證明（如胸部X光、電腦斷層或其他可作為評估的影像）。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","本藥品與gefitinib及afatinib不得併用。"],"notes":[],"src":"9.29-1(2)、3(1)","q":"erlotinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"L05","kind":"legacy","title":"Afatinib · 鱗狀 NSCLC 二線","brief":"先前已使用過第一線含鉑化學治療，但仍惡化的局部晚期或轉移性之鱗狀組織非小細胞肺癌之第二線治療。","hist":"sq","stage":["la","iv"],"gene":{"type":"any","label":"不限 EGFR"},"line":["2"],"pdl1":null,"flags":[],"conditions":["用於局部晚期或轉移性之鱗狀組織非小細胞肺癌之第二線治療：病歷應留存曾經接受含鉑類化學治療之證明，及目前又有疾病惡化之影像診斷證明(如胸部X光、電腦斷層或其他可作為評估的影像)，此影像證明以可測量(measurable)的病灶為優先，如沒有可以測量的病灶，則可評估(evaluable)的病灶亦可採用。","每次處方以4週為限，再次處方時需於病歷記錄治療後相關臨床資料，如每4週需追蹤胸部X光或電腦斷層等影像檢查，每8至12週需進行完整療效評估（如胸部X光或電腦斷層）。","使用本藥品後，除因耐受性不良，否則不得轉換類似藥理機轉之其他酪胺酸激酶阻斷劑（tyrosine kinase inhibitor, TKI）。","本藥品與gefitinib及erlotinib不得併用。"],"notes":[],"src":"9.45-1(2)","q":"afatinib","textSource":"健保署第九節 115.9.22（逐字取自資料庫；僅刪除修訂日期與項次）"},{"id":"T24","kind":"targeted","title":"Osimertinib · 術後輔助","brief":"早期肺癌(事審代碼C34P1)：具有EGFRExon 19 Del或Exon 21 L858R基因突變之第IB~IIIA期非鱗狀非小細胞肺癌成人病人使用，作為腫瘤切除後的輔助治療。限手術切除後26週內接受本藥品，且至多使用自初次處方用藥日起算3年。","hist":"nonsq","stage":["resectable"],"stageTag":"IB–IIIA 期 · 已切除","gene":{"type":"egfr","sub":["ex19del","l858r"],"need":"EGFR Exon 19 Del 或 Exon 21 L858R"},"line":null,"pdl1":null,"flags":["需事前審查"],"conditions":["Ⅰ.每次申請事前審查之療程以三個月為限，每三個月需再次申請。","Ⅱ.初次申請時，早期肺癌需檢具確實患有非鱗狀非小細胞肺癌；局部侵犯性或轉移性肺癌需檢具確實患有肺腺癌或非小細胞肺癌之病理或細胞檢查報告，及檢附EGFR基因檢測結果報告，且需符合全民健康保險藥品給付規定之通則十二。","Ⅲ.再次申請時需附上治療後相關臨床資料（如：影像學）證實無惡化，才可繼續使用。每次處方以4週為限，如給藥4週後需追蹤胸部X光或電腦斷層等影像檢查評估療效，每8至12週需進行完整療效評估(如胸部X光或電腦斷層)，若病情惡化、復發或產生不可接受之毒性，即不得再次申請。"],"notes":[],"src":"9.80-1、3","q":"osimertinib","textSource":"第九節 115.11.23＋11/30公告更正"},{"id":"I14","kind":"io","mode":"combo","title":"Nivolumab ＋ Ipilimumab ＋ Carboplatin ＋ Paclitaxel · 鱗狀一線","brief":"轉移性鱗狀非小細胞肺癌第一線用藥：限pembrolizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用pembrolizumab治療，或限tislelizumab與carboplatin及paclitaxel併用至多使用4個療程，接續單用tislelizumab治療，或限ipilimumab與nivolumab及2個週期carboplatin及paclitaxel併用。","hist":"sq","stage":["iv"],"gene":{"type":"any"},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":["不需檢附 PD-L1 報告。"],"combo":"Carboplatin ＋ Paclitaxel，共 2 個週期","src":"9.69-2(2)、表 P014","q":"nivolumab","textSource":"第九節 115.11.23＋11/30公告更正"},{"id":"I15","kind":"io","mode":"combo","title":"Nivolumab ＋ Ipilimumab ＋ Pemetrexed ＋ 含鉑 · 非鱗狀一線","brief":"轉移性非鱗狀非小細胞肺癌第一線：限pembrolizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限tislelizumab與pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，或限atezolizumab與bevacizumab(限使用Alymsys、Avastin、Abevmy、Vegzelma或Mvasi)及carboplatin、paclitaxel併用，或限ipilimumab與nivolumab及2個週期pemetrexed(限使用Pexeda、Apeta、Pemetrexed Sandoz或Alimta Avos)及含鉑類化學療法併用，做為轉移性且不具有EGFR/ALK/ROS-1腫瘤基因異常的非鱗狀非小細胞肺癌第一線治療。","hist":"nonsq","stage":["iv"],"gene":{"type":"wt","wt":{"nonsq":["egfr","alk","ros1"],"sq":["egfr","alk","ros1"]}},"line":["1"],"pdl1":null,"flags":["需事前審查"],"conditions":[],"notes":["不需檢附 PD-L1 報告。"],"combo":"Pemetrexed（Pexeda、Apeta、Pemetrexed Sandoz 或 Alimta Avos）＋ 含鉑化療，共 2 個週期","src":"9.69-2(2)、表 P013","q":"nivolumab","textSource":"第九節 115.11.23＋11/30公告更正"}],"textVersion":"115.9.22"};</script>
 <script>/* 健保特殊藥物快找：篩選邏輯（純函式）＋畫面。DATA 由 build.js 注入。 */
 const AXES = {
   hist: [
@@ -88,7 +693,7 @@ const AXES = {
     ['sclc', '小細胞肺癌'], ['mpm_nonepi', '間皮瘤 · 非上皮型'], ['mpm_other', '間皮瘤 · 其他']
   ],
   stage: [
-    ['resectable', '可切除（術前輔助）'], ['iii', 'III 期無法切除'], ['la', '局部晚期（IIIB–IV）'], ['iv', 'IV 期（轉移／擴散期）']
+    ['resectable', '可切除（術前／術後輔助）'], ['iii', 'III 期無法切除'], ['la', '局部晚期（IIIB–IV）'], ['iv', 'IV 期（轉移／擴散期）']
   ],
   gene: [
     ['egfr', 'EGFR'], ['alk', 'ALK'], ['ros1', 'ROS1'], ['braf', 'BRAF V600E'], ['met', 'MET exon 14 skipping'],
@@ -194,6 +799,7 @@ function evalCard(card, sel) {
   }
 
   // 線數
+  if (card.id==='T24' && sel.line && sel.line!=='1') return OUT;
   if (card.line) {
     const ll = card.lineTag || lineLabel(card.line);
     if (!sel.line) add('line', false, ll);
@@ -319,7 +925,7 @@ if (typeof document !== 'undefined') (function () {
       (card.notes.length ? row('條文補充', list(card.notes)) : '') +
       row('條文來源', `<p class="src">第九節 ${esc(card.src)}　<a href="${url}" target="_blank" rel="noopener">開啟全文（搜尋 ${esc(card.q)}，按 Enter）</a></p>`) +
       (card.kind === 'io' ? `<details class="io-common"><summary>免疫治療共同申請條件</summary><p>${DATA.ioCommon.map(esc).join('<br>')}</p></details>` : '');
-    return `<details class="card" data-id="${card.id}"${open.has(card.id) ? ' open' : ''}><summary><span class="cid">${card.id}</span><span class="ctitle">${esc(card.title)}</span><span class="tags">${tagsFor(card, r, picked)}</span><span class="brief">${esc(headline(card.brief))}</span>${card.warn ? `<span class="warn">${esc(card.warn)}</span>` : ''}</summary><div class="body">${body}</div></details>`;
+    return `<details class="card" data-id="${card.id}"${open.has(card.id) ? ' open' : ''}><summary><span class="cid">${card.id}</span><span class="ctitle">${esc(card.title)}</span><span class="tags">${tagsFor(card, r, picked)}</span><span class="brief">${esc(headline(card.brief))}</span>${card.warn ? `<span class="warn">${esc(card.warn)}</span>` : ''}</summary><div class="body">${body}${NhiDose.box(card.id)}</div></details>`;
   }
 
   function renderCards() {
