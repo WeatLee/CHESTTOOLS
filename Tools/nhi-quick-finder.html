@@ -90,6 +90,16 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
 .rx-scroll tr:hover td{box-shadow:inset 0 0 0 1px #357e77}
 .rx-panel,.rx-scroll{contain:inline-size}
 #results,section:has(>#results),.therapy-body,.card>.body{min-width:0}
+.rx-item .rx-origin{font-size:13px;color:#526b75;margin-top:8px;font-weight:600}
+.rx-item ol.rx-steps{counter-reset:rx-step;margin:6px 0 10px;padding:0;list-style:none}
+.rx-item ol.rx-steps>li{counter-increment:rx-step;position:relative;margin:0;padding:0 0 14px 34px;list-style:none;color:#153747}
+.rx-item ol.rx-steps>li:last-child{padding-bottom:0}
+.rx-item ol.rx-steps>li:before{content:counter(rx-step);position:absolute;left:0;top:1px;width:23px;height:23px;line-height:23px;border-radius:50%;text-align:center;background:#12675f;color:#fff;font-size:13px;font-weight:700}
+.rx-item ol.rx-steps>li:not(:last-child):after{content:"";position:absolute;left:11px;top:26px;bottom:2px;border-left:1px solid #9fcac4}
+.rx-item ol.rx-steps>li>b{color:#115e57}
+.rx-item .rx-alt{border-top:1px solid #deebe9;padding-top:8px;margin:8px 0 4px}
+.rx-item .rx-limit{margin:6px 0 8px;color:#74431e;font-weight:600}
+@media(max-width:520px){.rx-inner{padding:10px}.rx-item ol.rx-steps>li{padding-left:29px}}
 </style><script>(function installDose({items,groups,rules}) {
   const esc = s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
   const link = (url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+' ↗</a>';
@@ -126,8 +136,12 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
     const d=items[id];
     const url=d.article||(d.pmid?'https://pubmed.ncbi.nlm.nih.gov/'+d.pmid+'/':'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(d.study.split(' / ')[0]+' '+(d.trial?'lung cancer':d.name.split(' ·')[0].split(' ')[0])));
     return '<div class="rx-item"><strong>'+esc(d.name)+'</strong><div>研究　'+link(url,d.study+(d.pmid||d.article?'':'（PubMed 檢索）'))+'</div>'+
-      (d.trial?'<div><b>原研究</b>　'+esc(d.trial)+'</div>':'')+
-      (d.current?'<div><b>'+(d.trial?'現行參考':'成人打法')+'</b>　'+esc(d.current)+'</div>':'')+
+      (d.steps?'<div class="rx-origin">原研究療程</div><ol class="rx-steps">'+
+        d.steps.map(([title,text])=>'<li><b>'+esc(title)+'</b><div>'+esc(text)+'</div></li>').join('')+'</ol>'+
+        (d.phaseNote?'<p class="rx-limit">'+esc(d.phaseNote)+'</p>':'')+
+        (d.alternative?'<div class="rx-alt"><b>現行參考</b>　'+esc(d.alternative)+'</div>':''):
+        (d.trial?'<div><b>原研究</b>　'+esc(d.trial)+'</div>':'')+
+        (d.current&&d.current!==d.trial?'<div><b>'+(d.trial?'現行參考':'成人打法')+'</b>　'+esc(d.current)+'</div>':''))+
       (d.link?link(d.link,d.link.includes('ema.europa')?'歐盟仿單':d.link.includes('dailymed')?'美國仿單':id==='Oma'?'台灣仿單':'藥品資料'):'')+
       (d.note?'<p>'+esc(d.note)+'</p>':'')+(d.protocol?'　'+link(d.protocol,'方案細節'):'')+(id==='Oma'?xolair():'')+'</div>';
   }
@@ -138,7 +152,7 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
     return '<details class="rx-panel"><summary>研究與打法 <small>成人 · '+scope+' · '+keys.length+' 項</small></summary>'+
       '<div class="rx-inner"><p>待臨床校對。各項為獨立方案，請依適應症、器官功能與台灣仿單核對。研究療程及國外仿單不代表健保給付。</p>'+
       keys.map(entry).join('')+
-      '<small>PO 口服 · IV 靜脈 · QD 每日一次 · BID 每日兩次 · D1 第 1 天 · q3w 每 3 週 · q21d 每 21 天</small></div></details>';
+      '</div></details>';
   }
   function search(rows,terms){
     if(!rows.length)return '';
@@ -256,9 +270,24 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "study": "PAPILLON",
    "trial": "Amivantamab IV by weight + carboplatin AUC 5/pemetrexed 500 mg/m² IV q3w × 4; then amivantamab + pemetrexed",
    "current": "Amivantamab IV \u003c80 kg: 1400 mg on weeks 1,2,3,4; then 1750 mg q3w from week 7 (day 43).\nAmivantamab IV ≥80 kg: 1750 mg on weeks 1,2,3,4; then 2100 mg q3w from week 7.\nSplit first dose over days 1/2 (day 1: 350 mg; day 2: remaining dose). No amivantamab on weeks 5/6.\nCarboplatin AUC 5 + pemetrexed 500 mg/m² IV q3w × 4 cycles; then pemetrexed maintenance with amivantamab.\nPremedication and infusion-reaction precautions required; IV schedule only.",
-   "link": "",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8",
    "pmid": "37870976",
-   "note": "首劑分兩天，實際體重分層見上方現行參考。"
+   "alternative": "",
+   "phaseNote": "僅列 IV 方案。Amivantamab 須依仿單預先給藥，並監測輸注反應。",
+   "steps": [
+    [
+     "第 1–2 週期 · 第 1–6 週",
+     "Carboplatin AUC 5 ＋ pemetrexed 500 mg/m² IV D1 q3w。\nAmivantamab IV 第 1–4 週每週一次，體重 \u003c80 kg 為 1400 mg，≥80 kg 為 1750 mg。首劑分兩天，D1 350 mg，D2 給剩餘劑量。第 5、6 週不給 amivantamab。"
+    ],
+    [
+     "第 3–4 週期 · 第 7 週起",
+     "續用相同劑量的 carboplatin ＋ pemetrexed。\nAmivantamab IV 改為 q3w，體重 \u003c80 kg 為 1750 mg，≥80 kg 為 2100 mg。"
+    ],
+    [
+     "第 5 週期起 · 維持治療",
+     "停用 carboplatin。續用 pemetrexed 500 mg/m² ＋ amivantamab（沿用第 7 週起劑量），IV q3w。"
+    ]
+   ]
   },
   "T11": {
    "name": "ALK · 一線",
@@ -274,7 +303,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Brigatinib 90 mg PO QD × 7 days then 180 mg QD",
    "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
    "link": "",
-   "pmid": "30280657"
+   "pmid": "30280657",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "第 1–7 天",
+     "Brigatinib 90 mg PO QD"
+    ],
+    [
+     "第 8 天起",
+     "Brigatinib 180 mg PO QD"
+    ]
+   ]
   },
   "T13": {
    "name": "ALK · 一線",
@@ -307,7 +348,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Brigatinib 180 mg 組先以 90 mg PO QD 導入 7 天，再 180 mg PO QD",
    "current": "Brigatinib 90 mg PO QD × 7 days, then 180 mg PO QD",
    "link": "",
-   "pmid": ""
+   "pmid": "",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "第 1–7 天",
+     "Brigatinib 90 mg PO QD"
+    ],
+    [
+     "第 8 天起",
+     "Brigatinib 180 mg PO QD"
+    ]
+   ]
   },
   "T17": {
    "name": "ALK · ALK TKI 後",
@@ -339,7 +392,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Repotrectinib 160 mg PO QD × 14 days then 160 mg PO BID",
    "current": "Repotrectinib 160 mg PO QD × 14 days, then 160 mg PO BID",
    "link": "",
-   "pmid": "38197815"
+   "pmid": "38197815",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "第 1–14 天",
+     "Repotrectinib 160 mg PO QD"
+    ],
+    [
+     "第 15 天起",
+     "Repotrectinib 160 mg PO BID"
+    ]
+   ]
   },
   "T21": {
    "name": "BRAF V600E",
@@ -366,12 +431,24 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "pmid": "29466156"
   },
   "T24": {
-   "name": "EGFR · 術後輔助",
+   "name": "EGFR · 完整切除後使用",
    "study": "ADAURA",
-   "trial": "Osimertinib 80 mg PO QD，至多 3 年，復發或無法耐受時提前停止。",
-   "current": "Osimertinib 80 mg PO QD，術後至多 3 年。",
+   "trial": "Osimertinib 80 mg PO QD，最長 3 年。若復發或無法耐受則提前停藥。",
+   "current": "Osimertinib 80 mg PO QD",
    "link": "",
-   "pmid": "32955177"
+   "pmid": "32955177",
+   "alternative": "",
+   "phaseNote": "健保 9.80｜須於手術切除後 26 週內開始用藥，自初次處方用藥日起算，最長 3 年。",
+   "steps": [
+    [
+     "術後輔助化療（可選）",
+     "腫瘤完整切除後，可先接受術後輔助化療（試驗中至多 4 個週期）。"
+    ],
+    [
+     "術後標靶治療",
+     "若接受化療，完成後再開始標靶治療。未接受化療者可於術後直接開始。\nOsimertinib 80 mg PO QD，最長 3 年。若復發或無法耐受則提前停藥。"
+    ]
+   ]
   },
   "L01": {
    "name": "NSCLC · 後線",
@@ -403,7 +480,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Erlotinib 150 mg PO QD",
    "current": "Erlotinib 150 mg PO QD",
    "link": "",
-   "pmid": ""
+   "pmid": "20493771",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "一線化療",
+     "先完成 4 個週期含鉑雙藥化療。"
+    ],
+    [
+     "維持治療",
+     "若疾病未惡化，接續  Erlotinib 150 mg PO QD。"
+    ]
+   ]
   },
   "L05": {
    "name": "NSCLC · 後線",
@@ -483,16 +572,40 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Pembrolizumab 200 mg ＋ carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，均 IV D1 q3w ×4，接續 pembrolizumab 200 mg q3w，總計至多 35 週期。",
    "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。化療仍 q3w ×4。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
-   "pmid": "30280635"
+   "pmid": "30280635",
+   "alternative": "Pembrolizumab 另可用 400 mg IV q6w。化療仍 q3w ×4。",
+   "phaseNote": "Pembrolizumab 合併期與維持期合計至多 35 個週期。",
+   "steps": [
+    [
+     "合併治療 · 4 個週期",
+     "Pembrolizumab 200 mg ＋ carboplatin AUC 6 ＋ paclitaxel 200 mg/m²\n均 IV D1，q3w。"
+    ],
+    [
+     "維持治療",
+     "Pembrolizumab 200 mg IV q3w。"
+    ]
+   ]
   },
   "I03": {
    "name": "鱗狀 NSCLC · 一線",
    "study": "RATIONALE-307",
    "trial": "Tislelizumab 200 mg ＋ carboplatin AUC 5 ＋ paclitaxel 175 mg/m²，均 IV D1 q3w ×4–6，接續 tislelizumab 200 mg IV q3w。",
-   "current": "Tislelizumab 200 mg IV q3w。本版健保合併化療至多 4 個療程。",
+   "current": "Tislelizumab 200 mg IV q3w",
    "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
    "pmid": "",
-   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549530/"
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549530/",
+   "alternative": "",
+   "phaseNote": "本版健保合併化療至多 4 個療程。",
+   "steps": [
+    [
+     "合併治療 · 4–6 個週期",
+     "Tislelizumab 200 mg ＋ carboplatin AUC 5 ＋ paclitaxel 175 mg/m²\n均 IV D1，q3w。"
+    ],
+    [
+     "維持治療",
+     "Tislelizumab 200 mg IV q3w。"
+    ]
+   ]
   },
   "I04": {
    "name": "非鱗狀 NSCLC · 一線",
@@ -500,7 +613,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5），均 IV D1 q3w ×4，接續 pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。Pembrolizumab 至多 35 週期。",
    "current": "Pembrolizumab 200 mg IV q3w 或 400 mg IV q6w。Pemetrexed 仍 q3w。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287",
-   "pmid": "29658856"
+   "pmid": "29658856",
+   "alternative": "Pembrolizumab 另可用 400 mg IV q6w。Pemetrexed 仍 q3w。",
+   "phaseNote": "Pembrolizumab 合併期與維持期合計至多 35 個週期。",
+   "steps": [
+    [
+     "合併治療 · 4 個週期",
+     "Pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5）\n均 IV D1，q3w。"
+    ],
+    [
+     "維持治療",
+     "Pembrolizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。"
+    ]
+   ]
   },
   "I05": {
    "name": "非鱗狀 NSCLC · 一線",
@@ -509,7 +634,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "current": "Tislelizumab 200 mg IV q3w",
    "link": "https://www.ema.europa.eu/en/documents/product-information/tevimbra-epar-product-information_en.pdf",
    "pmid": "",
-   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549519/"
+   "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549519/",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "合併治療 · 4–6 個週期",
+     "Tislelizumab 200 mg ＋ pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5）\n均 IV D1，q3w。"
+    ],
+    [
+     "維持治療",
+     "Tislelizumab 200 mg ＋ pemetrexed 500 mg/m² IV q3w。"
+    ]
+   ]
   },
   "I06": {
    "name": "非鱗狀 NSCLC · 一線",
@@ -517,40 +654,99 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg ＋ carboplatin AUC 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×4–6。維持 atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg IV q3w。",
    "current": "Atezolizumab 1200 mg IV q3w（合併方案）",
    "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
-   "pmid": "29863955"
+   "pmid": "29863955",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "合併治療 · 4–6 個週期",
+     "Atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg ＋ carboplatin AUC 6 ＋ paclitaxel 175 或 200 mg/m²\n均 IV D1，q3w。"
+    ],
+    [
+     "維持治療",
+     "Atezolizumab 1200 mg ＋ bevacizumab 15 mg/kg IV q3w。"
+    ]
+   ]
   },
   "I09": {
    "name": "第三期 NSCLC · 鞏固",
    "study": "PACIFIC",
    "trial": "Durvalumab 10 mg/kg IV q2w",
    "current": "PACIFIC trial: durvalumab 10 mg/kg IV q2w, up to 12 months.\n1500 mg IV q4w is a label alternative for adults ≥30 kg; not the randomized PACIFIC trial schedule.",
-   "link": "",
+   "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3",
    "pmid": "28885881",
-   "note": "原研究採體重計量，固定劑量方案另有體重限制。"
+   "alternative": "體重 ≥30 kg 另可用 durvalumab 1500 mg IV q4w，最長 12 個月。",
+   "phaseNote": "",
+   "steps": [
+    [
+     "前置治療 · CCRT",
+     "完成同步化放療，含鉑化療至少 2 個週期。"
+    ],
+    [
+     "鞏固治療",
+     "若疾病未惡化，於 CCRT 完成後 1–42 天內開始。\nDurvalumab 10 mg/kg IV q2w，最長 12 個月。"
+    ]
+   ]
   },
   "NeoN": {
    "name": "非鱗狀 NSCLC · 術前",
    "study": "CheckMate 816",
-   "trial": "Nivolumab 360 mg ＋ cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "trial": "Nivolumab 360 mg ＋ cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²，均 IV D1 q3w ×3。",
    "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
-   "pmid": "35403841"
+   "pmid": "35403841",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "術前治療 · 3 個週期",
+     "Nivolumab 360 mg ＋ cisplatin 75 mg/m² ＋ pemetrexed 500 mg/m²\n均 IV D1，q3w。"
+    ],
+    [
+     "治療後",
+     "評估後進行手術。"
+    ]
+   ]
   },
   "NeoS": {
    "name": "鱗狀 NSCLC · 術前",
    "study": "CheckMate 816",
-   "trial": "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×3（研究中符合本路徑的骨架示例）。",
+   "trial": "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²，均 IV D1 q3w ×3。",
    "current": "Nivolumab 360 mg IV q3w 合併含鉑雙藥，共 3 個療程。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
-   "pmid": "35403841"
+   "pmid": "35403841",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "術前治療 · 3 個週期",
+     "Nivolumab 360 mg ＋ carboplatin AUC 5 或 6 ＋ paclitaxel 175 或 200 mg/m²\n均 IV D1，q3w。"
+    ],
+    [
+     "治療後",
+     "評估後進行手術。"
+    ]
+   ]
   },
   "I11": {
    "name": "擴散期 SCLC · 一線",
    "study": "IMpower133",
    "trial": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d",
    "current": "Atezolizumab 1200 mg IV D1 + carboplatin AUC 5 IV D1 + etoposide 100 mg/m² IV D1–3, q21d ×4.\nMaintenance atezolizumab 1200 mg q21d; guideline also lists 1680 mg q28d schedule.",
-   "link": "",
-   "pmid": "30280641"
+   "link": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee",
+   "pmid": "30280641",
+   "alternative": "維持期另可用 atezolizumab 1680 mg IV q28d。",
+   "phaseNote": "",
+   "steps": [
+    [
+     "合併治療 · 4 個週期",
+     "Atezolizumab 1200 mg IV D1 ＋ carboplatin AUC 5 IV D1\n＋ etoposide 100 mg/m² IV D1–3，q21d。"
+    ],
+    [
+     "維持治療",
+     "Atezolizumab 1200 mg IV q21d"
+    ]
+   ]
   },
   "I12": {
    "name": "擴散期 SCLC · 一線",
@@ -558,7 +754,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "trial": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
    "current": "Durvalumab 1500 mg IV D1 + carboplatin AUC 5–6 or cisplatin 75–80 mg/m² IV D1 + etoposide 80–100 mg/m² IV D1–3, q21d ×4.\nThen durvalumab 1500 mg IV q28d until progression/intolerable toxicity.",
    "link": "",
-   "pmid": "31590988"
+   "pmid": "31590988",
+   "alternative": "",
+   "phaseNote": "",
+   "steps": [
+    [
+     "合併治療 · 4 個週期",
+     "Durvalumab 1500 mg IV D1 ＋ （carboplatin AUC 5–6 或 cisplatin 75–80 mg/m²） IV D1\n＋ etoposide 80–100 mg/m² IV D1–3，q21d。"
+    ],
+    [
+     "維持治療",
+     "Durvalumab 1500 mg IV q28d，至疾病惡化或無法耐受。"
+    ]
+   ]
   },
   "I14": {
    "name": "鱗狀 NSCLC · 一線",
@@ -567,7 +775,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
    "pmid": "33476593",
-   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10",
+   "alternative": "",
+   "phaseNote": "免疫治療自開始起合計最長 2 年。",
+   "steps": [
+    [
+     "合併治療 · 前 2 個週期",
+     "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w。\n加用 carboplatin AUC 6 ＋ paclitaxel 200 mg/m²，IV D1 q3w。"
+    ],
+    [
+     "第 3 週期起 · 維持治療",
+     "停用化療，續用 Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w。"
+    ]
+   ]
   },
   "I15": {
    "name": "非鱗狀 NSCLC · 一線",
@@ -576,7 +796,19 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
    "current": "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w，合併組織型對應含鉑化療 2 週期。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394",
    "pmid": "33476593",
-   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10"
+   "protocol": "https://www.opdivohcp.com/assets/commercial/us/opdivo-hcp-pan-tumor/en/pdf/EHR-dosing-grid.pdf#page=10",
+   "alternative": "",
+   "phaseNote": "免疫治療自開始起合計最長 2 年。",
+   "steps": [
+    [
+     "合併治療 · 前 2 個週期",
+     "Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w。\n加用 pemetrexed 500 mg/m² ＋（cisplatin 75 mg/m² 或 carboplatin AUC 5 或 6），IV D1 q3w。"
+    ],
+    [
+     "第 3 週期起 · 維持治療",
+     "停用化療，續用 Nivolumab 360 mg IV q3w ＋ ipilimumab 1 mg/kg IV q6w。"
+    ]
+   ]
   },
   "Doc": {
    "name": "NSCLC · 後線",
@@ -589,7 +821,7 @@ footer{max-width:1280px;margin:10px auto 40px;padding:0 20px;font-size:12px;colo
   "Gem": {
    "name": "NSCLC · 含鉑雙藥",
    "study": "Gemcitabine + cisplatin vs etoposide + cisplatin · 21 天組",
-   "trial": "21 天方案範例：gemcitabine 1250 mg/m² IV D1、8 ＋ cisplatin 100 mg/m² IV D1。",
+   "trial": "Gemcitabine 1250 mg/m² IV D1、8 ＋ cisplatin 100 mg/m² IV D1。",
    "current": "美國標示 21 天方案，依腎功能及療程核對。",
    "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73ae04d8-38f9-4d3d-b0c2-71d22af1fc86",
    "pmid": "",
