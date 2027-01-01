@@ -187,13 +187,13 @@
     const asthmatic=/氣喘|哮喘|asthma/.test(q);
     const found=new Set();
     let key='',sub='';
-    const io={856:'I01 I07 I08 I09',857:'I09',858:'I01',859:'I07',860:'I08',896:'I10 I02 I03 I04 I05 I06 I14 I15',897:'I10',898:'NeoN',899:'NeoS',900:'I02 I03 I14',901:'I04 I05 I06 I15',902:'I11 I12'};
+    const io={862:'I01 I07 I08 I09',863:'I09',864:'I01',865:'I07',866:'I08',902:'I10 I02 I03 I04 I05 I06 I14 I15',903:'I10',904:'NeoN',905:'NeoS',906:'I02 I03 I14',907:'I04 I05 I06 I15',908:'I11 I12'};
     for(const row of DB.paragraphs){
       const match=row.text.trim().match(/^([69]\.\d+(?:\.\d+)?)\./);
       if(match){key=match[1];sub='';}
       if(key==='6.1')sub=({4:'Tre',11:'Tri',17:'Ene',20:'Bre'})[row.ordinal]||sub;
       if(!hits.has(row)||!rules[key]||lungOnly&&row.section!==9||asthmatic&&row.section!==6)continue;
-      if(key==='9.69' && row.ordinal!==853 && !io[row.ordinal])continue;
+      if(key==='9.69' && row.ordinal!==859 && !io[row.ordinal])continue;
       if(key==='9.11'&&row.ordinal===88)continue;
       if(key.startsWith('9.') && !match && !/肺癌|肺腺癌|NSCLC|SCLC|小細胞肺|肺鱗|肺部|肺腫瘤/i.test(row.text) && !['9.80','9.81','9.82','9.83','9.101','9.126','9.131','9.138'].includes(key) && !io[row.ordinal])continue;
       for(const id of expand((key==='9.69'&&io[row.ordinal])||sub||rules[key]))found.add(id);
@@ -945,6 +945,7 @@
     <nav class="topbar">
       <a class="home-link" href="https://weatlee.github.io/CHESTTOOLS/">← 回 CHESTTOOLS 首頁</a>
       <a class="home-link" id="fullTop" href="#">完整條文查詢</a>
+      <a class="home-link" href="nhi-update-log.html?v=20270101">更新日誌</a>
     </nav>
     <small>TAIWAN NHI · LUNG CANCER PATHWAY</small>
     <h1>肺癌健保特殊用藥路徑查詢</h1>
@@ -953,8 +954,8 @@
   <main class="wrap">
     <section class="panel">
       <div class="meta-strip">
-        <span><b>資料版本：</b>第九節 115.11.23＋11/30公告更正（115/12/1 生效）</span>
-        <span><b>本機資料查核：</b>2026-12-06</span>
+        <span><b>資料版本：</b>第九節 115.12.23 官方更新（116/1/1 生效）</span>
+        <span><b>全文資料收錄：</b>2027-01-01</span>
         <a href="https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html" target="_blank" rel="noopener">健保署最新版規定</a>
         <a href="https://www.nhi.gov.tw/ch/lp-3258-1.html?pi=1&amp;ps=20" target="_blank" rel="noopener">修訂公告與對照</a>
       </div>
@@ -962,7 +963,7 @@
       <div class="structure"><b>免疫治療判讀方式：</b>先依第 9.69.1「單獨使用」或第 9.69.2「併用其他藥品」選擇方案，再逐案套用第 9.69.3 的共同申請條件。兩類方案的基因與 PD-L1 條件不互相套用。</div>
       <div class="progress" id="progress" aria-label="目前查詢路徑"></div>
       <p class='footnote'>115/12/1 給付修訂：非鱗狀 NSCLC 術後 osimertinib（9.80）；轉移性 NSCLC 第一線 nivolumab＋ipilimumab＋化療（9.69）。新增方案請依生效日及完整條文核對。</p>
-<section id="nhi-20261221-tracking" class="notice"><h2>給付更新與審議追蹤</h2><p><strong>116/1/1 生效｜9.69 續用</strong>：atezolizumab 評估為 iSD／SD 時可依規定申請續用，不再受「連續兩次 SD 不得續用」限制；仍須符合其他續用條件。Durvalumab 用於 NSCLC 鞏固治療的例外不變。<a href="https://www.nhi.gov.tw/ch/cp-20784-9bc2b-3258-1.html">健保署公告</a>｜<a href="https://www.nhi.gov.tw/ch/dl-104900-23c64986be5b4991943cd6b4460879b8-1.pdf">修訂對照</a></p><p><strong>尚無正式修訂｜第 85 次共擬會議第 9 案</strong>：ICI 與 larotrectinib／pemigatinib 的擇一給付限制列入議程；不得視為已通過或已生效。<a href="https://www.nhi.gov.tw/ch/dl-104642-c293c7ff353b48f5a59d94de67fe0265-1.pdf">官方議程</a></p></section>
+<section id="nhi-20261221-tracking" class="notice"><h2>給付更新與審議追蹤</h2><p><strong>116/1/1 生效｜9.69 續用（115/12/15 公告）</strong>：atezolizumab 評估為 iSD／SD 時可依規定申請續用，不再受「連續兩次 SD 不得續用」限制；仍須符合其他續用條件。Durvalumab 用於 NSCLC 鞏固治療的例外不變。<a href="https://www.nhi.gov.tw/ch/cp-20784-9bc2b-3258-1.html">健保署公告</a>｜<a href="https://www.nhi.gov.tw/ch/dl-104900-23c64986be5b4991943cd6b4460879b8-1.pdf">修訂對照</a></p><p><strong>尚無正式修訂｜第 85 次共擬會議第 9 案</strong>：ICI 與 larotrectinib／pemigatinib 的擇一給付限制列入議程；不得視為已通過或已生效。<a href="https://www.nhi.gov.tw/ch/dl-104642-c293c7ff353b48f5a59d94de67fe0265-1.pdf">官方議程</a></p></section>
 <div id="flow"></div>
       <div id="result" aria-live="polite"></div>
       <div class="actions">
@@ -984,7 +985,7 @@
   const state=load();
   const history=[];
   const $=id=>document.getElementById(id);
-  const FULL_TEXT=/lung-cancer-nhi-pathway/i.test(decodeURIComponent(location.pathname))?'nhi-drug-rules.html?v=115.11.23＋11/30公告更正':'健保給付規定查詢.html';
+  const FULL_TEXT=/lung-cancer-nhi-pathway/i.test(decodeURIComponent(location.pathname))?'nhi-drug-rules.html?v=20270101':'健保給付規定查詢.html';
   $('fullTop').href=FULL_TEXT;$('fullBottom').href=FULL_TEXT;
 
   const LABELS={

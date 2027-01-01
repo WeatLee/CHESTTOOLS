@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>健保給付更新日誌｜CHESTTOOLS</title>
+<style>
+:root{font-family:system-ui,"Microsoft JhengHei",sans-serif;color:#203b42;background:#f4f7f6}
+*{box-sizing:border-box}body{margin:0}header{background:#173f46;color:white;padding:22px max(20px,calc((100vw - 980px)/2))}header a{color:#fff;font-weight:650;text-decoration:none;display:inline-block;margin:0 16px 6px 0}h1{font-size:clamp(24px,4vw,32px);margin:12px 0 4px}header p{margin:0;color:#d1e2e3;line-height:1.6}
+main{max-width:1020px;margin:auto;padding:22px 20px 40px}.notice,.entry{background:#fff;border:1px solid #dce6e6;border-radius:12px;padding:18px;margin-bottom:14px}.notice{border-left:5px solid #187464}.notice p{margin:6px 0}.search{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:20px 0 10px}.search label{font-weight:700}.search input{min-width:180px;flex:1;font:inherit;padding:11px;border:1px solid #819b9d;border-radius:8px;background:#fff}.search button{font:inherit;background:#173f46;color:#fff;border:0;border-radius:8px;padding:11px 15px;cursor:pointer}.entry h2{font-size:19px;margin:8px 0}.entry p{line-height:1.7;margin:8px 0}.dates{display:flex;gap:8px;flex-wrap:wrap;font-size:.86rem}.dates span{padding:4px 9px;border-radius:6px;background:#e9f4f1}.dates .effective{background:#d8eee5;color:#1c5d4e;font-weight:700}.links a{display:inline-block;margin-right:14px;color:#12675f;font-weight:600}.muted{color:#546b72;font-size:.88rem}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e2a52f;outline-offset:2px}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="返回工具"><a href="lung-nhi-trials.html?v=20270101">← 健保與臨床試驗工具</a><a href="nhi-drug-rules.html?v=20270101">健保條文全文 →</a></nav>
+<h1>健保給付更新日誌</h1>
+<p>記錄收錄版本、公告日、生效日及條文變更，方便日後追溯。公告不等於生效，審議議程不等於正式公告。</p>
+</header>
+<main>
+<section class="notice">
+<b>目前全文資料版本</b>
+<p>第九節抗癌瘤藥物：115.12.23 官方更新，116/1/1 生效（2027/01/01 收錄）。第六節呼吸道藥物：115.3.23 版，無新版本公告。</p>
+<p class="links"><a href="https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html">健保署章節索引</a><a href="https://www.nhi.gov.tw/ch/dl-55685-99c675b771ab4b2789c891bc8db447ce-1.pdf">第九節官方 PDF</a><a href="https://github.com/WeatLee/CHESTTOOLS/tree/45a9eaa4bd7d54a87ad7006570201edb30ff55e3/Tools">上一版資料快照（GitHub）</a></p>
+<p class="muted">本日誌自本次可核實的版本開始，不是全部歷史法規。正式申報仍以最新官方條文、個案條件及事前審查為準。</p>
+</section>
+<div class="search"><label for="logSearch">搜尋更新</label><input type="search" id="logSearch" placeholder="藥名、條號、日期或關鍵字" autocomplete="off"><button type="button" id="clearSearch">清除</button></div>
+<p id="count" class="muted" aria-live="polite"></p>
+<div id="entries">
+<article class="entry" data-keywords="癌自禦 Tecentriq atezolizumab IO ICI SD 9.69.3(8) NSCLC SCLC">
+<div class="dates"><span>公告：2026/12/15（115/12/15）</span><span class="effective">生效：2027/01/01（116/1/1）</span><span>收錄：2027/01/01</span></div>
+<h2>9.69.3(8)｜免疫檢查點抑制劑續用</h2>
+<p><b>修訂前：</b> Atezolizumab 與 durvalumab、tremelimumab 均列於 IV，連續兩次 SD 不得再申請續用。</p>
+<p><b>修訂後：</b> Atezolizumab 移至 I，iSD/SD 亦可申請續用；每 12 週至少評估一次及其他續用條件不變。Durvalumab、tremelimumab 原限制與 durvalumab 用於 NSCLC 鞏固治療之例外仍保留。</p>
+<p class="links"><a href="https://www.nhi.gov.tw/ch/cp-20784-9bc2b-3258-1.html">官方公告（健保審字1150057731）</a><a href="https://www.nhi.gov.tw/ch/dl-104900-23c64986be5b4991943cd6b4460879b8-1.pdf#page=2">修訂對照</a><a href="nhi-drug-rules.html?v=20270101&amp;q=9.69&amp;section=9">查詢完整條文</a></p>
+</article>
+<article class="entry" data-keywords="DLBCL polatuzumab vedotin Polivy rituximab Mabthera glofitamab epcoritamab R-CHP 淋巴瘤">
+<div class="dates"><span>公告：2026/12/15（115/12/15）</span><span class="effective">生效：2027/01/01（116/1/1）</span><span>收錄：2027/01/01</span></div>
+<h2>9.20、9.105、9.120、9.121｜DLBCL 給付</h2>
+<p>Polatuzumab vedotin 新增與 R-CHP 併用的一線給付，限符合規定條件的成人，rituximab 不含 Mabthera。第三線 polatuzumab 與 glofitamab、epcoritamab 的擇一與不得互換，以及第三線使用後不給付造血幹細胞移植的相關規定依新版條文。</p>
+<p class="links"><a href="https://www.nhi.gov.tw/ch/cp-20785-9d0f4-3258-1.html">官方公告</a><a href="https://www.nhi.gov.tw/ch/dl-104903-058868fc3650415e9730d9e21f16ba3a-1.pdf">修訂對照</a><a href="nhi-drug-rules.html?v=20270101&amp;q=9.105&amp;section=9">查詢完整條文</a></p>
+</article>
+<article class="entry" data-keywords="ponatinib Iclusig Ph+ ALL CML 白血病 9.67 TKI">
+<div class="dates"><span>公告：2026/12/11（115/12/11）</span><span class="effective">生效：2027/01/01（116/1/1）</span><span>收錄：2027/01/01</span></div>
+<h2>9.67｜Ponatinib（Iclusig）</h2>
+<p>新增新診斷 Ph+ ALL 成人併用化療；既往指定 TKI 治療失敗、不耐受或 T315I 的 Ph+ ALL 依單用條件。CML 條款移除加速期或急性期限定，修訂事前審查相關規定；仍須核對完整條文。</p>
+<p class="links"><a href="https://www.nhi.gov.tw/ch/cp-20773-4ed89-3258-1.html">官方公告</a><a href="https://www.nhi.gov.tw/ch/dl-104664-b262087ec64e42f895ed81ba7eea4c5b-1.pdf">修訂對照</a><a href="nhi-drug-rules.html?v=20270101&amp;q=9.67&amp;section=9">查詢完整條文</a></p>
+</article>
+<article class="entry" data-keywords="osimertinib Tagrisso nivolumab ipilimumab EGFR NSCLC 9.69 9.80">
+<div class="dates"><span>版本：2026/11/23；2026/11/30 更正</span><span class="effective">生效：2026/12/01（115/12/1）</span><span>收錄：2026/12/06</span></div>
+<h2>上一版｜9.69、9.80 肺癌給付</h2>
+<p>非鱗狀 NSCLC 術後輔助 osimertinib、轉移性 NSCLC 第一線 nivolumab＋ipilimumab＋化療等條文更新。本頁保留前一版收錄日期與 9.69 更正公告供比較。</p>
+<p class="links"><a href="https://www.nhi.gov.tw/ch/cp-20749-4435c-3258-1.html">11/30 官方更正公告</a><a href="https://www.nhi.gov.tw/ch/dl-104307-6ede59713d2d49fbb0e1acdffd2853fb-1.pdf">修訂對照</a></p>
+</article>
+</div>
+<noscript><p>未啟用 JavaScript，仍可閱讀全部更新日誌。</p></noscript>
+</main>
+<script>
+const input=document.getElementById('logSearch'),entries=[...document.querySelectorAll('#entries .entry')],count=document.getElementById('count');
+function filter(){
+  const terms=input.value.normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean);
+  let visible=0;
+  for(const entry of entries){
+    const haystack=(entry.textContent+' '+entry.dataset.keywords).normalize('NFKC').toLowerCase();
+    entry.hidden=!terms.every(term=>haystack.includes(term));
+    if(!entry.hidden)visible++;
+  }
+  count.textContent=visible?'顯示 '+visible+' / '+entries.length+' 筆更新':'找不到符合的更新，請更換關鍵字。';
+}
+input.addEventListener('input',filter);
+document.getElementById('clearSearch').addEventListener('click',()=>{input.value='';filter();input.focus();});
+filter();
+</script>
+</body></html>
