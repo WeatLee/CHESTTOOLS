@@ -67,15 +67,17 @@ function match(t,s){
  const contexts=t.contexts||(lateDefault?trialConfig.defaults.lateContexts:null);
  if(contexts&&s.context&&!contexts.includes(s.context))return null;
  // Provisional stage/biomarker labels inform the user; they are not hard exclusions.
+ const untreated=s.line==='0'||s.prior==='untreated';
+ if(t.priorLines&&untreated&&!t.priorLines.includes(0))return null;
  if(t.priorLines&&s.line!==''&&!t.priorLines.includes(Number(s.line)))return null;
  const firstLine=t.priorLines&&t.priorLines.every(x=>x===0);
  if(firstLine&&s.prior&&s.prior!=='untreated')return null;
  if(t.lineRule==='platinum_failure'){
-  if(s.line==='0'||s.prior==='untreated'||s.prior==='tki')return null;
+  if(untreated||s.prior==='tki')return null;
   if(Number(s.line)>1){if(s.gene==='wt')return null;unknown.push('AGA（＋）先標靶後化療的整體線數待確認');}
  }
  if(t.prior){
-  if(!t.prior.includes('untreated')&&(s.line==='0'||s.prior==='untreated'))return null;
+  if(!t.prior.includes('untreated')&&untreated)return null;
   if(s.prior&&s.prior!=='other'&&!t.prior.includes(s.prior))return null;
  }
  if(!geneMatch(t,s.gene))return null;
